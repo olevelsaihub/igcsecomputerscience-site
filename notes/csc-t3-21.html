@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pigpen cipher · Computer Science notes · olevels.com</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Poppins:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400&display=swap" rel="stylesheet"><style>:root{--logo:url(/igcsecomputerscience/teach-me/assets/brand/olevels-logo.png)}
+:root{--coral:#E4464F;--coral-ink:#C8323D;--navy:#3B465A;--ink:#1F2533;--muted:#5A6478;--blue:#2E86C1;--blue-50:#E3F3FC;
+ --green:#1F8F5F;--green-50:#E4F6EC;--red:#C8323D;--hand:'Kalam','Comic Sans MS',cursive;--script:'Caveat','Kalam',cursive;--ui:Poppins,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#F3F0E8;color:var(--ink)}
+.wrap{max-width:960px;margin:0 auto;padding:18px 12px 40px}
+.paper{position:relative;font-family:var(--hand);font-size:21px;line-height:1.45;background-color:#FFFDF6;border:1px solid #ECE6D6;border-radius:14px;padding:6px 18px 28px;
+ background-image:linear-gradient(90deg,transparent 46px,#F6C7CB 46px,#F6C7CB 48px,transparent 48px),repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px);
+ box-shadow:0 18px 40px -28px rgba(31,37,51,.45)}
+@media (min-width:700px){.paper{padding-left:70px;padding-right:30px}}
+@media (max-width:699px){.paper{background-image:repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px)}}
+.paper p{margin:.3rem 0}
+.mark{position:absolute;left:50%;transform:translateX(-50%);width:86%;max-width:760px;aspect-ratio:640/250;opacity:.25;pointer-events:none;z-index:0;background:var(--logo) center/contain no-repeat}
+.sec>*:not(.mark){position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0 0;flex-wrap:wrap}
+.top img{height:32px}
+.crumb{font-family:var(--ui);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.crumb b{color:var(--coral-ink)}
+.titlerow{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+h1{font-family:var(--script);font-weight:700;font-size:clamp(44px,8vw,64px);line-height:1;margin:14px 0 0;color:var(--navy)}
+.scrib{position:relative;display:inline-block}.scrib svg{position:absolute;left:0;bottom:-8px;width:100%;height:14px}
+.fcbtn{font-family:var(--ui);font-weight:700;font-size:15px;border-radius:9999px;padding:10px 20px;background:var(--coral);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+ box-shadow:0 6px 14px -8px rgba(200,50,61,.8)}
+.fcbtn:hover{background:var(--coral-ink)}
+.fcbtn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:none}
+.endrow{margin-top:26px;display:flex;justify-content:center}
+.sec{margin-top:30px;position:relative}
+h2{font-family:var(--script);font-weight:700;font-size:clamp(32px,5.5vw,40px);line-height:1.05;margin:0 0 6px;color:var(--navy);display:flex;align-items:center;gap:12px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;border:3px solid var(--coral);color:var(--coral-ink);display:grid;place-items:center;font-family:var(--hand);font-weight:700;font-size:20px;transform:rotate(-6deg)}
+.kw{list-style:none;margin:0;padding:0}
+.kw li{padding:2px 0}.kw li b.w{color:var(--c)}
+.rule{margin-top:8px;border-left:6px solid var(--green);background:var(--green-50);border-radius:6px;padding:6px 12px}
+.sticky{position:relative;margin:14px 0 8px;background:#FFF27A;padding:18px 20px 14px;border-radius:2px;max-width:680px;box-shadow:0 10px 18px -10px rgba(31,37,51,.35);transform:rotate(-.6deg)}
+.sticky::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;transform:translateX(-50%) rotate(2deg);background:rgba(228,70,79,.35)}
+.sticky p{margin:0;font-size:23px;line-height:1.4}
+.hl{background:linear-gradient(transparent 55%,rgba(228,70,79,.35) 55%);font-weight:700}
+.fig{margin:10px 0 0}
+.fig svg{width:100%;height:auto;display:block}
+.fig.wide svg{max-width:620px;margin:0 auto}
+.fig.wide{overflow-x:auto}@media (max-width:620px){.fig.wide svg{min-width:560px}}
+.formula{display:grid;grid-template-columns:1fr 200px;gap:16px;align-items:center}
+@media (max-width:620px){.formula{grid-template-columns:1fr}.formula .fig{max-width:200px}}
+.fbig{font-size:26px;font-weight:700;color:var(--navy);border:3px solid var(--navy);border-radius:12px 16px 12px 18px;background:#fff;padding:8px 16px;display:inline-block}
+.fbig small{display:block;font-size:19px;font-weight:400;color:var(--muted)}
+.flist{list-style:none;margin:8px 0 0;padding:0}.flist li{padding:2px 0}
+.flist li::before{content:"\2192  ";color:var(--coral-ink);font-weight:700}
+.chainrule{font-weight:700;color:var(--coral-ink)}
+.chain{margin-top:12px}
+.chain h3{font-family:var(--script);font-size:30px;margin:0;color:var(--navy);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.chain h3 .tag{font-family:var(--ui);font-size:13px;font-weight:700;background:var(--coral);color:#fff;border-radius:8px;padding:3px 9px}
+.chain h3 small{font-family:var(--hand);font-size:17px;color:var(--muted);font-weight:400}
+.chain ol{list-style:none;margin:2px 0 0;padding:0;counter-reset:c}
+.chain li{counter-increment:c;display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:start;padding:2px 0}
+.chain li::before{content:counter(c);width:28px;height:28px;margin-top:3px;border-radius:50%;background:var(--blue-50);border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:15px}
+.chain li.star span{background:#FFF8C5;border-radius:6px;padding:0 4px}
+.chain li.star span::after{content:" \2605";color:var(--coral-ink)}
+.worked{margin:6px 0 0 42px;border:2px dashed #B9C3D3;border-radius:10px;padding:6px 12px;background:#fff}
+.worked b.e{font-family:var(--ui);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block}
+.compare{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.two>div{background:#fff;border:2px solid #E2E5EA;border-radius:12px;padding:8px 14px}
+.two h4{margin:0;font-family:var(--script);font-size:28px}
+.graph{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:center}
+@media (max-width:700px){.graph{grid-template-columns:1fr}}
+.gkey{list-style:none;margin:0;padding:0}
+.gkey li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:3px 0}
+.gkey b.l{width:28px;height:28px;border-radius:50%;background:#FFF27A;border:2px solid var(--ink);display:grid;place-items:center;font-size:15px}
+.traps{list-style:none;margin:0;padding:0}
+.traps li{padding:3px 0}
+.traps .x{color:var(--red);font-weight:700}.traps s{color:var(--red);text-decoration-color:rgba(200,50,61,.6);text-decoration-thickness:2px}
+.traps .ok{color:var(--green);font-weight:700}
+.gl{font-family:var(--hand);font-size:.78em;font-weight:400;color:#5A6478;white-space:normal}
+.gl i[lang=ur]{font-family:'Noto Nastaliq Urdu',serif;font-style:normal;font-size:1em;line-height:1;color:#1F8F5F}
+.foot{margin-top:26px;text-align:center;font-family:var(--ui);font-size:12px;color:var(--muted)}
+/* flashcards page */
+.fc{margin-top:22px;display:grid;justify-items:center;gap:14px}
+.fc-count{font-family:var(--ui);font-size:14px;color:var(--muted);font-weight:600}
+.card{width:min(100%,600px);min-height:260px;perspective:1200px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.card .in{position:relative;width:100%;min-height:260px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:24px 28px 40px;display:grid;place-items:center;text-align:center;font-size:27px;line-height:1.35;
+ box-shadow:0 12px 24px -16px rgba(31,37,51,.5)}
+.card .front{background:#fff;border:3px solid var(--navy);color:var(--navy);font-weight:700}
+.card .back{background:#FFF27A;border:3px solid var(--ink);transform:rotateY(180deg)}
+.card .face small{position:absolute;bottom:12px;left:0;right:0;font-family:var(--ui);font-size:12px;color:var(--muted);font-weight:600}
+.fc-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{font-family:var(--ui);font-weight:600;font-size:15px;border-radius:9999px;padding:10px 20px;cursor:pointer;background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.again{border-color:var(--red);color:var(--red)}.btn.got{border-color:var(--green);color:#fff;background:var(--green)}
+.fc-done{font-size:26px;text-align:center;color:var(--green);font-weight:700}
+@media print{
+ @page{size:A4;margin:12mm}
+ .paper{zoom:.7;border:0;box-shadow:none;padding-bottom:0}
+ .fcbtn,.endrow{display:none!important}
+ .foot{margin-top:8px}.sec{margin-top:22px}
+ body{background:#fff}.wrap{padding:0;max-width:none}
+ h2,.chain h3,.chainrule{break-after:avoid}.chain,.fig,.graph,.sticky,.formula,.two{break-inside:avoid}
+ .sticky{transform:none}
+}
+</style></head><body><div class="wrap"><main class="paper"><div class="top"><div class="crumb"><b>Type 7</b> · Data · Data · asked 5 times</div><img src="/igcsecomputerscience/teach-me/assets/brand/olevels-logo.png" alt="olevels.com School"></div><div class="titlerow"><h1><span class="scrib">Pigpen cipher<svg viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M3 9 C 60 2, 120 13, 180 6 S 260 4, 297 8" stroke="#E4464F" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span></h1><a class="fcbtn" href="csc-t3-21-flashcards.html">&#127183; Do flashcards of this</a></div><section class="sec" id="s1"><div class="mark" aria-hidden="true" style="top:20px"></div><h2><span class="num">1</span>Key words</h2><ul class="kw"><li style="--c:#3B465A"><b class="w">Pigpen</b> = a cipher that uses grids and X shapes.</li><li style="--c:#2E86C1"><b class="w">substitution</b> = each letter is <b>replaced</b> by a symbol.</li><li style="--c:#D97706"><b class="w">symbol</b> = the lines round a cell, plus any dot.</li><li style="--c:#C8323D"><b class="w">dot</b> = shows the letter is in a <b>dotted</b> grid.</li><li style="--c:#1F8F5F"><b class="w">unique</b> = only one letter has that symbol.</li><li style="--c:#7C3AED"><b class="w">decrypt <small class="gl">(<i lang="ur" dir="rtl">خفیہ کوڈ کو واپس کھولنا</i>)</small></b> = turn symbols back into letters.</li></ul></section><section class="sec" id="s2"><div class="mark" aria-hidden="true" style="top:200px"></div><h2><span class="num">2</span>The idea</h2><div class="sticky"><p>Find the letter in the key.</p><p>Draw only the lines round its cell.</p><p><span class="hl">Do not forget the dot.</span></p></div></section><section class="sec" id="s3"><div class="mark" aria-hidden="true" style="top:120px"></div><h2><span class="num">3</span>Exam answers</h2><div class="chain"><h3><span class="tag">A</span>What kind of cipher?<small>(1 mark)</small></h3><ol><li class="star"><span>Pigpen is a <b>substitution</b> cipher.</span></li></ol></div><div class="chain"><h3><span class="tag">B</span>Letters into symbols<small>(1 mark each)</small></h3><ol><li class=""><span>Find the letter in the key.</span></li><li class="star"><span>Draw only the <b>lines bordering its cell</b>.</span></li><li class="star"><span>Add a <b>dot</b> if the grid is dotted.</span></li></ol><div class="worked"><b class="e">Example</b>The word MAY:<br><svg viewBox="0 0 300 80" width="300" height="80" style="max-width:100%" role="img" aria-label="Symbols for M, A and Y"><line x1="20" y1="10" x2="60" y2="10" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="60" y1="10" x2="60" y2="50" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="20" y1="50" x2="60" y2="50" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="30" r="4" fill="#C8323D"/><line x1="160" y1="10" x2="160" y2="50" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="120" y1="50" x2="160" y2="50" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="260" y1="10" x2="220" y2="30" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="220" y1="30" x2="260" y2="50" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><circle cx="248" cy="30" r="4" fill="#C8323D"/><text x="40" y="74" font-size="20" text-anchor="middle" fill="#1F2533">M</text><text x="140" y="74" font-size="20" text-anchor="middle" fill="#1F2533">A</text><text x="240" y="74" font-size="20" text-anchor="middle" fill="#1F2533">Y</text></svg></div></div><div class="chain"><h3><span class="tag">C</span>Symbols into letters<small>(2 or 3 marks)</small></h3><ol><li class=""><span>Match the <b>shape</b> to a cell.</span></li><li class="star"><span>Check for a <b>dot</b>.</span></li><li class=""><span>Write the letter. Spell words correctly.</span></li></ol></div><div class="chain"><h3><span class="tag">D</span>Is this a valid Pigpen key?<small>(3 marks)</small></h3><ol><li class="star"><span>State your decision: <b>yes</b> or no.</span></li><li class="star"><span><b>Every letter has a symbol</b>.</span></li><li class="star"><span>Each symbol is <b>unique</b>: only one letter.</span></li></ol></div></section><section class="sec" id="s4"><h2><span class="num">4</span>The usual key</h2><div class="fig wide"><svg viewBox="0 0 600 140" role="img" aria-label="Usual Pigpen key: A to I, J to R dotted, S to V, W to Z dotted"><line x1="45" y1="10" x2="45" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="85" y1="10" x2="85" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="5" y1="50" x2="125" y2="50" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="5" y1="90" x2="125" y2="90" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><text x="25" y="37" font-size="20" text-anchor="middle" fill="#1F2533">A</text><text x="65" y="37" font-size="20" text-anchor="middle" fill="#1F2533">B</text><text x="105" y="37" font-size="20" text-anchor="middle" fill="#1F2533">C</text><text x="25" y="77" font-size="20" text-anchor="middle" fill="#1F2533">D</text><text x="65" y="77" font-size="20" text-anchor="middle" fill="#1F2533">E</text><text x="105" y="77" font-size="20" text-anchor="middle" fill="#1F2533">F</text><text x="25" y="117" font-size="20" text-anchor="middle" fill="#1F2533">G</text><text x="65" y="117" font-size="20" text-anchor="middle" fill="#1F2533">H</text><text x="105" y="117" font-size="20" text-anchor="middle" fill="#1F2533">I</text><line x1="195" y1="10" x2="195" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="235" y1="10" x2="235" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="155" y1="50" x2="275" y2="50" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="155" y1="90" x2="275" y2="90" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><text x="175" y="32" font-size="20" text-anchor="middle" fill="#1F2533">J</text><circle cx="175" cy="42" r="4" fill="#C8323D"/><text x="215" y="32" font-size="20" text-anchor="middle" fill="#1F2533">K</text><circle cx="215" cy="42" r="4" fill="#C8323D"/><text x="255" y="32" font-size="20" text-anchor="middle" fill="#1F2533">L</text><circle cx="255" cy="42" r="4" fill="#C8323D"/><text x="175" y="72" font-size="20" text-anchor="middle" fill="#1F2533">M</text><circle cx="175" cy="82" r="4" fill="#C8323D"/><text x="215" y="72" font-size="20" text-anchor="middle" fill="#1F2533">N</text><circle cx="215" cy="82" r="4" fill="#C8323D"/><text x="255" y="72" font-size="20" text-anchor="middle" fill="#1F2533">O</text><circle cx="255" cy="82" r="4" fill="#C8323D"/><text x="175" y="112" font-size="20" text-anchor="middle" fill="#1F2533">P</text><circle cx="175" cy="122" r="4" fill="#C8323D"/><text x="215" y="112" font-size="20" text-anchor="middle" fill="#1F2533">Q</text><circle cx="215" cy="122" r="4" fill="#C8323D"/><text x="255" y="112" font-size="20" text-anchor="middle" fill="#1F2533">R</text><circle cx="255" cy="122" r="4" fill="#C8323D"/><line x1="315" y1="10" x2="435" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="435" y1="10" x2="315" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><text x="375" y="35" font-size="20" text-anchor="middle" fill="#1F2533">S</text><text x="337" y="77" font-size="20" text-anchor="middle" fill="#1F2533">T</text><text x="413" y="77" font-size="20" text-anchor="middle" fill="#1F2533">U</text><text x="375" y="123" font-size="20" text-anchor="middle" fill="#1F2533">V</text><line x1="465" y1="10" x2="585" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><line x1="585" y1="10" x2="465" y2="130" stroke="#3B465A" stroke-width="3" stroke-linecap="round"/><text x="525" y="30" font-size="20" text-anchor="middle" fill="#1F2533">W</text><circle cx="525" cy="40" r="4" fill="#C8323D"/><text x="487" y="72" font-size="20" text-anchor="middle" fill="#1F2533">X</text><circle cx="487" cy="82" r="4" fill="#C8323D"/><text x="563" y="72" font-size="20" text-anchor="middle" fill="#1F2533">Y</text><circle cx="563" cy="82" r="4" fill="#C8323D"/><text x="525" y="118" font-size="20" text-anchor="middle" fill="#1F2533">Z</text><circle cx="525" cy="128" r="4" fill="#C8323D"/></svg></div><p>Use the key in the question. Layouts can differ.</p></section><section class="sec" id="s5"><h2><span class="num">5</span>Don't write</h2><ul class="traps"><li><span class="x">&#10007;</span> <s>No dot on a letter from a dotted grid.</s> <span class="ok">&#10003;</span> D and M differ <b>only by the dot</b>.</li><li><span class="x">&#10007;</span> <s>A full square for every grid letter.</s> <span class="ok">&#10003;</span> Only <b>E or N</b> have four sides here.</li><li><span class="x">&#10007;</span> <s>A mirror image of the symbol.</s> <span class="ok">&#10003;</span> Check which sides are <b>left and right</b>.</li><li><span class="x">&#10007;</span> <s>&ldquo;Pigpen is a shift cipher.&rdquo;</s> <span class="ok">&#10003;</span> It is a <b>substitution</b> cipher.</li></ul></section><div class="endrow"><a class="fcbtn" href="csc-t3-21-flashcards.html">&#127183; Do flashcards of this</a></div><p class="foot">&copy; 2026 olevels.com School</p></main></div></body></html>
