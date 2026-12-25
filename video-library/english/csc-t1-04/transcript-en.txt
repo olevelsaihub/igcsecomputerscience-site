@@ -1,11 +1,21 @@
-Idea. Imagine a recipe that says bake for three hundred minutes instead of thirty. You can follow every step, but the cake burns. In an algorithm, this is a logic error: it runs, but the result is wrong. Most exam errors are one of four kinds. A boundary that uses the wrong comparison. A loop that goes past the end of an array. A counter that is replaced instead of increased. Or a stopping value counted as data. Array indexes start at zero. This array has seven items, so its indexes go from zero to six. LENGTH is seven, so index seven does not exist.
-
-Method. First, read what the algorithm should do, and note the expected result. Then dry-run it with the test data. The first row where a value goes wrong points to the faulty line. Then write the corrected line in full, in the same pseudocode style, changing only the faulty part. Finally, run the test data again with your fix.
-
-Worked example. Here is a real question from Paper 1 in June 2024. The algorithm should count how many trains were early, on time, or late. There are four errors. This part asks for the correct code for line eleven, for one mark. Here is Figure 2. It stores seven arrival times, then loops through them. Line ten and below count the late and early trains, and lines twenty-two to twenty-four display the totals. Look at line eleven. It sets late to arrival of index. That copies the number of minutes into late, replacing what was there. Dry-run it, row by row. The early train changes nothing. The train one minute late makes late one. The train five minutes late makes late five, not two. Then the on-time train makes late zero, wiping it out, and the next early train changes nothing. The last two make it four, then one. Late should end at four, but it ends at one. So the corrected line is: set late to late plus one. Now late counts each late train. This explanation is by olevels.com, not an official mark scheme. The other three faults follow the same suspects. Line eight must stop at the last index. Line ten must use greater than zero, so on time is not late. Line twenty-three must work out the on-time trains. Check with the data. Four trains are late, two are early, and seven take away six leaves one on time.
-
-Common mistake. A common mistake is writing only the changed part. The question asks for the line, so write it in full. Another mistake is using LENGTH as the last index. The last index is LENGTH minus one, so the loop must stop before LENGTH.
-
-Your turn. Now you try. This algorithm should count the scores of fifty or more. It displays two, but the answer should be three. Give the line number of the error, and write the corrected line. Pause here and work it out.
-
-Answer. Dry-run it. Sixty-two counts. Fifty is not greater than fifty, so it is not counted, but it should be. That is the first wrong row. The error is on line five. The corrected line is: if scores of i is greater than or equal to fifty, then. Now fifty is counted, and the output is three. Remember the method: know the expected result, dry-run to the first wrong row, then write the full fixed line and test it again. Now try the practice questions for this type.
+Think of cooking roti. You follow every step, but you leave it on the tawa far too long. The steps ran, yet the roti is burnt.
+In computing, this is a logic error. It means the program runs without stopping you, but gives a wrong result.
+Picture pigeonholes for your class copies, numbered from zero. An array is a list like that. Each place has a number called its index. Seven items means the numbers go from zero to six.
+There is no place number seven. So a loop must stop before it goes past the end. In the exam, you write: while index is less than the length of arrival.
+Copy these fixes. To count one more late train, you write: set late to late plus one. The scheme calls this: late is incremented, which means it goes up by one.
+To count only late ones, test arrival at index is greater than zero.
+When a loop needs two tests together, the mark is for the use of the AND operator. AND means both must be true.
+Step one. Read what the algorithm should do, and note the answer you expect.
+Step two. Try it by hand with the data. The first wrong value points to the faulty line.
+Step three. Write the whole corrected line, changing only the broken part. Keep it in the same style.
+Exam trap! Writing only the changed bit, such as plus one, is not enough. Write the full line.
+Second trap. Saying the score is not accurate is not enough on its own. Say why.
+A real exam question, June twenty twenty-four, Paper one. The algorithm in Figure two has been created to calculate and output the total number of trains that were early, on time or late. Write the correct code for line eleven. One mark.
+Here are the key lines. The last one is line eleven. It copies the minutes into late, so late does not count the trains at all.
+Try it. A train five minutes late makes late five, not one more. So the fix is to add one each time.
+Here is the mark scheme. One mark: late goes up by one.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper two. Martha's quiz sets score to zero on line eight, inside the loop. Explain the problem this error will cause. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The final score is not accurate, because the score is resetting. It keeps going back to zero each time round the loop.
+Remember. Find the first wrong value. Then write the whole fixed line, or say the problem and why.

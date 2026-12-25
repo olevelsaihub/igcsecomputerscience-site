@@ -1,46 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.980
-Idea. Think of a kitchen. Flour goes in a jar, eggs in a box, and milk in a bottle. Each container suits one kind of thing. A computer is the same. Every value is stored with a data type, which says what kind of value it is and what can be done with it.
+00:00:01.200 --> 00:00:18.416
+Think about a school register. There is a roll number, a fee, a name, and a mark for here or not here. These are different kinds of things. A computer also needs to know the kind of each value. That kind is its data type.
 
-00:00:17.550 --> 00:00:36.237
-There are five data types to know. An integer is a whole number, like nineteen. A real number has a decimal part, like four point five. A Boolean is only True or False. A char is one single character, like a capital A. A string is a run of characters, like the word Hello.
+00:00:19.366 --> 00:00:30.574
+A whole number, like nineteen, is an integer. A number with a decimal point, like four point five, is real. In Python, real is called float.
 
-00:00:36.800 --> 00:00:57.736
-In Python, it looks like this. Hours equals nineteen is an integer. Price equals three five six point two five is a real, which Python calls a float. Member equals True is a Boolean. Grade holds one character, so it is a char, and name holds a string. Text always sits inside quotation marks.
+00:00:31.174 --> 00:00:37.236
+A Boolean is like a light switch. It only has two values, True or False.
 
-00:00:58.850 --> 00:01:14.766
-Method. Ask three questions in order. Is it True or False? Then it is a Boolean. Is it a number? A whole number is an integer, and any decimal point makes it real. Is it text? One character is a char. More than one is a string.
+00:00:38.186 --> 00:00:51.245
+One single letter, number or symbol, like a capital A, is a char, short for character. Many characters together, like a name, is a string. Text goes inside quotation marks.
 
-00:01:15.350 --> 00:01:27.817
-If you must justify, point to the feature you used. For a real, say it has a decimal part, or that it is made by multiplying by nought point five. Saying it is a number is not enough.
+00:00:53.995 --> 00:01:01.966
+Copy these. An integer. A real, also called float. A Boolean, also called bool.
 
-00:01:28.950 --> 00:01:42.751
-Worked example. Here is a real question from Paper 2 in June 2024. Complete the table to show the data type for each item: forty-five point eight two, and True. It is worth two marks.
+00:01:02.566 --> 00:01:10.642
+For an example of a char, write any single letter, number or symbol. For a real, write a number with a decimal point.
 
-00:01:43.350 --> 00:01:52.309
-The first item is forty-five point eight two. It is a number with a decimal point, so it is a real number. In Python this is a float.
+00:01:13.392 --> 00:01:19.902
+Step one. Look at the value. Is it True or False? Then it is a Boolean.
 
-00:01:52.900 --> 00:02:00.494
-The second item is True, with no quotation marks. True is one of only two possible values, so it is a Boolean.
+00:01:20.502 --> 00:01:26.885
+Step two. Is it a number? Whole means integer. A decimal point means real.
 
-00:02:01.050 --> 00:02:17.809
-You can check this in Python. The type function shows float for forty-five point eight two, and bool, short for Boolean, for True. So write real, then Boolean, for one mark each. This explanation is by olevels.com, not an official mark scheme.
+00:01:27.485 --> 00:01:34.665
+Step three. Is it text? One character is a char. More than one is a string.
 
-00:02:18.950 --> 00:02:25.584
-Common mistake. A common mistake is calling True a string. Without quotation marks, True is a Boolean.
+00:01:35.265 --> 00:01:47.456
+If the question says justify, give a reason from the value. For example, because it could be a number with decimal places. Or, because real times integer equals real.
 
-00:02:26.150 --> 00:02:32.709
-Another mistake is giving a whole word as an example of a char. A char is one character only.
+00:01:50.206 --> 00:01:59.335
+Exam trap! True is not a string. The scheme says: do not accept string for True. It is a Boolean.
 
-00:02:33.850 --> 00:02:47.297
-Your turn. Now you try. Give the best data type for four values: the letter Q in quotation marks, seventeen, three point nought, and seventeen inside quotation marks. Pause here and work it out.
+00:01:59.935 --> 00:02:12.597
+Second trap. A char holds one character only. So a whole word is a wrong example. Money like eighteen point seven five is not an integer. It is real.
 
-00:02:48.400 --> 00:02:55.601
-Answer. The letter Q is one character, so it is a char. Seventeen is a whole number, so it is an integer.
+00:02:15.347 --> 00:02:30.067
+A real exam question, June twenty twenty-four, Paper two. Complete the table to show the data type for each item. The items are forty-five point eight two, and True. Two marks.
 
-00:02:56.200 --> 00:03:08.327
-Three point nought has a decimal point, so it is real, even though its value is whole. Seventeen inside quotation marks is text, so it is a string. You cannot do sums with it.
+00:02:30.667 --> 00:02:42.418
+Forty-five point eight two has a decimal point, so it is real. True has no quotation marks. It is one of only two values, so it is Boolean.
 
-00:03:08.900 --> 00:03:19.734
-Remember the method: is it True or False, is it a number, or is it text? Then justify with the feature you spotted. Now try the practice questions for this type.
+00:02:43.368 --> 00:02:46.999
+Here is the mark scheme. One mark for each correct cell.
+
+00:02:47.599 --> 00:02:50.384
+Take a moment... and read the mark scheme.
+
+00:03:01.134 --> 00:03:20.437
+Your turn! June twenty twenty-five, Paper two. A payslip shows pay rate eighteen point seven five, hours nineteen, and total pay three hundred and fifty-six point two five. Give one data type shown, and give an example value. Two marks.
+
+00:03:21.037 --> 00:03:25.284
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:31.034 --> 00:03:44.002
+Answer. One mark for the type, one for a matching example. You could write real, with pay rate, eighteen point seven five. Or integer, with hours, nineteen.
+
+00:03:44.602 --> 00:03:52.475
+Remember. True or False, number, or text? Then make sure the example matches the data type you named.

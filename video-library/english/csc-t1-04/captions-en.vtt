@@ -1,55 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.629
-Idea. Imagine a recipe that says bake for three hundred minutes instead of thirty. You can follow every step, but the cake burns. In an algorithm, this is a logic error: it runs, but the result is wrong.
+00:00:01.200 --> 00:00:10.878
+Think of cooking roti. You follow every step, but you leave it on the tawa far too long. The steps ran, yet the roti is burnt.
 
-00:00:14.200 --> 00:00:29.036
-Most exam errors are one of four kinds. A boundary that uses the wrong comparison. A loop that goes past the end of an array. A counter that is replaced instead of increased. Or a stopping value counted as data.
+00:00:11.478 --> 00:00:19.364
+In computing, this is a logic error. It means the program runs without stopping you, but gives a wrong result.
 
-00:00:29.600 --> 00:00:40.233
-Array indexes start at zero. This array has seven items, so its indexes go from zero to six. LENGTH is seven, so index seven does not exist.
+00:00:20.314 --> 00:00:33.356
+Picture pigeonholes for your class copies, numbered from zero. An array is a list like that. Each place has a number called its index. Seven items means the numbers go from zero to six.
 
-00:00:41.350 --> 00:00:53.347
-Method. First, read what the algorithm should do, and note the expected result. Then dry-run it with the test data. The first row where a value goes wrong points to the faulty line.
+00:00:33.956 --> 00:00:45.083
+There is no place number seven. So a loop must stop before it goes past the end. In the exam, you write: while index is less than the length of arrival.
 
-00:00:53.900 --> 00:01:03.626
-Then write the corrected line in full, in the same pseudocode style, changing only the faulty part. Finally, run the test data again with your fix.
+00:00:47.833 --> 00:01:00.349
+Copy these fixes. To count one more late train, you write: set late to late plus one. The scheme calls this: late is incremented, which means it goes up by one.
 
-00:01:04.750 --> 00:01:21.175
-Worked example. Here is a real question from Paper 1 in June 2024. The algorithm should count how many trains were early, on time, or late. There are four errors. This part asks for the correct code for line eleven, for one mark.
+00:01:00.949 --> 00:01:05.706
+To count only late ones, test arrival at index is greater than zero.
 
-00:01:21.750 --> 00:01:33.945
-Here is Figure 2. It stores seven arrival times, then loops through them. Line ten and below count the late and early trains, and lines twenty-two to twenty-four display the totals.
+00:01:06.306 --> 00:01:14.193
+When a loop needs two tests together, the mark is for the use of the AND operator. AND means both must be true.
 
-00:01:34.500 --> 00:01:42.563
-Look at line eleven. It sets late to arrival of index. That copies the number of minutes into late, replacing what was there.
+00:01:16.943 --> 00:01:22.398
+Step one. Read what the algorithm should do, and note the answer you expect.
 
-00:01:43.150 --> 00:02:04.472
-Dry-run it, row by row. The early train changes nothing. The train one minute late makes late one. The train five minutes late makes late five, not two. Then the on-time train makes late zero, wiping it out, and the next early train changes nothing. The last two make it four, then one. Late should end at four, but it ends at one.
+00:01:22.998 --> 00:01:29.828
+Step two. Try it by hand with the data. The first wrong value points to the faulty line.
 
-00:02:05.050 --> 00:02:15.941
-So the corrected line is: set late to late plus one. Now late counts each late train. This explanation is by olevels.com, not an official mark scheme.
+00:01:30.428 --> 00:01:37.790
+Step three. Write the whole corrected line, changing only the broken part. Keep it in the same style.
 
-00:02:16.500 --> 00:02:30.621
-The other three faults follow the same suspects. Line eight must stop at the last index. Line ten must use greater than zero, so on time is not late. Line twenty-three must work out the on-time trains.
+00:01:40.540 --> 00:01:48.369
+Exam trap! Writing only the changed bit, such as plus one, is not enough. Write the full line.
 
-00:02:31.200 --> 00:02:37.545
-Check with the data. Four trains are late, two are early, and seven take away six leaves one on time.
+00:01:48.969 --> 00:01:55.241
+Second trap. Saying the score is not accurate is not enough on its own. Say why.
 
-00:02:38.650 --> 00:02:46.629
-Common mistake. A common mistake is writing only the changed part. The question asks for the line, so write it in full.
+00:01:57.991 --> 00:02:15.457
+A real exam question, June twenty twenty-four, Paper one. The algorithm in Figure two has been created to calculate and output the total number of trains that were early, on time or late. Write the correct code for line eleven. One mark.
 
-00:02:47.200 --> 00:02:55.519
-Another mistake is using LENGTH as the last index. The last index is LENGTH minus one, so the loop must stop before LENGTH.
+00:02:16.407 --> 00:02:25.140
+Here are the key lines. The last one is line eleven. It copies the minutes into late, so late does not count the trains at all.
 
-00:02:56.650 --> 00:03:10.985
-Your turn. Now you try. This algorithm should count the scores of fifty or more. It displays two, but the answer should be three. Give the line number of the error, and write the corrected line. Pause here and work it out.
+00:02:25.740 --> 00:02:34.011
+Try it. A train five minutes late makes late five, not one more. So the fix is to add one each time.
 
-00:03:12.100 --> 00:03:21.933
-Answer. Dry-run it. Sixty-two counts. Fifty is not greater than fifty, so it is not counted, but it should be. That is the first wrong row.
+00:02:34.961 --> 00:02:39.138
+Here is the mark scheme. One mark: late goes up by one.
 
-00:03:22.500 --> 00:03:33.223
-The error is on line five. The corrected line is: if scores of i is greater than or equal to fifty, then. Now fifty is counted, and the output is three.
+00:02:39.738 --> 00:02:42.523
+Take a moment... and read the mark scheme.
 
-00:03:33.800 --> 00:03:45.265
-Remember the method: know the expected result, dry-run to the first wrong row, then write the full fixed line and test it again. Now try the practice questions for this type.
+00:02:53.273 --> 00:03:06.853
+Your turn! June twenty twenty-five, Paper two. Martha's quiz sets score to zero on line eight, inside the loop. Explain the problem this error will cause. Two marks.
+
+00:03:07.453 --> 00:03:11.700
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:17.450 --> 00:03:26.212
+Answer. The final score is not accurate, because the score is resetting. It keeps going back to zero each time round the loop.
+
+00:03:26.812 --> 00:03:35.196
+Remember. Find the first wrong value. Then write the whole fixed line, or say the problem and why.

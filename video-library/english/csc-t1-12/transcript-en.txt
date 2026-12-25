@@ -1,11 +1,22 @@
-Idea. Think about making a cup of tea. You boil the water, put a tea bag in a cup, pour the water in, then wait. Each step is clear, and the order matters. A precise, ordered list of steps that solves a problem is called an algorithm. The same algorithm can be written down in four ways: as a flowchart, as pseudocode, as a written description in plain English, or as program code. A flowchart draws the steps as shapes joined by arrows. A rounded box is start or stop. A parallelogram is input or output. A rectangle is a process, and a diamond is a decision. You need no programming knowledge to follow it. Pseudocode looks like code, but it uses plain English words such as SET, WHILE and SEND. It is not tied to the exact rules, called the syntax, of any one language. Here, the loop makes three cups of tea. To test an algorithm, we use a trace table. It has a column for each variable and output. Each row shows the values as the algorithm runs. We fill it in by hand to follow the logic and find logic errors.
-
-Method. First, work out exactly what is being asked. Is it a definition, a feature, a benefit, or a choice of method for an audience? Each needs a different short answer. For a choice, name the method first. Then give a reason that fits the audience. The reason only scores if a suitable method has been named. In multiple choice, rule out options that are not ways of writing an algorithm. A truth table tests logic. A cipher is for encryption. A simulation models the real world.
-
-Worked example. Here is a real question from Paper 1 in June 2023. A programmer is showing a new algorithm to some non-technical managers. State a suitable method for writing it, and justify your answer. It is worth two marks. Start with the audience. The managers are non-technical, so they do not know any programming language. We need a method they can follow without code. A flowchart is the best choice. Each step is a shape, joined by arrows, so anyone can follow the order and the decisions. So the answer is: method, flowchart. Justification: it shows the steps visually with shapes and arrows, so the managers can follow it without knowing any code syntax. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is saying an algorithm is a program. A program is only one way to write an algorithm down. Another mistake is a reason that does not fit the audience. Saying pseudocode is close to real code does not help managers who cannot read code.
-
-Your turn. Now you try. A team of programmers will turn an algorithm into both Python and Java. State a suitable method for writing the algorithm, and justify your answer. Pause here and work it out.
-
-Answer. The audience is programmers, so they can read code. Pseudocode suits them. It has the structure of code, but it is not tied to the syntax of one language, so it can be turned into Python or Java. Remember the method: decide who the audience is, name the method, then give a reason that fits them. Now try the practice questions for this type.
+Think about making roti at home. First you make the dough. Then you roll it. Then you cook it on the tawa. Clear steps, in order, that finish a job. That is an algorithm.
+In the exam, you write: a step-by-step description of a process that completes a task.
+You can write the same steps in different ways. Shapes joined by arrows make a flowchart. Short lines that look like code, but use English words, are pseudocode. And real code, like Python, is program code.
+How do you know your steps work? Think of a cricket scorer, writing the score ball by ball. A trace table is like that. It records each value as the algorithm runs. A variable means a named value that can change.
+In the exam, you write: helps detect logic errors. A logic error is a mistake that gives a wrong result.
+Copy these. Another way to say algorithm: a set of instructions that describes how to get something done.
+In a trace table, each column represents a variable or output. Rows show how the values of variables change. And values are filled in by hand.
+A trace table also helps you visualise, or picture, how the algorithm works.
+Step one. What does the question want? A meaning, a feature, a benefit, or a choice of method? Give one point for each mark.
+Step two. For a choice, name the method first. The scheme says: a valid method must be specified first.
+Step three. Give a reason that fits the audience. The audience means the people who will read it.
+Exam trap! In a multiple choice question, a cipher is a form of encryption. That means hiding a message. A truth table is a method of testing. Neither one is a way to write an algorithm.
+Second trap. If the question already gives you a benefit, like recording outputs, do not write it again. Give a different one, such as: helps detect logic errors.
+A real exam question, June twenty twenty-three, Paper one. A programmer is showing a new algorithm to a group of non-technical managers. State an appropriate method for writing the algorithm. Justify your answer. Two marks.
+Non-technical means they do not know code. So pick a flowchart. Why? It is a picture, so they do not need to understand any syntax. Syntax means the exact rules of a coding language.
+Here is the mark scheme. One mark for the method, one mark for a reason.
+Take a moment... and read the mark scheme.
+The scheme also accepts pseudocode, structured English, or a written description. Then the reason can be: it uses English language words.
+Your turn! June twenty twenty-three, Paper two. Trace tables can be used with flowcharts or pseudocode. Give two characteristics of a trace table. Two marks. Characteristics means what it is like.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any two of these. Each column represents a variable or output. Rows show how the values change. Values are filled in by hand.
+Remember. An algorithm is steps that complete a task. For a choice, name the method first, then give a reason that fits the audience.

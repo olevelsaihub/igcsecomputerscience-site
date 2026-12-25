@@ -1,11 +1,24 @@
-Idea. Think about a football scoreboard. It starts at nil, nil. Each time a goal is scored, only that team's number changes. A trace table works the same way for the variables in an algorithm. Dry-running means following an algorithm line by line, with real values, exactly as the computer would. This algorithm adds up the numbers one, two and three. Total starts at zero. When i is one, total becomes one. When i is two, total becomes three. When i is three, total becomes six. After the loop, six is output.
-
-Method. First, write the starting value of every variable in the first row. Then read the inputs one at a time, and follow the lines in order. At every IF, WHILE or UNTIL, work out whether the condition is true or false using the current values. Write a new value only in the column that changes. When an output happens, write the exact message and value. Stop when the loop says stop, but run the lines after the loop too.
-
-Worked example. Here is a real question from Paper 1 in June 2022. Reba's game algorithm reads colours until minus one is input. Complete the trace table to show the outputs. It is worth four marks. All five variables start at zero or empty. Each pass reads a colour. Red adds one to RedPoints. Orange adds eight to OrangePoints, and one to NumOranges. Row one holds the starting values. Input red: RedPoints becomes one. Input orange: OrangePoints becomes eight and NumOranges becomes one. Red, then red again: RedPoints becomes two, then three. Orange: OrangePoints becomes sixteen, and NumOranges becomes two. Minus one is read inside the loop, but it is neither red nor orange, so nothing changes. Back at the top, Colour is minus one, so the loop ends. Score is three plus sixteen, which is nineteen. Three outputs follow. Score nineteen. Number of reds three. And number of oranges sixteen, because line twenty-three sends OrangePoints, not NumOranges. That is why Reba is surprised. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is skipping the row for minus one. The stopping value is read inside the loop, so that pass still runs. The test only happens back at the top. Another mistake is copying every value into every row. Write only the value that changed, so each step is clear.
-
-Your turn. Now you try. The inputs are seven, four, six, then zero. Complete a trace table for n, total and count, and give the output. Pause here and work it out.
-
-Answer. Total and count start at zero. Seven is read: total becomes seven, count one. Four: total eleven, count two. Six: total seventeen, count three. Zero is read, so the loop ends and zero is not added. The output is seventeen DIV three, which is five, because three goes into seventeen five whole times. Remember the method: starting values first, test every condition with the current values, write only what changes, then finish the lines after the loop. Now try the practice questions for this type.
+Think of a cricket scorer. The score starts at zero. After each ball, he writes only what has changed. A trace table does the same for an algorithm. An algorithm is a set of steps that finishes a job.
+Dry-running means you act as the computer. You follow the steps one line at a time, with real values. A variable is a named value that can change. This code adds one, two and three.
+Total starts at zero. When i is one, total is one. When i is two, total is three. When i is three, total is six. Then six is output, which means shown on the screen.
+Copy these. Marks are for each correct change. A correct increment at count equals count plus one. Increment means add one.
+Then: two correct outputs, and two correct decisions. A decision is a yes or no test, written as true or false.
+And a correct change for every line that gives a variable a new value.
+Step one. Write the starting value of every variable in the first row.
+Step two. Follow the lines in order. At every test, decide true or false with the values you have now.
+Step three. Write a value only where it changes. Write each output at the moment it happens.
+Step four. When the loop stops, run the lines after it too, and read off the answer.
+Exam trap! The order matters. Number one takes the old value of number two, before number two changes.
+Second trap. A test with less than is not the same as less than or equal. Check the edge value carefully.
+Third trap. Do not copy every value into every row. It hides which step made the change.
+A real exam question, November twenty twenty-one, Paper one. Number one starts at one. Number two equals number one. Count starts at zero. Complete the trace table for the algorithm. Five marks.
+First row. Number one is one, number two is one, Count is zero. The output is one, one. Is count two? False.
+Number three is one plus one, which is two. Output two. Number one becomes one, number two becomes two. Count is one. Not two yet, so False.
+Again. Number three is two plus one, which is three. Output three. Number one is two, number two is three. Count is two. True, so it stops.
+Here is the mark scheme. One mark for each.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper two. Read the code. Complete the table to show the output for each set of inputs: eighty-eight and eighteen, seventeen and eighteen, twelve and nineteen. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Eighty-eight and eighteen give State two, because eighteen is over twelve and eighty-eight is over twenty.
+Seventeen and eighteen fail every test, so State four. Twelve and nineteen pass the first test, so State one.
+Remember. Starting values first, test with the values you have now. Write what changes, and every output.

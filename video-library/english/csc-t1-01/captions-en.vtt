@@ -1,55 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.857
-Idea. Think about a football scoreboard. It starts at nil, nil. Each time a goal is scored, only that team's number changes. A trace table works the same way for the variables in an algorithm.
+00:00:01.200 --> 00:00:14.891
+Think of a cricket scorer. The score starts at zero. After each ball, he writes only what has changed. A trace table does the same for an algorithm. An algorithm is a set of steps that finishes a job.
 
-00:00:13.450 --> 00:00:24.349
-Dry-running means following an algorithm line by line, with real values, exactly as the computer would. This algorithm adds up the numbers one, two and three.
+00:00:15.841 --> 00:00:29.774
+Dry-running means you act as the computer. You follow the steps one line at a time, with real values. A variable is a named value that can change. This code adds one, two and three.
 
-00:00:24.900 --> 00:00:36.518
-Total starts at zero. When i is one, total becomes one. When i is two, total becomes three. When i is three, total becomes six. After the loop, six is output.
+00:00:30.374 --> 00:00:44.729
+Total starts at zero. When i is one, total is one. When i is two, total is three. When i is three, total is six. Then six is output, which means shown on the screen.
 
-00:00:37.650 --> 00:00:47.057
-Method. First, write the starting value of every variable in the first row. Then read the inputs one at a time, and follow the lines in order.
+00:00:47.479 --> 00:00:57.735
+Copy these. Marks are for each correct change. A correct increment at count equals count plus one. Increment means add one.
 
-00:00:47.650 --> 00:00:58.315
-At every IF, WHILE or UNTIL, work out whether the condition is true or false using the current values. Write a new value only in the column that changes.
+00:00:58.335 --> 00:01:07.408
+Then: two correct outputs, and two correct decisions. A decision is a yes or no test, written as true or false.
 
-00:00:58.900 --> 00:01:06.932
-When an output happens, write the exact message and value. Stop when the loop says stop, but run the lines after the loop too.
+00:01:08.008 --> 00:01:12.203
+And a correct change for every line that gives a variable a new value.
 
-00:01:08.050 --> 00:01:23.344
-Worked example. Here is a real question from Paper 1 in June 2022. Reba's game algorithm reads colours until minus one is input. Complete the trace table to show the outputs. It is worth four marks.
+00:01:14.953 --> 00:01:19.816
+Step one. Write the starting value of every variable in the first row.
 
-00:01:23.900 --> 00:01:35.461
-All five variables start at zero or empty. Each pass reads a colour. Red adds one to RedPoints. Orange adds eight to OrangePoints, and one to NumOranges.
+00:01:20.416 --> 00:01:28.609
+Step two. Follow the lines in order. At every test, decide true or false with the values you have now.
 
-00:01:36.050 --> 00:01:46.683
-Row one holds the starting values. Input red: RedPoints becomes one. Input orange: OrangePoints becomes eight and NumOranges becomes one.
+00:01:29.209 --> 00:01:36.148
+Step three. Write a value only where it changes. Write each output at the moment it happens.
 
-00:01:47.250 --> 00:01:56.436
-Red, then red again: RedPoints becomes two, then three. Orange: OrangePoints becomes sixteen, and NumOranges becomes two.
+00:01:36.748 --> 00:01:43.121
+Step four. When the loop stops, run the lines after it too, and read off the answer.
 
-00:01:57.000 --> 00:02:10.387
-Minus one is read inside the loop, but it is neither red nor orange, so nothing changes. Back at the top, Colour is minus one, so the loop ends. Score is three plus sixteen, which is nineteen.
+00:01:45.871 --> 00:01:54.274
+Exam trap! The order matters. Number one takes the old value of number two, before number two changes.
 
-00:02:10.950 --> 00:02:29.049
-Three outputs follow. Score nineteen. Number of reds three. And number of oranges sixteen, because line twenty-three sends OrangePoints, not NumOranges. That is why Reba is surprised. This explanation is by olevels.com, not an official mark scheme.
+00:01:54.874 --> 00:02:03.759
+Second trap. A test with less than is not the same as less than or equal. Check the edge value carefully.
 
-00:02:30.150 --> 00:02:42.042
-Common mistake. A common mistake is skipping the row for minus one. The stopping value is read inside the loop, so that pass still runs. The test only happens back at the top.
+00:02:04.359 --> 00:02:12.016
+Third trap. Do not copy every value into every row. It hides which step made the change.
 
-00:02:42.600 --> 00:02:49.938
-Another mistake is copying every value into every row. Write only the value that changed, so each step is clear.
+00:02:14.766 --> 00:02:30.099
+A real exam question, November twenty twenty-one, Paper one. Number one starts at one. Number two equals number one. Count starts at zero. Complete the trace table for the algorithm. Five marks.
 
-00:02:51.050 --> 00:03:02.764
-Your turn. Now you try. The inputs are seven, four, six, then zero. Complete a trace table for n, total and count, and give the output. Pause here and work it out.
+00:02:31.049 --> 00:02:42.565
+First row. Number one is one, number two is one, Count is zero. The output is one, one. Is count two? False.
 
-00:03:03.900 --> 00:03:15.658
-Answer. Total and count start at zero. Seven is read: total becomes seven, count one. Four: total eleven, count two. Six: total seventeen, count three.
+00:02:43.165 --> 00:02:56.799
+Number three is one plus one, which is two. Output two. Number one becomes one, number two becomes two. Count is one. Not two yet, so False.
 
-00:03:16.250 --> 00:03:27.768
-Zero is read, so the loop ends and zero is not added. The output is seventeen DIV three, which is five, because three goes into seventeen five whole times.
+00:02:57.399 --> 00:03:11.986
+Again. Number three is two plus one, which is three. Output three. Number one is two, number two is three. Count is two. True, so it stops.
 
-00:03:28.350 --> 00:03:41.266
-Remember the method: starting values first, test every condition with the current values, write only what changes, then finish the lines after the loop. Now try the practice questions for this type.
+00:03:12.936 --> 00:03:15.980
+Here is the mark scheme. One mark for each.
+
+00:03:16.580 --> 00:03:19.365
+Take a moment... and read the mark scheme.
+
+00:03:30.115 --> 00:03:46.633
+Your turn! June twenty twenty-three, Paper two. Read the code. Complete the table to show the output for each set of inputs: eighty-eight and eighteen, seventeen and eighteen, twelve and nineteen. Three marks.
+
+00:03:47.233 --> 00:03:51.480
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:57.230 --> 00:04:05.007
+Answer. Eighty-eight and eighteen give State two, because eighteen is over twelve and eighty-eight is over twenty.
+
+00:04:05.607 --> 00:04:14.189
+Seventeen and eighteen fail every test, so State four. Twelve and nineteen pass the first test, so State one.
+
+00:04:14.789 --> 00:04:23.469
+Remember. Starting values first, test with the values you have now. Write what changes, and every output.

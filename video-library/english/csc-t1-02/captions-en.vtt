@@ -1,49 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.176
-Idea. You cannot see inside a dishwasher. But dirty plates go in, and clean plates come out. So you know its job: washing dishes. To find the purpose of an algorithm, we do the same. Compare what goes in with what comes out.
+00:00:01.200 --> 00:00:10.592
+Think of a chai dhaba. Milk, tea leaves and sugar go in. Hot chai comes out. So you know the job: making chai.
 
-00:00:15.750 --> 00:00:24.388
-Here is a short algorithm. Do not read it line by line in your answer. Instead, run it with a tiny input and watch what happens.
+00:00:11.192 --> 00:00:22.431
+An algorithm, which means clear steps that finish a job, has a purpose too. The purpose is the job it does. Compare what goes in with what comes out.
 
-00:00:24.950 --> 00:00:37.961
-Try the word banana. Count goes up on each letter a, so it ends at three, and three is output. So the purpose is: it counts how many times the letter a appears in a word, and displays that number.
+00:00:23.381 --> 00:00:36.406
+Like putting boxes on a cargo ship. One algorithm reads the width, height and length of the cargo, then picks a box. In the exam, you write: determining which size shipping container is needed.
 
-00:00:38.550 --> 00:00:49.641
-Some questions ask about one variable. Here, temp holds a's value during a swap. Without it, setting a to b would overwrite a, and its old value would be lost.
+00:00:39.156 --> 00:00:46.041
+Copy these. If the numbers come out back to front, you write: to reverse the order of the numbers.
 
-00:00:50.750 --> 00:01:00.743
-Method. First, pick a small, easy input and dry-run the algorithm. Then compare the input with the output, or with the final state of the data.
+00:00:46.641 --> 00:00:55.051
+For one variable, a named value that can change, say what it saves. Without it, one of the values would be lost.
 
-00:01:01.300 --> 00:01:09.695
-Write the purpose as one sentence that names the task. For a two-mark describe, add a second linked point, such as what is output.
+00:00:55.651 --> 00:01:03.936
+For a loop that counts down, you write: the old index value will go from highest to lowest, and the step value is negative.
 
-00:01:10.800 --> 00:01:24.018
-Worked example. Here is a real question from Paper 2 in June 2025. Describe the purpose of Martha's algorithm, assuming the error has been corrected. It is worth two marks.
+00:01:06.686 --> 00:01:17.140
+Step one. Pick a small, easy input and run the steps in your head. This is called a dry run. It means trying it by hand, with no computer.
 
-00:01:24.600 --> 00:01:36.064
-The error is on line eight: score is reset to zero inside the loop. We assume it is fixed, so score is set to zero only once, on line five. The loop runs ten times.
+00:01:17.740 --> 00:01:23.473
+Step two. Compare the input with the output, and name the job in one sentence.
 
-00:01:36.650 --> 00:01:52.498
-Dry-run two passes with made-up numbers. Twenty-three plus forty-five is shown. The user types sixty-eight, which is correct, so score goes up. Next, ten plus seven: the user types fifteen, which is wrong, so score stays the same.
+00:01:24.073 --> 00:01:31.107
+Step three. For two marks, add a second linked point, such as what is output.
 
-00:01:53.050 --> 00:02:10.499
-So the purpose is: it is an addition quiz of ten questions using random numbers. It checks each typed answer, adds one to the score for each correct one, and displays the final score. This explanation is by olevels.com, not an official mark scheme.
+00:01:33.857 --> 00:01:43.283
+Exam trap! Do not retell the lines, like: it sets score to zero, then it gets a number. Name the job of the whole thing.
 
-00:02:11.600 --> 00:02:20.666
-Common mistake. A common mistake is retelling each line. That does not say what the algorithm is for. Name the overall job instead.
+00:01:43.883 --> 00:01:50.224
+Second trap. Saying temp stores a number is too weak. Say what would be lost without it.
 
-00:02:21.250 --> 00:02:29.441
-Another mistake is a vague reason for a variable. Saying temp stores a number earns nothing. Say what would be lost without it.
+00:01:52.974 --> 00:02:09.103
+A real exam question, June twenty twenty-five, Paper two. Martha is a computer science student and is learning to code. Describe the purpose of the algorithm shown in Figure seven, assuming the error has been corrected. Two marks.
 
-00:02:30.550 --> 00:02:37.747
-Your turn. Now you try. Describe the purpose of this algorithm, for two marks. Pause here and work it out.
+00:02:10.053 --> 00:02:22.125
+Here is the heart of Figure seven. It repeats ten times. It makes two random numbers and adds them. You type your answer. If it is right, the score goes up.
 
-00:02:38.850 --> 00:02:50.821
-Answer. Big starts as four, the first item. Nine is greater than four, so big becomes nine. Two and seven are not greater than nine, so big stays nine. Nine is output.
+00:02:22.725 --> 00:02:32.938
+The error was that score went back to zero inside the loop. We pretend it is fixed. So what is the job? A sums quiz that keeps your score.
 
-00:02:51.400 --> 00:02:56.488
-So the purpose is: it finds the largest number in the array, and displays it.
+00:02:33.888 --> 00:02:40.235
+Here is the mark scheme. Two linked points: what it asks, and what it does with the answers.
 
-00:02:57.050 --> 00:03:08.440
-Remember the method: dry-run a tiny input, compare what goes in with what comes out, then name the job and add a linked point. Now try the practice questions for this type.
+00:02:40.835 --> 00:02:43.620
+Take a moment... and read the mark scheme.
+
+00:02:54.370 --> 00:03:08.134
+Your turn! June twenty twenty-one, Paper one. Isaac's algorithm swaps the items of an array, which is a list of values. Explain why the variable Temp is needed. Two marks.
+
+00:03:08.734 --> 00:03:12.981
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:18.731 --> 00:03:25.719
+Answer. You need to swap the contents of array values, and without Temp one of the values would be lost.
+
+00:03:26.319 --> 00:03:35.974
+Remember. Dry run it, then name the job, not the lines. For two marks, give a linked pair of points.

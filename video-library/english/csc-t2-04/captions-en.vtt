@@ -1,46 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.208
-Idea. Think of a recipe card called make tea. Whenever you want tea, you follow the same card. You never rewrite it. In a program, a subprogram is a named block of code that does one job, and you can call it whenever you need it.
+00:00:01.200 --> 00:00:17.429
+Think of making chai at a dhaba. The chai man knows the steps. Whenever you ask, he does them again. He never invents them again. In a program, a named block of code that does one job is a subprogram. You call it when you need it.
 
-00:00:15.800 --> 00:00:28.321
-A function is a subprogram that sends a value back, using return. Area takes a length and a width, and returns length times width. Rug equals area of three and two, so rug is six.
+00:00:18.379 --> 00:00:33.135
+A function is a subprogram that sends a value back. The word is return. Here, area takes a length and a width, and returns length times width. Area of three and two gives six.
 
-00:00:28.900 --> 00:00:35.608
-A procedure carries out a task but does not have to send a value back. Show menu just prints two lines.
+00:00:34.085 --> 00:00:41.741
+A procedure does a task, but does not have to send anything back. Show menu just prints two lines.
 
-00:00:36.200 --> 00:00:50.951
-P length and p width are parameters. A parameter is a named input in the subprogram's header. Parameters let one subprogram work with different data each time, so it can be reused: area of five and four gives twenty.
+00:00:42.691 --> 00:00:54.386
+P length and p width are parameters. A parameter is a named input. With parameters, the same code works with different numbers each time. So you can reuse it.
 
-00:00:51.550 --> 00:01:08.705
-Some subprograms come ready-made. Built-in ones, like print and len, are part of Python. A library is a collection of pre-written subprograms that you import, like random. Library code has already been tested, so it is less likely to contain errors.
+00:00:55.336 --> 00:01:09.392
+Think of a tailor. He does not make his own buttons. He buys them ready. A programmer does this too. A library is a set of subprograms that are already written. You import them, and use them.
 
-00:01:09.850 --> 00:01:22.169
-Method. First decide which idea is being tested. For a difference between a function and a procedure, use the return value: a function returns a value, a procedure does not have to.
+00:01:12.142 --> 00:01:22.655
+Copy these. Some subprograms come ready-made, like print. A built-in subprogram is already written. You can call it without having to write code for it.
 
-00:01:22.750 --> 00:01:32.891
-For a similarity, choose shared features, such as parameters, local variables and reuse. For an explain question, give a point, then so, then its effect.
+00:01:23.255 --> 00:01:30.885
+A library is a collection of ready code you can import. Its code has already been debugged, tested and optimised.
 
-00:01:34.000 --> 00:01:45.198
-Worked example. Here is a real question from Paper 2 in November 2020. Explain one difference between a function and a procedure. It is worth two marks.
+00:01:31.485 --> 00:01:39.747
+And both functions and procedures can use parameters and local variables. A local variable lives only inside its subprogram.
 
-00:01:45.750 --> 00:01:59.967
-Think about what happens when each one finishes. A function ends with return and hands a value back, so the value can be stored, like rug equals area of three and two. A procedure just does its job, like showing a menu.
+00:01:42.497 --> 00:01:49.766
+Step one. What is being tested? A difference, a similarity, parameters, or libraries?
 
-00:02:00.550 --> 00:02:14.181
-So write: a function always sends a value back to the code that called it, whereas a procedure does not have to. One mark for each half. This explanation is by olevels.com, not an official mark scheme.
+00:01:50.366 --> 00:01:58.120
+Step two. For a difference, use the return value. One returns a result, whereas the other does not.
 
-00:02:15.300 --> 00:02:26.275
-Common mistake. A common mistake is saying a procedure cannot take parameters. It can. Both can take parameters. Only the return value tells them apart.
+00:01:58.720 --> 00:02:05.840
+Step three. For explain, give a point, then what happens because of it. Join them with so.
 
-00:02:26.850 --> 00:02:37.365
-Another mistake is writing libraries are quicker, with no reason. Say why: the code is already written and tested, so it saves time and has fewer errors.
+00:02:08.590 --> 00:02:16.751
+Exam trap! A procedure can take parameters too. Do not say it cannot. Only the return tells them apart.
 
-00:02:38.500 --> 00:02:50.502
-Your turn. Now you try. Look at these two subprograms. Which one is a function, and which is a procedure? Name one parameter, and give a reason for your answer. Pause and decide.
+00:02:17.351 --> 00:02:24.405
+Second trap. Do not just write quicker, or easier. The scheme does not allow that without a reason.
 
-00:02:51.650 --> 00:03:05.041
-Answer. Double has a return line, so it sends a value back: it is a function. Double of seven returns fourteen. Greet only prints, so it is a procedure. The parameters are p num and p name.
+00:02:27.155 --> 00:02:36.483
+A real exam question, November twenty twenty, Paper two. Explain one difference between a function and a procedure. Two marks.
 
-00:03:05.600 --> 00:03:16.616
-Remember the method: a function returns a value, a procedure does a task, and parameters are the named inputs in the header. Now try the practice questions for this type.
+00:02:37.083 --> 00:02:47.062
+What happens when each one finishes? A function hands a result back. A procedure just does its job. So join them with whereas.
+
+00:02:48.012 --> 00:02:51.244
+Here is the mark scheme. One mark for each half.
+
+00:02:51.844 --> 00:02:54.629
+Take a moment... and read the mark scheme.
+
+00:03:05.379 --> 00:03:16.619
+Your turn! November twenty twenty-one, Paper two. Explain one reason why parameters are used to pass data into subprograms. Two marks.
+
+00:03:17.219 --> 00:03:21.466
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:27.216 --> 00:03:36.596
+Answer. Using parameters enables reusable solutions, because the same code can work with different data values, also called arguments.
+
+00:03:37.196 --> 00:03:47.490
+The scheme also accepts another pair. A library would not know your variable names in advance, so without parameters it would not be a reusable solution.
+
+00:03:48.090 --> 00:03:56.444
+Remember. A function returns a result, a procedure does not have to. Parameters make code reusable.

@@ -1,55 +1,58 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.033
-Idea. Think about a ticket machine at a station. It asks for your stop, decides the price, and then waits for the next person. It follows the same steps every time. On paper, we write steps like these as a flowchart or as pseudocode.
+00:00:01.200 --> 00:00:17.773
+Think about a canteen uncle. A child asks for food, he checks the money, and then he serves the next child. The same steps, again and again. Steps that finish a job are an algorithm. On paper we draw them, or write them.
 
-00:00:16.600 --> 00:00:30.209
-A flowchart uses four shapes. A rounded box is start or stop. A parallelogram is input or output. A rectangle is a process, such as a calculation. A diamond is a decision.
+00:00:18.723 --> 00:00:34.371
+A drawing of steps is a flowchart. It has special shapes. A round shape for start or stop. A slanted box for input or output. A plain box for working something out. A diamond for a question with yes or no.
 
-00:00:30.800 --> 00:00:40.867
-Every decision diamond has exactly two exits, labelled Yes and No. Every line has an arrow. A loop is an arrow that goes back up to an earlier step.
+00:00:35.321 --> 00:00:50.270
+Short lines that look like code, but use English words, are pseudocode. A counter is a box that counts. In the exam, you write: set count to zero. Then inside the loop, you add one each time.
 
-00:00:41.450 --> 00:00:55.380
-In pseudocode, the same ideas are words. Here, count is set to zero before the loop. The loop reads five numbers. If a number mod three is zero, it divides exactly by three, so count goes up by one.
+00:00:53.020 --> 00:01:04.417
+Copy these. A good flowchart is fully connected and functionally correct. Connected means every shape is joined by arrows. Functionally correct means it really works.
 
-00:00:56.500 --> 00:01:05.901
-Method. First, list the parts from the bullet points: the inputs, the decisions, what repeats, and the outputs. Each bullet usually earns a mark.
+00:01:05.017 --> 00:01:11.070
+It uses the correct flowchart symbols throughout. And every diamond has yes and no labels.
 
-00:01:06.500 --> 00:01:15.157
-Next, set starting values before any loop. Add one decision for each condition, in a sensible order, with both exits labelled.
+00:01:11.670 --> 00:01:19.710
+For pseudocode: count incremented correctly, which means it goes up properly. And a suitable message joined with the count.
 
-00:01:15.750 --> 00:01:24.752
-Then put each output on the right branch, close the loop, and make sure there is a path to Stop. Finally, test it with one value for each path.
+00:01:22.460 --> 00:01:31.899
+Step one. Read the bullet points. Find the inputs, the questions, what repeats, and the outputs. Each one can earn a mark.
 
-00:01:25.900 --> 00:01:46.795
-Worked example. Here is a real question from Paper 1 in June 2025. The user inputs a number n. If n is zero, the program stops. If it is positive, it shows Positive. If it is negative, it shows Negative. It repeats until zero is input. Draw a flowchart, for six marks.
+00:01:32.499 --> 00:01:40.751
+Step two. Set your counters to zero before the loop. Then draw one diamond, or write one IF, for each question.
 
-00:01:47.350 --> 00:01:56.836
-Draw Start in a rounded box, then a parallelogram: input n. Then a diamond: is n equal to zero? The Yes exit goes to Stop.
+00:01:41.351 --> 00:01:50.433
+Step three. Put each output on the right path. Join the loop back. Then test it with your finger, one value for each path.
 
-00:01:57.400 --> 00:02:10.219
-From the No exit, draw a second diamond: is n greater than zero? Yes leads to output Positive. No leads to output Negative. From both outputs, draw arrows back up to input n.
+00:01:53.183 --> 00:02:03.982
+Exam trap! A diamond with one way out, and no labels, loses the mark. It needs two ways out, marked yes and no.
 
-00:02:10.800 --> 00:02:23.461
-Now test it. Five: not zero, greater than zero, so Positive. Minus three: not zero, not greater than zero, so Negative. Zero: Yes at the first diamond, so Stop.
+00:02:04.582 --> 00:02:16.620
+Second trap. If the question says use each component once, do not add boxes. The scheme says: do not credit a point if additional symbols have been added.
 
-00:02:24.050 --> 00:02:38.215
-Marks go to the start and input, each labelled decision, the two outputs on the right branches, the arrows and loop, and the correct symbols. This explanation is by olevels.com, not an official mark scheme.
+00:02:19.370 --> 00:02:42.149
+A real exam question, June twenty twenty-five, Paper one. A user is asked to input a number n. If n is zero the program stops. If n is positive, output Positive. If n is negative, output Negative. Repeat until zero is input. Draw a flowchart. Six marks.
 
-00:02:39.350 --> 00:02:48.831
-Common mistake. A common mistake is a diamond with one exit, or with no Yes and No labels. Every decision needs two labelled exits.
+00:02:43.099 --> 00:03:04.522
+Start, then input n. Next a diamond: is n zero? Yes goes to stop. If no, ask: is n more than zero? Yes, output Positive. No, output Negative. Then arrows go back up to the input.
 
-00:02:49.400 --> 00:02:56.118
-Another mistake is looping back to Start. That resets everything. Loop back to the input step instead.
+00:03:05.472 --> 00:03:08.810
+Here is the mark scheme. One mark for each point.
 
-00:02:57.250 --> 00:03:07.251
-Your turn. Now you try. Write pseudocode that reads ten whole numbers, counts how many are even, then displays the count. Pause here and work it out.
+00:03:09.410 --> 00:03:12.195
+Take a moment... and read the mark scheme.
 
-00:03:08.400 --> 00:03:15.352
-Answer. Set evens to zero before the loop. Use a FOR loop from one to ten, and receive n each time.
+00:03:22.945 --> 00:03:39.594
+Your turn! November twenty twenty-one, Paper one. Count the vowels in a word. The vowels are a, e, i, o and u. Make one message with the count, and print it. Complete the pseudocode. Five marks.
 
-00:03:15.950 --> 00:03:23.445
-Inside the loop, if n mod two is zero, add one to evens. After the loop ends, send the count to the display.
+00:03:40.194 --> 00:03:44.441
+Say your answer. When you are ready, choose Continue to Answer.
 
-00:03:24.000 --> 00:03:34.089
-Remember the method: list the parts, set counters before the loop, label every decision, then test each path. Now try the practice questions for this type.
+00:03:50.191 --> 00:04:04.927
+Answer. First, set count to zero before the loop. Inside, an IF checks for all five vowels. If it matches, count goes up by one. After the loop, send the message with the count.
+
+00:04:05.527 --> 00:04:16.369
+Remember. Counter first, then loop, then test, then output. Join every arrow, and label every yes and no.
