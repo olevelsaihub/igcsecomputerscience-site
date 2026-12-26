@@ -1,58 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.403
-In Paper 2 you are given a short Python program that does not work. The question tells you what it should do and how many errors it has. You fix them, and each fix earns one mark.
+00:00:01.200 --> 00:00:16.847
+A tailor gets a shirt back with a few faults. He does not stitch a new shirt. He fixes only the faults. In Paper two you do the same with a broken program. Each fix earns one mark.
 
-00:00:16.000 --> 00:00:26.019
-There are three kinds of error. A syntax error breaks the rules of Python, so the program will not run at all. Here, the if line is missing its colon.
+00:00:17.797 --> 00:00:27.390
+A syntax error breaks the rules of Python, so the program will not run at all. Here, the if line has no colon at the end.
 
-00:00:26.600 --> 00:00:37.839
-A runtime error happens while the program is running. Python is case-sensitive, so a capital C makes Count a new name it has never seen, and the program crashes.
+00:00:28.340 --> 00:00:41.393
+A runtime error stops the program while it is running. Python cares about capital letters. So Count with a capital C is a name it has never seen.
 
-00:00:38.400 --> 00:00:50.596
-A logic error is the sneaky one. The program runs, but the answer is wrong, and there is no message. Here, the per cent sign means remainder, but we wanted to multiply.
+00:00:42.343 --> 00:00:53.235
+A logic error is the sneaky one. It runs, but the answer is wrong. Here the percent sign means remainder, but we wanted to multiply.
 
-00:00:51.700 --> 00:00:59.371
-First, read the task. Note what the program should do and how many errors you must find.
+00:00:55.985 --> 00:01:04.561
+Copy these fixes. Add a comma between the arguments. Arguments are the values inside the brackets of a call.
 
-00:00:59.950 --> 00:01:13.094
-Next, run the program and read the first error message. It gives a line number. Fix that one error, save, and run again. Repeat until the program runs.
+00:01:05.161 --> 00:01:14.356
+Add or remove a semicolon. And replace modulus operator with multiplication operator. Modulus means remainder.
 
-00:01:13.650 --> 00:01:24.511
-When it runs, compare the output with the task, and check every operator and comparison. Change nothing else, then save with the exact finished file name.
+00:01:17.106 --> 00:01:24.140
+Step one. Read what the program should do, and count how many errors you must find.
 
-00:01:25.650 --> 00:01:41.777
-Here is a real question from Paper 2 in June 2024. The width of a rectangle is random, and the length is always four. The program should show the width, the length and the perimeter. There are three errors, for three marks.
+00:01:24.740 --> 00:01:33.994
+Step two. Run it. Read the first error message and its line number. Fix that one, save, and run again.
 
-00:01:42.350 --> 00:01:51.395
-Run it. Python stops at line six. A value cannot start with a semicolon, so we write length equals four.
+00:01:34.594 --> 00:01:42.061
+Step three. Once it runs, check the output against the task. Then save with the finished name.
 
-00:01:51.950 --> 00:02:01.021
-Run again. Now Python stops at line nine. The randint call has two arguments, one and five, and they need a comma between them.
+00:01:44.811 --> 00:01:52.470
+Exam trap! Do not think it is finished just because it runs. A logic error gives no message.
 
-00:02:01.600 --> 00:02:18.240
-Run again. It runs, but if the width is three it shows a perimeter of ten. The perimeter should be two times the width plus two times the length, which is fourteen. The per cent sign means remainder, so change it to the star, which means multiply.
+00:01:53.070 --> 00:02:00.571
+Second trap. Do not rewrite lines that already work. Change only the errors.
 
-00:02:18.800 --> 00:02:32.262
-Test it a few times. A width of three now gives three, four, fourteen, which is right. Save the file as Q zero two c FINISHED. This explanation is by olevels.com, not an official mark scheme.
+00:02:03.321 --> 00:02:25.800
+A real exam question, June twenty twenty-four, Paper two. The program generates a random number for the width of a rectangle. The length is always four. It should calculate the perimeter, and display width, length and perimeter. There are three errors. Three marks.
 
-00:02:33.400 --> 00:02:45.221
-The most common mistake is fixing only the errors Python reports. The logic error gives no message, so you must test the output yourself.
+00:02:26.750 --> 00:02:34.985
+Here are the lines that matter. Python stops first at the length line. A value cannot start with a semicolon.
 
-00:02:45.800 --> 00:02:56.756
-Another mistake is rewriting lines that already work, or forgetting to save with the finished name. Change only the errors, and save exactly as asked.
+00:02:35.585 --> 00:02:41.142
+Run again. Now the random call. One and five need a comma between them.
 
-00:02:57.900 --> 00:03:12.044
-Now you try. This program should show the average of two scores, then print Pass if the average is fifteen or more. There are three errors. Pause here and work it out.
+00:02:41.742 --> 00:02:50.158
+Now it runs. But perimeter is two times width plus two times length. So the percent sign must be a star.
 
-00:03:13.150 --> 00:03:25.479
-Run it. Python reports line six first, even though it is near the end, because syntax is checked before any line runs. Add the colon.
+00:02:51.108 --> 00:02:54.633
+Here is the mark scheme. One mark for each fix.
 
-00:03:26.050 --> 00:03:37.177
-Run again. Now it crashes at line three. Score two has a capital S, so Python has never seen that name. Make it lower case.
+00:02:55.233 --> 00:02:59.046
+Take a moment... and read the mark scheme.
 
-00:03:37.750 --> 00:03:50.512
-Now it runs, but the average shows sixty. That is a logic error. An average divides the total by two. Twelve plus eighteen is thirty, and thirty divided by two is fifteen, so it prints Pass.
+00:03:09.796 --> 00:03:20.687
+Your turn! June twenty twenty-five, Paper two. A program counts green and red balls. It has three errors.
 
-00:03:51.100 --> 00:04:01.674
-Remember the method: read the task, fix one error at a time, then test the output and save with the finished name. Now try the practice questions for this type.
+00:03:21.637 --> 00:03:37.233
+Here are lines fifteen to twenty-two of the code. The output should be Green twenty-five, Red fifteen, Total forty. Look for a missing symbol, a wrong number, and a missing comma.
+
+00:03:37.833 --> 00:03:42.882
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:48.632 --> 00:04:00.731
+Answer. A colon added to the end of line fifteen. A missing comma added on line twenty-two. And the third fix, on line twenty, is zero changed to one.
+
+00:04:01.331 --> 00:04:09.756
+Remember. Fix one error at a time, then test the output. Change only the errors.

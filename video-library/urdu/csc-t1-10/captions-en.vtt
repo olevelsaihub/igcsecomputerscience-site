@@ -1,52 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.764
-Think of a guessing game: I am thinking of a number from one to a hundred. A smart guesser starts at fifty. If I say lower, half the numbers are gone in one go. Each guess halves what is left.
+00:00:01.200 --> 00:00:14.318
+Think of a guessing game. I pick a number from one to a hundred. A smart friend guesses fifty. I say lower. Half the numbers are gone at once.
 
-00:00:17.350 --> 00:00:32.138
-A binary search works the same way. It looks at the middle item of the list first. Each comparison throws away the half that cannot hold the target. It only works if the list is already sorted.
+00:00:14.918 --> 00:00:25.399
+A binary search works like that. It checks the middle item, then throws away the half that cannot hold what you want.
 
-00:00:32.700 --> 00:00:50.456
-In this lesson the positions, called indexes, start at zero. Low is the first index and high is the last. The middle index is low plus high, then DIV two. DIV keeps only the whole number. So zero plus nine, DIV two, is four, not four and a half.
+00:00:26.349 --> 00:00:39.162
+Like a school register in alphabet order. You can only jump about like this if the list is in order. In the exam, you write: binary search works on a sorted list.
 
-00:00:51.600 --> 00:01:08.558
-Look at the item at mid. If the target is smaller, throw away the top half: high becomes mid minus one. If it is bigger, throw away the bottom half: low becomes mid plus one. If it matches, you have found it.
+00:00:39.761 --> 00:00:45.857
+It is called divide and conquer, because it keeps splitting the job into smaller halves.
 
-00:01:09.150 --> 00:01:19.775
-Write high, low and mid on a new row for each pass, then repeat. Stop when the item is found, or when low becomes bigger than high. That means the item is not in the list.
+00:00:48.607 --> 00:00:58.241
+Copy these. Every position has a number called an index. High is the last one and low is the first one still in play.
 
-00:01:20.900 --> 00:01:40.015
-Here is a real question from Paper 2 in June 2024. The sorted list holds ten numbers, from ten to twenty. A binary search checks whether eleven is in the list. You complete high, low and midpoint for each pass. It is worth four marks.
+00:00:58.841 --> 00:01:09.735
+The midpoint comes from adding the high index to the low index, and integer dividing by two. Integer dividing keeps only the whole number.
 
-00:01:40.600 --> 00:01:56.489
-Pass one. Low is zero and high is nine. Mid is zero plus nine, DIV two, which is four. The item at index four is fifteen. Eleven is smaller than fifteen, so the top half goes. High becomes three.
+00:01:10.335 --> 00:01:15.189
+And the key sentence: half the list discarded each pass through.
 
-00:01:57.050 --> 00:02:11.896
-Pass two. High is three and low is zero. Mid is zero plus three, DIV two. One and a half is cut down to one. The item at index one is twelve. Eleven is smaller, so high becomes zero.
+00:01:17.939 --> 00:01:23.340
+Step one. Write the low and high index, then work out the midpoint.
 
-00:02:12.450 --> 00:02:21.805
-Pass three. High and low are both zero, so mid is zero. The item is ten. Eleven is bigger, so low becomes one.
+00:01:23.940 --> 00:01:35.791
+Step two. Compare. If your number is smaller, high becomes midpoint minus one. If bigger, low becomes midpoint plus one.
 
-00:02:22.400 --> 00:02:37.555
-Now low, which is one, is bigger than high, which is zero. The search stops, and eleven is not in the list. The rows are nine, zero, four; then three, zero, one; then zero, zero, zero. This explanation is by olevels.com, not an official mark scheme.
+00:01:36.391 --> 00:01:44.300
+Step three. New row, and repeat. Stop when you find it, or when low passes high.
 
-00:02:38.700 --> 00:02:48.245
-A common mistake is rounding the midpoint up. DIV always cuts off the fraction, so one and a half becomes one, not two.
+00:01:47.050 --> 00:01:54.904
+Exam trap! Do not round the midpoint up. One and a half becomes one, not two.
 
-00:02:48.800 --> 00:02:57.217
-Another mistake is setting high to mid. The item at mid has already been checked, so high must be mid minus one.
+00:01:55.504 --> 00:02:04.440
+Second trap. The middle item is already checked, so do not keep it. High moves one below the midpoint.
 
-00:02:58.350 --> 00:03:15.445
-Now you try. The sorted list three, eight, fifteen, twenty-one, twenty-seven, thirty-three, forty has indexes zero to six. Use a binary search to find twenty-seven. Give low, high and mid for each pass. Pause here and work it out.
+00:02:07.190 --> 00:02:25.621
+A real exam question, June twenty twenty-four, Paper two. A binary search is used to check whether the number eleven is in the list. Show the high index, the low index and the midpoint on each pass. Four marks.
 
-00:03:16.550 --> 00:03:26.642
-Pass one: low zero, high six, so mid is three. The item is twenty-one. Twenty-seven is bigger, so low becomes four.
+00:02:26.571 --> 00:02:40.793
+The index starts at zero, so high is nine. Nine plus zero, integer divided by two, is four. The item there is fifteen. Eleven is smaller, so high becomes three.
 
-00:03:27.200 --> 00:03:36.196
-Pass two: low four, high six, so mid is five. The item is thirty-three. Twenty-seven is smaller, so high becomes four.
+00:02:41.393 --> 00:02:49.649
+Three plus zero, divided, is one. The item is twelve. Eleven is smaller, so high becomes zero.
 
-00:03:36.750 --> 00:03:45.433
-Pass three: low and high are both four, so mid is four. The item is twenty-seven. Found, after three items were examined.
+00:02:50.249 --> 00:03:01.805
+Now high and low are both zero. The item is ten, so low becomes one. Low has passed high, so eleven is not in the list.
 
-00:03:46.000 --> 00:03:58.686
-Remember the method: find mid with DIV, compare, move low or high past mid, and stop when found or when low passes high. Now try the practice questions for this type.
+00:03:02.755 --> 00:03:06.710
+Here is the mark scheme. One mark for each of these.
+
+00:03:07.310 --> 00:03:11.123
+Take a moment... and read the mark scheme.
+
+00:03:21.873 --> 00:03:37.994
+Your turn! November twenty twenty-one, Paper two. Here is a list of names, numbered from zero. Explain why a binary search algorithm would not find Juan in the array. Four marks.
+
+00:03:38.594 --> 00:03:43.642
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:49.392 --> 00:03:58.330
+Answer. The list is not sorted. Elija is compared with Juan, so the bottom half of the list would be discarded.
+
+00:03:58.930 --> 00:04:02.493
+And it happens after the first pass through the loop.
+
+00:04:03.093 --> 00:04:11.193
+Remember. Sorted list, middle item, throw half away. And round the midpoint down.

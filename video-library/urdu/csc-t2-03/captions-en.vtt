@@ -1,46 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.289
-Think of a school. A notice in the main hall can be read by everyone. A note on the board in one classroom can only be read in that room, and it is wiped at the end of the lesson.
+00:00:01.200 --> 00:00:15.018
+Think about your school. A notice in the main hall can be read by everyone. A note on the board in one classroom can only be read in that room. And it gets wiped when the lesson ends.
 
-00:00:13.850 --> 00:00:29.659
-In a program, the scope of a variable is the part of the program where it can be used. School is created in the main program, outside any subprogram, so it is a global variable. It can be read from anywhere, even inside show room.
+00:00:15.967 --> 00:00:33.313
+In a program, a variable also has a place where it can be used. That place is its scope. A variable made in the main program, outside any subprogram, is global. Every part of the program can use it.
 
-00:00:30.250 --> 00:00:46.461
-Room is created inside the subprogram, so it is a local variable. It only exists inside show room. When the subprogram finishes, room disappears and its memory is freed. So using room in the main program causes an error.
+00:00:34.263 --> 00:00:49.751
+A subprogram is a named block of code that does one job. A variable made inside it is local. Room lives only inside show room. When the subprogram finishes, room is gone, and its memory is free again.
 
-00:00:47.050 --> 00:00:56.383
-Two subprograms can each have a local variable with the same name. They do not clash, because each one lives only inside its own subprogram.
+00:00:50.701 --> 00:01:05.109
+So if the main program tries to print room, the computer gives an error. It does not know room out there. But two subprograms can each have their own total, and they do not clash.
 
-00:00:57.500 --> 00:01:09.545
-First, check what the question asks: where the variable is created, or where it can be used. These are separate facts, and your answer must match.
+00:01:07.859 --> 00:01:14.039
+Copy these. A global variable is created at the highest level, in the main program or file.
 
-00:01:10.100 --> 00:01:24.037
-A global variable is created in the main program and can be used anywhere. A local variable is created inside a subprogram and can be used only inside that subprogram. The word only shows the limit.
+00:01:14.639 --> 00:01:26.447
+A local variable exists, and is accessible, only in the subprogram or scope where it is created. Accessible means you can use it.
 
-00:01:25.150 --> 00:01:38.414
-Here is a real question from Paper 2 in June 2019. Describe the difference between a local variable and a global variable in a computer program. It is worth two marks.
+00:01:27.047 --> 00:01:36.199
+Another way to say it: only from within the code block in which it is declared. Declared means created, or named.
 
-00:01:39.000 --> 00:01:50.420
-Start with the global variable. Where is it made? In the main program, outside every subprogram. Where can it be used? Anywhere in the program.
+00:01:38.949 --> 00:01:48.078
+Step one. Read what is asked. Where is it created? Or where can it be used? Those are different facts.
 
-00:01:51.000 --> 00:01:58.077
-Now the local variable. It is made inside a subprogram, and it can only be used inside that subprogram.
+00:01:48.678 --> 00:01:54.405
+Step two. For global, say the main program, and any part of the program.
 
-00:01:58.650 --> 00:02:16.507
-Write both sentences. A global variable is created in the main program and can be used anywhere. A local variable is created inside a subprogram and can only be used there. One mark for each. This explanation is by olevels.com, not an official mark scheme.
+00:01:55.005 --> 00:02:03.564
+Step three. For local, say inside a subprogram, and only there. The word only matters.
 
-00:02:17.650 --> 00:02:28.858
-A common mistake is saying a local variable is used in one line. It can be used anywhere inside its own subprogram, but nowhere else.
+00:02:04.164 --> 00:02:10.810
+Step four. For a difference, write one sentence about global, and one about local.
 
-00:02:29.450 --> 00:02:37.214
-Another mistake is describing only one side. A difference question needs a sentence about each kind of variable.
+00:02:13.560 --> 00:02:24.848
+Exam trap! Writing only about local variables, when the question asks for the difference, gets half the marks. Write both sides.
 
-00:02:38.350 --> 00:02:49.245
-Now you try. Which variable is global, and which is local? What does the program print? Pause here and work it out.
+00:02:25.448 --> 00:02:34.702
+Second trap. Do not say a local variable is used in one line. It works everywhere inside its own subprogram.
 
-00:02:50.350 --> 00:03:06.804
-Bonus is created in the main program, so it is global, and it can be read inside add bonus. New score is created inside add bonus, so it is local. The parameter p score is local too. Fifty plus ten is sixty, so it prints sixty.
+00:02:37.452 --> 00:02:51.396
+A real exam question, June twenty nineteen, Paper two. Describe the difference between a local variable and a global variable in a computer program. Two marks.
 
-00:03:07.400 --> 00:03:19.744
-Remember the method: ask where the variable is created and where it can be used, then write one sentence for global and one for local. Now try the practice questions for this type.
+00:02:51.996 --> 00:03:03.456
+Start with global. It is created in the main program, and used anywhere. Now local. It is created inside a function, and only used there.
+
+00:03:04.406 --> 00:03:09.529
+Here is the mark scheme. One mark for global, one mark for local.
+
+00:03:10.129 --> 00:03:13.943
+Take a moment... and read the mark scheme.
+
+00:03:24.693 --> 00:03:38.281
+Your turn! June twenty twenty-four, Paper two. State where a global variable is created. Then state where a local variable is accessible. Two marks.
+
+00:03:38.881 --> 00:03:43.930
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:49.680 --> 00:03:56.028
+Answer. A global variable is created in the main program or file, at the highest level.
+
+00:03:56.628 --> 00:04:04.761
+A local variable is accessible only from within the subprogram or code block in which it is created.
+
+00:04:05.361 --> 00:04:13.408
+Remember. Global means everywhere in the program. Local means only inside its own subprogram.

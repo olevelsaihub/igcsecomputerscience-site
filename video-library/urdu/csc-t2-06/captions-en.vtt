@@ -1,55 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:20.961
-Think about your morning. You get up, wash, then get dressed, in order. That is sequence. If it is raining, you take an umbrella. That is selection. You keep brushing your teeth until they are clean. That is iteration.
+00:00:01.200 --> 00:00:12.986
+Think about your morning. If it is raining, you take an umbrella. If not, you do not. You are choosing. In code, choosing is called selection.
 
-00:00:21.550 --> 00:00:34.370
-Selection means the program chooses a path using a condition. In pseudocode it starts with IF. If rain is TRUE, one message is shown. Otherwise, the ELSE message is shown.
+00:00:13.586 --> 00:00:23.531
+And you keep brushing your teeth until they are clean. Doing the same thing again and again is called iteration, or a loop.
 
-00:00:34.950 --> 00:00:49.730
-In a flowchart, look at the arrows. A decision diamond whose paths both carry on down is selection. If an arrow goes back up to an earlier step, the steps repeat. That is iteration, also called a loop.
+00:00:24.481 --> 00:00:36.980
+In a flowchart, a diamond asks a yes or no question. If there is no arrow looping back to the condition, it is selection. The condition is the question being tested.
 
-00:00:50.300 --> 00:01:05.727
-There are three kinds of loop. A count-controlled loop, FOR, repeats a fixed number of times. A pre-conditioned loop, WHILE, tests first, so it may run zero times. A post-conditioned loop, REPEAT UNTIL, tests last, so it always runs at least once.
+00:00:37.580 --> 00:00:44.563
+If an arrow goes back up to the diamond, the steps repeat. That is iteration.
 
-00:01:06.850 --> 00:01:18.387
-First, look for the keyword or the shape. IF, or a diamond with no loop back, is selection. FOR, WHILE, REPEAT, or an arrow going back up, is iteration.
+00:00:45.513 --> 00:01:02.338
+There are three loops to know. FOR repeats a fixed number of times. WHILE checks first, then runs. REPEAT UNTIL runs first, then checks, so it always runs at least once.
 
-00:01:18.950 --> 00:01:26.801
-For the kind of loop, check where the condition is. FOR is count-controlled. WHILE at the top is pre-conditioned. UNTIL at the bottom is post-conditioned.
+00:01:05.088 --> 00:01:18.321
+Copy these keywords. The word if starts selection. The word for is used in iteration. The word while is used in repetition. Repetition also means repeating.
 
-00:01:27.400 --> 00:01:35.816
-For a why this loop question, find what makes the loop stop. Then give the benefit, and link it to that stopping condition with because.
+00:01:18.921 --> 00:01:30.604
+A count controlled loop executes a fixed number of times. Executes means runs. A post-conditioned loop stops when the condition is met.
 
-00:01:36.950 --> 00:01:51.389
-Here is a real question from Paper 1 in June 2025. Lines ten to fifteen use a post-conditioned loop. Explain one reason why it is better than a count-controlled loop. It is worth two marks.
+00:01:33.354 --> 00:01:44.585
+Step one. Look for the keyword or the shape. IF means selection. FOR, WHILE, REPEAT, or an arrow going back, means iteration.
 
-00:01:51.950 --> 00:02:04.962
-Each pass adds one to testNum, then checks whether testNum divides the number exactly. If the remainder is zero, flag becomes TRUE. The loop stops when testNum reaches the number, or when flag is TRUE.
+00:01:45.185 --> 00:01:53.425
+Step two. For the kind of loop, find where the condition is. WHILE is at the top. UNTIL is at the bottom.
 
-00:02:05.550 --> 00:02:21.090
-Try number equals nine. Pass one: testNum is two, and nine mod two is one, so flag stays FALSE. Pass two: testNum is three, and nine mod three is zero, so flag becomes TRUE. The loop stops after only two passes.
+00:01:54.025 --> 00:02:05.487
+Step three. If it asks why, find what makes the loop stop. Give the good point, then say because, and name that stop.
 
-00:02:21.650 --> 00:02:28.840
-A count-controlled loop from two to nine would always make eight passes, even after the answer is known. That is six wasted passes.
+00:02:08.237 --> 00:02:18.827
+Exam trap! A WHILE loop with a counter is still not a FOR loop. It tests a condition, so judge it by the keyword.
 
-00:02:29.400 --> 00:02:40.938
-So the answer is: it is more efficient, because the loop ends as soon as a factor of the number is found, while a count-controlled loop would keep going. This explanation is by olevels.com, not an official mark scheme.
+00:02:19.427 --> 00:02:25.906
+And do not just write, it is quicker. Say what makes this loop stop.
 
-00:02:42.050 --> 00:02:51.221
-A common mistake is calling a WHILE loop count-controlled because it uses a counter. It tests a condition, so it is condition-controlled.
+00:02:28.656 --> 00:02:45.000
+A real exam question, June twenty twenty-five, Paper one. Lines ten to fifteen use a post-conditioned loop. Explain one reason why it is better than a count controlled loop. Two marks.
 
-00:02:51.800 --> 00:02:59.023
-Another mistake is a benefit with no link to the algorithm. Say what makes this loop stop early.
+00:02:45.950 --> 00:03:03.034
+Here are those lines. They test one number after another, to see if it divides exactly into the number typed in. MOD means the remainder, what is left over. When it is zero, flag becomes TRUE.
 
-00:03:00.150 --> 00:03:12.795
-Now you try. Name the kind of loop used. Then explain one reason it is better here than a count-controlled loop. Pause here and work it out.
+00:03:03.634 --> 00:03:15.987
+Try nine. Two does not divide it. Three does. So the loop stops after two passes. A pass means one trip round the loop. FOR would carry on.
 
-00:03:13.900 --> 00:03:21.095
-The keyword is WHILE, and the condition is tested at the top, before each pass. So it is a pre-conditioned loop.
+00:03:16.937 --> 00:03:21.340
+Here is the mark scheme. The good point, then the because.
 
-00:03:21.650 --> 00:03:33.460
-Ava is the second name, so found becomes TRUE on pass two and the loop stops. A count-controlled loop would check all six names. So it is more efficient, because it stops as soon as the name is found.
+00:03:21.940 --> 00:03:25.753
+Take a moment... and read the mark scheme.
 
-00:03:34.050 --> 00:03:43.424
-Remember the method: spot the keyword or shape, find where the test is, then give the benefit with because. Now try the practice questions for this type.
+00:03:36.503 --> 00:03:54.805
+Your turn! June twenty twenty-five, Paper two. Identify the keyword used to create a selection statement. A, for. B, if. C, new. D, while. One mark.
+
+00:03:55.405 --> 00:04:00.453
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:04:06.203 --> 00:04:18.963
+Answer. B, if. The word for is used in iteration. New is used to declare an object. While is used in repetition.
+
+00:04:19.563 --> 00:04:30.595
+Remember. IF is selection. A loop is iteration. And for why, give the good point, because of what makes the loop stop.

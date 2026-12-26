@@ -1,11 +1,22 @@
-Idea۔ ایک school کا سوچیں۔ main hall میں لگا notice ہر کوئی پڑھ سکتا ہے۔ ایک classroom کے board پر لگا note صرف اسی کمرے میں پڑھا جا سکتا ہے، اور lesson کے آخر پر مٹا دیا جاتا ہے۔ Program میں variable کا scope program کا وہ حصہ ہے جہاں اسے استعمال کیا جا سکتا ہے۔ School، main program میں بنایا گیا ہے، کسی بھی subprogram سے باہر، اس لیے یہ global variable ہے۔ اسے کہیں سے بھی پڑھا جا سکتا ہے، حتیٰ کہ show room کے اندر سے بھی۔ Room، subprogram کے اندر بنایا گیا ہے، اس لیے یہ local variable ہے۔ یہ صرف show room کے اندر موجود ہے۔ Subprogram ختم ہو تو room غائب ہو جاتا ہے اور اس کی memory free ہو جاتی ہے۔ اس لیے main program میں room استعمال کرنے سے error آتا ہے۔ دو subprograms میں سے ہر ایک میں ایک ہی نام کا local variable ہو سکتا ہے۔ ان میں ٹکراؤ نہیں ہوتا، کیونکہ ہر ایک صرف اپنے subprogram کے اندر رہتا ہے۔
-
-Method۔ پہلے چیک کریں کہ question کیا پوچھتا ہے: variable کہاں بنایا جاتا ہے، یا کہاں استعمال ہو سکتا ہے۔ یہ الگ حقائق ہیں، اور آپ کا answer اس کے مطابق ہونا چاہیے۔ Global variable main program میں بنایا جاتا ہے اور کہیں بھی استعمال ہو سکتا ہے۔ Local variable subprogram کے اندر بنایا جاتا ہے اور صرف اسی subprogram کے اندر استعمال ہو سکتا ہے۔ لفظ only حد دکھاتا ہے۔
-
-Worked Example۔ یہ جون دو ہزار انیس کے Paper دو کا اصل question ہے۔ Computer program میں local variable اور global variable کے درمیان difference Describe کریں۔ یہ دو marks کا ہے۔ Global variable سے شروع کریں۔ یہ کہاں بنتا ہے؟ Main program میں، ہر subprogram سے باہر۔ یہ کہاں استعمال ہو سکتا ہے؟ Program میں کہیں بھی۔ اب local variable۔ یہ subprogram کے اندر بنتا ہے، اور صرف اسی subprogram کے اندر استعمال ہو سکتا ہے۔ دونوں جملے لکھیں۔ A global variable is created in the main program and can be used anywhere۔ A local variable is created inside a subprogram and can only be used there۔ ہر ایک پر ایک mark۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ کہنا ہے کہ local variable ایک line میں استعمال ہوتا ہے۔ یہ اپنے subprogram کے اندر کہیں بھی استعمال ہو سکتا ہے، مگر کہیں اور نہیں۔ ایک اور غلطی صرف ایک طرف describe کرنا ہے۔ Difference کے question میں ہر قسم کے variable کے بارے میں ایک جملہ چاہیے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ کون سا variable global ہے، اور کون سا local؟ Program کیا print کرتا ہے؟ رک کر حل کریں۔
-
-Answer۔ Bonus، main program میں بنا ہے، اس لیے global ہے، اور add bonus کے اندر پڑھا جا سکتا ہے۔ New score، add bonus کے اندر بنا ہے، اس لیے local ہے۔ Parameter p score بھی local ہے۔ پچاس plus دس، ساٹھ، تو ساٹھ print ہوتا ہے۔ Method یاد رکھیں۔ پوچھیں کہ variable کہاں بنتا ہے اور کہاں استعمال ہو سکتا ہے، پھر global کے لیے ایک جملہ اور local کے لیے ایک جملہ لکھیں۔ اب اس type کے practice questions کریں۔
+اپنے school کو سوچیں۔ Main hall کا notice سب پڑھ سکتے ہیں۔ ایک classroom کے board پر لکھا note صرف اسی room میں پڑھا جا سکتا ہے۔ اور lesson ختم ہو تو وہ مٹا دیا جاتا ہے۔
+Program میں variable کی بھی ایک جگہ ہوتی ہے جہاں اسے use کر سکتے ہیں۔ اسے scope کہتے ہیں۔ جو variable main program میں بنے، کسی subprogram سے باہر، وہ global ہے۔ Every part اسے use کر سکتا ہے۔
+Subprogram code کا نام والا block ہے جو ایک کام کرتا ہے۔ اس کے inside بننے والا variable local ہے۔ Room صرف show room کے اندر رہتا ہے۔ Subprogram ختم ہو تو room ختم، اور memory free۔
+تو اگر main program room کو print کرنے کی کوشش کرے، تو computer error دیتا ہے۔ باہر وہ room کو نہیں جانتا۔ مگر two subprograms کا اپنا اپنا total ہو سکتا ہے، اور وہ clash نہیں کرتے۔
+یہ لکھ لیں۔ Global variable highest level پر بنتا ہے، main program یا file میں۔
+Local variable exists، اور accessible ہوتا ہے، صرف اسی subprogram یا scope میں جہاں وہ بنا۔ Accessible یعنی آپ اسے use کر سکتے ہیں۔
+دوسرا طریقہ: صرف اس code block کے اندر سے جس میں وہ declared ہو۔ Declared یعنی بنایا گیا، یا name دیا گیا۔
+Step one۔ پڑھیں کہ کیا پوچھا ہے۔ کہاں created ہے؟ یا کہاں use ہو سکتا ہے؟ یہ الگ الگ facts ہیں۔
+Step two۔ Global کے لیے، main program، اور program کا any part لکھیں۔
+Step three۔ Local کے لیے، subprogram کے اندر، اور صرف وہیں۔ Word only اہم ہے۔
+Step four۔ Difference کے لیے، ایک sentence global پر، اور ایک local پر لکھیں۔
+Exam trap! جب question difference پوچھے، اور آپ only local کے بارے میں لکھیں، تو half marks ملتے ہیں۔ Both sides لکھیں۔
+دوسرا trap۔ یہ نہ کہیں کہ local variable ایک line میں use ہوتا ہے۔ وہ اپنے subprogram میں everywhere کام کرتا ہے۔
+ایک real exam question، June twenty nineteen، Paper two۔ Describe the difference between a local variable and a global variable in a computer program. Two marks.
+Global سے start کریں۔ یہ main program میں بنتا ہے، اور کہیں بھی use ہوتا ہے۔ اب Local۔ یہ function کے اندر بنتا ہے، اور صرف وہیں use ہوتا ہے۔
+یہ رہی mark scheme۔ One mark global کا، one mark local کا۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-four، Paper two۔ State where a global variable is created. Then state where a local variable is accessible. Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Global variable main program یا file میں بنتا ہے، highest level پر۔
+Local variable accessible ہوتا ہے only اس subprogram یا code block کے اندر سے جس میں وہ created ہو۔
+یاد رکھیں۔ Global یعنی program میں ہر جگہ۔ Local یعنی صرف اپنے subprogram کے اندر۔

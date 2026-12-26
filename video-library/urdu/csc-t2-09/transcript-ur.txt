@@ -1,11 +1,21 @@
-Idea۔ fairground ride پر sign لگا ہے: صرف چار سے بارہ سال کی عمر۔ ticket machine ٹھیک چل رہی ہے یا نہیں، یہ دیکھنے کے لیے آپ آٹھ سال کا بچہ، بالکل چار یا بارہ سال کا بچہ، اور تیرہ سال کا فرد try کریں گے۔ یہی testing ہے۔ Normal data ایک عام valid value ہے، جو range کے اندر اچھی طرح ہو۔ program کو اسے accept کرنا چاہیے۔ چار سے بارہ سال کے لیے آٹھ normal ہے۔ Boundary data valid range کے بالکل کنارے پر ہوتا ہے، یعنی سب سے چھوٹی یا سب سے بڑی allowed value۔ یہاں چار یا بارہ۔ programmers اکثر یہیں less than اور less than or equal to میں غلطی کرتے ہیں۔ Erroneous data invalid ہوتا ہے اور اسے reject ہونا چاہیے۔ یہ range سے باہر ہوتا ہے، جیسے تیرہ، یا غلط type کا، جیسے لفظ ten۔
-
-Method۔ پہلے valid range لکھیں، اور یہ کہ سرے شامل ہیں یا نہیں۔ پھر بیچ سے normal data، ایک سرے پر boundary data، اور range سے ذرا باہر یا غلط type کا erroneous data چنیں۔ آخر میں check کریں کہ ہر جواب صحیح type کی real value ہے، digits میں لکھی ہے، اور کوئی دو values repeat نہیں ہوتیں۔
-
-Worked Example۔ یہ June دو ہزار پچیس کے Paper دو کا اصل سوال ہے۔ ایک program صفر سے دو سو پچپن تک کی denary values کو hexadecimal میں convert کرتا ہے۔ normal، boundary اور erroneous test data دیں۔ اس کے دو marks ہیں۔ valid range صفر سے دو سو پچپن ہے۔ normal data کے لیے بیچ سے value چنیں، جیسے ایک سو پچیس۔ یہ سات D میں convert ہوتی ہے۔ boundary data کے لیے range کا ایک سرا چنیں۔ دو سو پچپن سب سے بڑی ہے۔ یہ F F میں convert ہوتی ہے، جو سب سے بڑا two-digit hex number ہے۔ erroneous data کے لیے ذرا باہر جائیں: دو سو چھپن۔ اسے تین hex digits چاہییں، ایک صفر صفر، اس لیے program کو اسے reject کرنا چاہیے۔ تینوں پر دو marks۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی یہ ہے کہ boundary value range سے باہر دے دی جائے، جیسے دو سو چھپن، جبکہ سوال سب سے extreme valid value مانگ رہا ہو۔ ایک اور غلطی normal data کنارے پر چن لینا ہے، جیسے صفر۔ پھر آپ کے دو جواب ایک ہی چیز test کرتے ہیں۔
-
-Your Turn۔ اب آپ کوشش کریں۔ ایک quiz program ایسا score accept کرتا ہے جو صفر سے پچاس تک پورا عدد ہو۔ ایک normal، ایک boundary اور ایک erroneous test value دیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Normal پچیس ہو سکتا ہے، جو بیچ سے ہے۔ Boundary صفر یا پچاس ہے، یعنی range کا ایک سرا۔ Erroneous اکیاون، minus ایک، یا لفظ ten ہو سکتا ہے۔ method یاد رکھیں: range لکھیں، پھر بیچ، کنارہ، اور ذرا باہر کی value چنیں۔ اب اس type کے practice questions کریں۔
+Tailor shirt سیتا ہے، پھر آپ پہن کر check کرتے ہیں۔ Programmers بھی programs check کرتے ہیں۔ وہ کچھ values type کر کے دیکھتے ہیں کیا ہوتا ہے۔ ان values کو test data کہتے ہیں۔
+سوچیں ایک program month number لیتا ہے، one سے twelve تک۔ بیچ کی value، جیسے three، normal data ہے۔ یہ عام ہے، اور program اسے accept کرے۔
+Edge پر والی value، جیسے one یا twelve، boundary data ہے۔ یہ بھی allowed ہے۔
+جو value refuse ہونی چاہیے، جیسے fifteen، وہ erroneous data ہے۔ Erroneous یعنی غلط۔
+Edges کیوں test کریں؟ کیونکہ programmers اکثر less than اور less than or equal to mix کر دیتے ہیں۔ ایک چھوٹی slip، اور آخری allowed value refuse۔ Edge test کرنے سے پکڑی جاتی ہے۔
+Test data صرف numbers نہیں۔ ایک paper میں memorable word two سے eight letters کا ہونا تھا۔ exactly two یا eight letters والا word boundary ہے۔ One letter، یا nine، erroneous ہے۔
+یہ لکھ لیں۔ Boundary testing uses the most extreme valid data, the minimum and maximum valid values.
+Erroneous testing uses invalid data. Invalid یعنی rule توڑتا ہے۔
+Step one۔ پہلے rule ڈھونڈیں، lowest اور highest allowed value۔
+Step two۔ Normal middle سے لیں، boundary end سے، اور erroneous باہر سے۔
+Step three۔ Real values digits میں لکھیں۔ "big number" جیسے words نہیں۔
+Exam trap! جب numbers مانگیں، تو two کو word میں نہ لکھیں۔ Examiner accept نہیں کرے گا۔
+دوسرا trap۔ Same test دو بار نہ دیں۔ ہر box میں الگ test ہو۔
+ایک real exam question، June twenty twenty-five، Paper two۔ A program converts denary values in the range zero to two hundred and fifty-five into hexadecimal. It is tested using appropriate integer values. Show normal, boundary and erroneous test data. Two marks.
+Integer یعنی whole number۔ Normal: بیچ سے ایک، جیسے one hundred and twenty-five۔ Boundary: ایک end، zero یا two hundred and fifty-five۔ Erroneous: negative number، یا two hundred and fifty-six and above۔
+یہ رہی mark scheme۔ تینوں صحیح تو two marks۔ ایک صحیح تو one mark۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper two۔ Tickets صرف families کو ملتے ہیں۔ Family میں one سے four adults اور one سے six children۔ Show normal, boundary and erroneous numeric test data. Three marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ ہر row کا one mark۔ Normal: two adults اور three children۔ Boundary: four adults اور six children، یا one اور one۔ Erroneous: five adults اور seven children۔
+یاد رکھیں۔ Normal middle میں، boundary edge پر۔ Erroneous refuse ہوتا ہے۔ ہمیشہ real values لکھیں۔

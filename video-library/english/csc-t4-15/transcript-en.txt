@@ -1,11 +1,21 @@
-Idea. Imagine giving directions. To a friend you say, go to the park. To a robot you must say, turn left ninety degrees, move ten steps, stop. One is easy for people. The other is exact for the machine. A high-level language, like Python, uses English-like words. People can read and write it easily. Here, total equals a plus b, then print the total. A low-level language is close to the hardware. Assembly language uses short mnemonics like L D A, load, and A D D, add. Machine code is pure binary. Here is the same addition in assembly. Compare them. High-level code is easy to read and portable, so it runs on different computers once translated. Low-level code is written for one processor, but it can control the hardware directly, run fast and use little memory.
-
-Method. Decide which level the question asks about, and whether it wants a benefit, a drawback or a comparison. Pick one feature. To compare, give both sides with whereas. To explain, link the feature to the scenario. Low-level languages are often used for device drivers and embedded systems. High-level languages are used for most general applications, such as games and websites.
-
-Worked example. Here is a real question from Paper 1 in June 2025. A team writes smartwatch software in assembly language. Explain one benefit of writing it in a low-level language. Two marks. Recall the key benefit. Low-level code can directly access the hardware and the registers. So the programmers control exactly what the hardware does. Now link it to the device. A smartwatch has limited hardware: small memory and a small battery. So it must be used as efficiently as possible. So the answer is: programmers can make the best use of the smartwatch's limited hardware, because low-level code gives direct access to its hardware and registers. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is saying high-level languages run faster, or that low-level ones are easier. It is the other way round. Another mistake is a vague word like better. Say how it is better, and in a compare question cover both sides.
-
-Your turn. Now you try. A team is writing a phone app that must run on many different types of phone. Should they use a high-level or a low-level language? Explain one reason. Pause and decide.
-
-Answer. High-level. High-level code is portable. The same source code can be translated to run on each type of phone, whereas low-level code only works on one type of processor. Remember the method: pick the level, pick one feature, and link it to the task. Now try the practice questions for this type.
+Think of telling your little brother to make tea. You can say, make me tea. Easy. Or you can give every tiny move. Lift the pot. Tilt your hand. Computers have languages at both these levels.
+A high-level language, like Python, uses words close to English. It is easy for people to read. In the exam, you write: easily readable by a human.
+A low-level language is close to the hardware, the real parts of the computer. It is binary, just ones and noughts, or short codes called mnemonics, like A D D.
+Copy these pairs. High-level code is easily transportable across machines. It can move to other computers. Low-level code is designed for a specific microprocessor, one kind of brain chip.
+Low-level languages are used for devices, like printers. High-level languages are used for bigger programs, such as word processors, the programs you type letters in.
+High-level languages come with ready tools, functions and libraries. A library is a box of code someone else wrote. Low-level languages require expertise, which means real skill.
+Step one. Check which level the question asks about, and if it wants a benefit, a drawback or a comparison.
+Step two. For compare, write both sides of one feature, joined with whereas.
+Step three. For explain, give the benefit, then link it with because.
+Exam trap! Do not just write that it is better. Say how. For low-level, you can say it makes best use of the hardware.
+Second trap. In the smartwatch question, the scheme does not accept translation time. Translation means turning your code into the computer's own language.
+A real exam question, June twenty twenty-five, Paper one. A software development team writes the software for a smartwatch using assembly language. Explain one benefit of writing the software for the smartwatch in a low-level language. Two marks.
+A smartwatch is tiny. Its chip is small and weak. Low-level code can control the hardware directly, so nothing is wasted.
+Here is the mark scheme. One mark for the benefit, one mark for the linked reason.
+Take a moment... and read the mark scheme.
+A register is a tiny store inside the processor. Controlling registers means the programmer chooses exactly what the chip does. That is how you optimise, or make the best of, the code.
+Your turn! June twenty nineteen, Paper one. Compare four features of high-level and low-level programming languages. Four marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. One, readability. High-level is like English, whereas low-level is binary or mnemonics. Two, portability. High-level moves across machines, whereas low-level is made for one chip.
+Three, uses. Low-level for printers, whereas high-level for word processors. Four, ease of use. High-level has libraries, whereas low-level needs expertise.
+Remember. High-level is easy for people. Low-level is close to the machine. And every comparison needs both sides.

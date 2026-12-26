@@ -1,43 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.403
-Idea. Zoom right into a photo on your phone and it turns into tiny coloured squares. Each square is a pixel, short for picture element. A bitmap image is simply a grid of pixels.
+00:00:01.200 --> 00:00:13.505
+Take a photo on a phone and zoom in, closer and closer. What do you see? Tiny coloured squares. A picture made from a grid of these squares is called a bitmap image.
 
-00:00:13.000 --> 00:00:22.854
-Resolution tells you how much detail there is. It can be the width times the height in pixels, or a measure such as pixels per inch or dots per inch.
+00:00:14.105 --> 00:00:21.400
+Each square is a pixel. In the exam, you write: a picture element, the smallest block of colour in an image.
 
-00:00:23.450 --> 00:00:34.115
-Colour depth is the number of bits used to store the colour of one pixel. One bit gives two colours. Two bits give four. Eight bits give two hundred and fifty-six colours.
+00:00:22.350 --> 00:00:37.882
+Now, how much detail does a picture have? We call that resolution. Think of a school bench. More children squeezed onto the same bench means they are packed closer. In the same way, we can count pixels in one inch.
 
-00:00:35.250 --> 00:00:46.363
-Method. For a definition, give the short key phrase. A pixel is the smallest element of a bitmap image. For resolution, give a unit such as pixels per inch.
+00:00:38.482 --> 00:00:44.584
+In the exam, you write: pixels per inch, pixels per centimetre, or dots per inch.
 
-00:00:46.950 --> 00:00:59.119
-For a file size question, start with one pixel. More colour depth means more bits for that pixel. Then scale up. Every pixel needs those extra bits, so the whole file is bigger.
+00:00:45.534 --> 00:01:02.607
+Each pixel also has a colour, and the computer stores it as bits. A bit is a single zero or one. Colour depth means the number of bits used for one pixel. With one bit you get only two colours. With two bits you get four.
 
-00:01:00.250 --> 00:01:13.762
-Worked example. Here is a real question from Paper 1 in June 2023. Increasing the colour depth of an image makes its file bigger. Describe the reason for this. It is worth two marks.
+00:01:05.357 --> 00:01:12.783
+Copy these. A pixel can also be called a single dot in a picture. Any one of these phrases earns the mark.
 
-00:01:14.350 --> 00:01:23.851
-Start with one pixel. Colour depth is the number of bits stored for each pixel. If the colour depth goes up, every single pixel now needs more bits.
+00:01:13.383 --> 00:01:19.808
+For colour depth, remember this chain: each pixel in the image will require more bits to store.
 
-00:01:24.450 --> 00:01:39.478
-The number of pixels stays the same. So the total number of bits for the image goes up. A one hundred by one hundred image at eight bits per pixel needs eighty thousand bits. At sixteen bits it needs one hundred and sixty thousand.
+00:01:22.558 --> 00:01:31.175
+Step one. If they ask what a pixel is, give one short, exact phrase. Do not just say part of the screen.
 
-00:01:40.050 --> 00:01:53.010
-So the answer is: each pixel is stored with more bits, and since there are the same number of pixels, the file gets bigger. This explanation is by olevels.com, not an official mark scheme.
+00:01:31.775 --> 00:01:37.403
+Step two. For resolution, give a unit of measurement, such as pixels per inch.
 
-00:01:54.150 --> 00:02:05.230
-Common mistake. A common mistake is saying more colour depth means more pixels. It does not. The pixel count stays the same. Each pixel just holds more bits.
+00:01:38.003 --> 00:01:48.419
+Step three. If they ask why a file gets bigger, start with one pixel. It needs more bits. Then say every pixel in the image does.
 
-00:02:05.800 --> 00:02:17.083
-Another mistake is giving megabytes as a measure of resolution. Megabytes measure file size. Resolution needs a unit such as pixels per inch or dots per inch.
+00:01:51.169 --> 00:02:00.928
+Exam trap! Writing only the formula, width times height times colour depth, is not enough. You must explain with words.
 
-00:02:18.200 --> 00:02:30.814
-Your turn. Now you try. An icon is fifty pixels wide and forty pixels high, with a colour depth of eight bits. Work out its size in bits, then in bytes. Pause here and work it out.
+00:02:01.528 --> 00:02:11.375
+Second trap. More colour depth does not give you more pixels. The number of pixels stays the same. Each one just needs more bits.
 
-00:02:31.950 --> 00:02:46.215
-Answer. Fifty times forty is two thousand pixels. Times eight bits is sixteen thousand bits. Divide by eight to get two thousand bytes. Using one kilobyte equals one thousand bytes, that is two kilobytes.
+00:02:11.975 --> 00:02:20.857
+And megabytes is not a resolution. Megabytes measure the size of a file. So write dots per inch, or pixels per inch.
 
-00:02:46.800 --> 00:02:58.062
-Remember the method: define with one exact phrase, then for file size start at one pixel and scale up to the whole image. Now try the practice questions for this type.
+00:02:23.607 --> 00:02:39.000
+A real exam question, June twenty twenty-three, Paper one. Increasing the colour depth of an image leads to an increase in the image file size. Describe the reason for the increase in file size. Two marks.
+
+00:02:39.600 --> 00:02:53.892
+Start small, with one pixel. A deeper colour means more bits for that pixel. And the image has many pixels, so the total grows. Say: each pixel will require more bits to store.
+
+00:02:54.842 --> 00:02:59.249
+Here is the mark scheme. Two linked points, one mark each.
+
+00:02:59.849 --> 00:03:02.633
+Take a moment... and read the mark scheme.
+
+00:03:11.583 --> 00:03:24.650
+Let us check with numbers. A picture one hundred pixels wide and one hundred high, at eight bits, needs eighty thousand bits. At sixteen bits, it needs one hundred and sixty thousand bits.
+
+00:03:27.400 --> 00:03:39.906
+Your turn! June twenty twenty-three, Paper one. Images are stored as files before being displayed or printed. Give one measurement of image resolution. One mark.
+
+00:03:40.506 --> 00:03:44.753
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:50.503 --> 00:03:57.633
+Answer. Any one of these. Pixels per inch. Pixels per centimetre. Or dots per inch.
+
+00:03:58.233 --> 00:04:06.838
+Remember. A pixel is a picture element. More colour depth means each pixel will require more bits to store.

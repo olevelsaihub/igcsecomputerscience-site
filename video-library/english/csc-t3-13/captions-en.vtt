@@ -1,46 +1,58 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.941
-Idea. When you sing, the air vibrates in a smooth wave that changes all the time. That smooth, continuous signal is called analogue. A computer cannot store a smooth wave. It can only store separate binary numbers, which is digital.
+00:00:01.200 --> 00:00:14.579
+When you sing, the air shakes in a smooth wave. It goes up and down all the time, with no gaps, a bit like waves on water. That smooth signal is called analogue.
 
-00:00:16.500 --> 00:00:26.600
-To turn the wave into numbers, the computer samples it. It measures the height of the wave, called the amplitude, at regular time intervals. Here are eight samples.
+00:00:15.179 --> 00:00:26.477
+In the exam, you write: analogue sound wave. But there is a problem. A computer cannot keep a smooth wave. It keeps separate numbers, and that is digital.
 
-00:00:27.150 --> 00:00:39.170
-Each sample is stored as a binary number. The number of bits for each sample is the bit depth. With a bit depth of three, sample three, with amplitude six, is stored as one one zero.
+00:00:27.427 --> 00:00:43.581
+Think of checking the height of a growing plant every morning. The computer does the same with sound. It checks the height of the wave again and again, at equal time gaps, and notes each height down. That is sampling, and the height is the amplitude.
 
-00:00:39.750 --> 00:00:51.268
-The sampling frequency, or sample rate, is the number of samples taken each second. It is measured in hertz. A music file often uses forty-four thousand one hundred hertz.
+00:00:44.531 --> 00:00:56.973
+How many checks in one second? That is the sampling frequency. It is measured in hertz. Two hertz means two samples every second. A sample is just one of those height checks.
 
-00:00:52.400 --> 00:01:05.523
-Method. To describe the conversion, give the steps in order. Set the sample rate and bit depth. Measure the amplitude at each interval. Turn each measurement into binary. Store the binary values.
+00:00:59.723 --> 00:01:11.893
+Copy these. Each measurement gets a binary value, a number made of zeros and ones. Then the computer stores the sample rate and the values, so it can build the sound again later.
 
-00:01:06.100 --> 00:01:15.284
-For the effect of a change, give both sides. A higher sample rate or bit depth makes a closer copy of the sound, but the file gets bigger.
+00:01:12.493 --> 00:01:18.140
+On a sound graph, time in seconds goes along the bottom. Amplitude goes up the side.
 
-00:01:16.400 --> 00:01:28.995
-Worked example. Here is a real question from Paper 1 in November 2021. Describe how an analogue sound is converted into a digital sound file. It is worth three marks.
+00:01:20.890 --> 00:01:28.272
+Step one. On a graph, the smooth curve is analogue. The line that goes up in steps is digital.
 
-00:01:29.550 --> 00:01:38.635
-First, the sample rate and bit depth are set. Then the analogue wave is sampled. Its amplitude is measured at regular time intervals.
+00:01:28.872 --> 00:01:38.628
+Step two. For describe, give the steps in order. Set the rate, sample, measure, give a binary value, then store.
 
-00:01:39.200 --> 00:01:50.880
-Next, each measured amplitude is given a binary value using the chosen number of bits. Finally, the binary values are stored, with the sample rate, as the sound file.
+00:01:39.228 --> 00:01:46.086
+Step three. For a frequency, count the samples in one second and write the unit, hertz.
 
-00:01:51.450 --> 00:02:04.269
-For example, at forty-four thousand one hundred hertz, two seconds of sound gives eighty-eight thousand two hundred samples. This explanation is by olevels.com, not an official mark scheme.
+00:01:48.836 --> 00:01:59.427
+Exam trap! Do not talk about speakers or playing the song. This question is about recording and storing it, so talk about measuring the wave and saving numbers.
 
-00:02:05.400 --> 00:02:13.739
-Common mistake. A common mistake is swapping the axes. Time always goes along the bottom. Amplitude goes up the side.
+00:02:00.027 --> 00:02:07.470
+Second trap. Do not forget the unit. Just writing two is weak. Write two hertz.
 
-00:02:14.300 --> 00:02:24.400
-Another mistake is describing playback through speakers. The question asks about recording and storing the sound, so describe sampling and binary values.
+00:02:10.220 --> 00:02:26.053
+A real exam question, November twenty twenty-one, Paper one. Raoul wants to record a song and store it as a digital sound file. Describe the steps taken to convert the analogue sound to a digital sound file. Three marks.
 
-00:02:25.500 --> 00:02:39.219
-Your turn. Now you try. A voice note is recorded at eight thousand hertz for three seconds. How many samples are stored? What happens to the file size if the sample rate is doubled? Pause here and work it out.
+00:02:26.653 --> 00:02:39.205
+Three marks, so write three linked steps, in the order they happen. Set the sample rate. Measure the amplitude at each gap. Turn each measurement into a binary number.
 
-00:02:40.350 --> 00:02:53.609
-Answer. Eight thousand samples each second, for three seconds, is twenty-four thousand samples. Double the rate and there are forty-eight thousand samples, so the file is twice as big, with better quality.
+00:02:40.155 --> 00:02:44.182
+Here is the mark scheme. Any three of these, linked in order.
 
-00:02:54.200 --> 00:03:05.856
-Remember the method: set the rate and bit depth, measure the amplitude at regular intervals, turn each sample into binary, and store it. Now try the practice questions for this type.
+00:02:44.782 --> 00:02:47.567
+Take a moment... and read the mark scheme.
+
+00:02:58.317 --> 00:03:09.724
+Your turn! November twenty twenty, Paper one. Ibrahim works in the music industry. Give one impact of increasing the sampling frequency. One mark.
+
+00:03:10.324 --> 00:03:14.571
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:20.321 --> 00:03:35.776
+Answer. Any one of these. The wave is represented more accurately, so the quality of the recording is improved. Or the file size will increase, because more data is stored. Each extra sample takes up its own space.
+
+00:03:36.376 --> 00:03:44.768
+Remember. Sampling means measuring the wave at equal gaps. More samples give better quality, but a bigger file.

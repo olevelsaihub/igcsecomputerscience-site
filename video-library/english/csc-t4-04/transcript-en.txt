@@ -1,11 +1,20 @@
-Idea. Think of a library. You hand the librarian a shelf number. She finds that shelf and brings the book back to you. The shelf number only goes one way, to the librarian. Books travel both ways, out and back. Inside a computer, sets of wires called buses carry signals between the CPU and memory. The address bus carries addresses, one way, from the CPU to memory. The data bus carries data and instructions both ways. The control bus carries signals like read, write and the clock. The CPU repeats one cycle again and again. Fetch an instruction from memory. Decode it, to work out what it means. Execute it, to carry it out.
-
-Method. Here is the fetch in detail. The address in the program counter is copied to the memory address register. That address goes on the address bus. A read signal goes on the control bus. The instruction comes back on the data bus. The program counter goes up by one. Next, decode. The control unit works out what the instruction means. Then execute. The instruction is carried out, for example the ALU adds two numbers. Bus width matters. A wider data bus moves more bits in one go. A wider address bus can point to more memory locations. Saying only faster is too vague.
-
-Worked example. Here is a real question from Paper 1 in June 2025. Describe how the address bus is used during the fetch-decode-execute cycle. It is worth two marks. Point one. During the fetch, the CPU places the address of the next instruction, held in the memory address register, onto the address bus. It travels one way, to main memory. Point two, linked. Memory uses that address to find the right location, so it can be read from or written to. If the address is one hundred and one, location one hundred and one is read. So the answer is: the CPU puts the memory address on the address bus, and this identifies the location in main memory to read or write. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is saying the address bus carries data, or that it is two-way. It carries addresses only, from the CPU to memory. Another mistake is saying the program counter holds the next instruction. It holds the address of the next instruction.
-
-Your turn. Now you try. The program counter holds forty. Which register does forty go to next? Which bus carries the instruction back? What is in the program counter after the fetch? Pause and decide.
-
-Answer. Forty is copied to the memory address register, then put on the address bus with a read signal. The instruction comes back on the data bus. The program counter increments to forty-one. Remember: the address goes out on the address bus, the instruction comes back on the data bus, then it is decoded and executed. Now try the practice questions for this type.
+Think of your school library. You give the librarian a shelf number. She goes to that shelf and brings the book back. Inside a computer, sets of wires called buses do this job. A bus here is not a vehicle. It is just a path for signals.
+The address bus takes the shelf number to memory. It goes one way only. In the exam, you write: the address bus is unidirectional.
+The data bus carries the book, both ways. The control bus carries orders, like read or write, also both ways. Uni means one, and bi means two. That is how you remember these two long words.
+The CPU does one cycle again and again. It fetches an instruction, decodes it, then executes it. Like your teacher says a sum, you understand it, and you solve it. This is called the fetch decode execute cycle.
+Copy these. The address of the instruction is carried on the address bus to main memory. The contents at that address are carried back on the data bus.
+The program counter stores a memory address, for the next instruction. That address is incremented during the fetch. Incremented means moved up to the next one. The program counter is a register, a tiny, very fast store inside the CPU.
+And the signal used in the fetch stage is the memory read signal.
+Step one. Picture the cycle in order. The address goes on the address bus. The instruction comes on the data bus. The control unit decodes it. Then the ALU can do a calculation. ALU is short for arithmetic logic unit, the part that does sums and comparisons.
+Step two. Answer only the bus or step they ask about. For two marks, say what it carries, then why.
+Step three. For a wider bus, say what goes up. A wider data bus moves more bits at one time. A wider address bus gives more memory addresses.
+Exam trap! For a wider bus, do not just write that it increases bandwidth. The scheme rejects that without more explanation.
+Second trap. The program counter does not hold the instruction. It stores the address of the instruction.
+A real exam question, June twenty twenty-five, Paper one. Describe how the address bus is used during the fetch decode execute cycle. Two marks.
+What goes on it? An address, placed there by the CPU. Why? To specify the location in main memory. Specify means point out exactly.
+Here is the mark scheme. Say who puts the address there, and what the address is used for. That gives you two linked points.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-one, Paper one. The program counter keeps track of the next instruction to be fetched. Describe how it does this. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It stores a memory address for the next instruction. And that memory address is incremented during the fetch process. Two ideas, two marks. One is what it holds, and one is how that changes.
+Remember. The address goes out on the address bus. The instruction comes back on the data bus.

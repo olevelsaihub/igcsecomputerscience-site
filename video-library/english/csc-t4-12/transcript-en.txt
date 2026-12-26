@@ -1,11 +1,21 @@
-Idea. A school has a head teacher who does not teach every lesson, but makes sure rooms, timetables and staff all work together. The teachers do the actual lessons. A computer has the same split. System software runs and looks after the computer itself. The operating system and utility programs are system software. Application software lets the user do a task, such as writing a letter or editing a photo. The operating system has many jobs. Process management, memory management, file management, peripheral management, security and user management, and providing a user interface. How can one CPU run several programs? The scheduler gives each process a short time slice, in turn, so fast that they all seem to run at once. Processes wait in a queue, and some get higher priority.
-
-Method. Storing a file is a step-by-step process. The OS checks there is enough free space, splits the file into blocks, stores the blocks anywhere on the disc, and records where each block is in the file allocation table. To answer, decide what the question wants. For functions, say management each time. For sharing the CPU, use scheduler, queue and time slices. For system versus application, use whereas.
-
-Worked example. Here is a real question from Paper 1 in June 2023. A computer with a single CPU is multitasking. Describe how the operating system enables processes to share a single CPU. Two marks. Point one: the scheduler keeps the processes waiting in a queue and picks which one goes next. Point two: each process gets the CPU for a short time slice, then is swapped for the next. So the answer is: the OS scheduler keeps processes in a queue, and gives each a short time slice of the CPU before swapping to the next, so they all appear to run at once. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is writing memory or files alone. Say memory management or file management. Another mistake is describing memory management when the question asks how the CPU is shared. Stick to the scheduler, the queue and time slices.
-
-Your turn. Now you try. Lina uses a photo editor. Is the photo editor system software or application software? Then state the difference between the two kinds. Pause and decide.
-
-Answer. Part a. Application software, because it lets Lina do a task, editing photos. Part b. System software runs and looks after the computer itself, whereas application software lets the user do a task. Remember the method: decide what is asked, name OS jobs as management, and give steps in order. Now try the practice questions for this type.
+Think of your school. The head teacher does not teach every lesson. The head makes sure rooms, timetables and teachers all work together. A computer has a manager like that too.
+Software means the programs on a computer. System software runs and looks after the computer itself. The operating system, or O S, is system software.
+In the exam, you write: system software is used to run the operation of the system or hardware. Hardware means the parts you can touch.
+Application software is different. It lets you do your own job, like writing a letter or editing a photo. In the exam, you write: allows the user to carry out a task.
+Copy the jobs of the operating system. Process management. A process is a program that is running. Memory management. File management.
+Peripheral management. A peripheral is a device you plug in, like a printer. Network management, security management, and user management.
+When you save a file, the O S first checks there is enough free space. Then the file is broken into blocks, which are small pieces. Last, it updates the file allocation table, a list of where each block is.
+Step one. Read what is asked. Names of jobs, a difference, or how something happens?
+Step two. For jobs, always add the word management.
+Step three. For a difference, say what both kinds do, joined with whereas.
+Exam trap! If the question already gives user interface, do not write it again. A user interface is what you see and click.
+Second trap. Do not write multitasking as a job. It is a type of operating system here, so the scheme says no.
+A real exam question, June twenty twenty-three, Paper one. A computer with a single CPU runs several processes at the same time. This computer is multitasking. Describe how the operating system enables processes to share a single CPU. Two marks.
+Think of children taking turns on one swing. They wait in a line, and each gets a short turn. The CPU, the brain chip of the computer, is the swing.
+Here is the mark scheme. Any two of these points.
+Take a moment... and read the mark scheme.
+A scheduler is the part of the O S that picks who goes next. A queue is a waiting line. A time slice is one short turn. Higher priority means it goes first.
+Your turn! June twenty twenty-four, Paper one. One function of an operating system is to provide a user interface. State three other functions of an operating system. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any three. Process management. Memory management. File management. Peripheral, network, security or user management also count.
+Remember. The operating system manages the computer. Sharing one CPU needs a scheduler, a queue and time slices.

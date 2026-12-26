@@ -1,43 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.875
-Idea. Reading code is like reading a sentence in another language. You do not need to understand every word. You just spot the giveaway words and symbols. A comment is the easiest: it starts with a hash sign, and the computer ignores it.
+00:00:01.200 --> 00:00:12.034
+Think of reading road signs. You do not read a whole book, you just spot the shape. Code is the same. A few words and symbols give everything away.
 
-00:00:16.450 --> 00:00:31.927
-Operators come in three families. Arithmetic operators do maths, like plus and times. Relational operators compare two values, like greater than or equal to. Logical operators join tests: and, or, not.
+00:00:12.984 --> 00:00:22.154
+Here is a tiny program. Line one starts with a hash sign. That is a comment. It is a note for people, and the computer ignores it.
 
-00:00:32.500 --> 00:00:46.557
-Each construct has a keyword that gives it away. If starts selection. For and while start iteration. Def defines a subprogram. Count equals zero initialises a variable, and input takes user input.
+00:00:22.754 --> 00:00:32.575
+The word for starts iteration, which means doing steps again and again. The word if starts selection, which means choosing.
 
-00:00:47.700 --> 00:01:00.810
-Method. First, name the marker you are looking for. Then scan the code from the top and stop at the first match. Finally, answer in the form asked: the operator itself, the line text, or the line number.
+00:00:33.525 --> 00:00:51.546
+An operator is a symbol or word that does a job. Arithmetic operators do sums, like plus and star. Relational operators compare two values, like greater than or equal to. Logic operators join tests, and they are and, or, not.
 
-00:01:01.400 --> 00:01:13.239
-Look at line four of this program. The greater than or equal sign and the less than or equal sign are relational. The word and joins them, so and is the logical operator.
+00:00:54.296 --> 00:01:04.056
+Copy these. The word def shows where a subprogram definition starts. A subprogram is a small named block of code you can use again.
 
-00:01:14.350 --> 00:01:24.908
-Worked example. Here is a real question from Paper 2 in June 2024. Give the logical operator used in the code. It is worth one mark.
+00:01:04.656 --> 00:01:12.253
+To initialise means to give something its first value. A list in square brackets shows where a data structure is initialised.
 
-00:01:25.500 --> 00:01:33.454
-Search the code for and, or or not. Line eleven reads: if count is greater than ten and count is less than twenty.
+00:01:12.853 --> 00:01:18.108
+Brackets change the order. Without them, multiplication is done before addition.
 
-00:01:34.050 --> 00:01:41.761
-Greater than and less than are relational operators, so they are not the answer. The word joining the two conditions is and.
+00:01:20.858 --> 00:01:29.237
+Step one. Name the marker you are looking for: a hash, the word and, the word if, or the word for.
 
-00:01:42.350 --> 00:01:50.712
-So the answer is simply the word and. One mark. This explanation is by olevels.com, not an official mark scheme.
+00:01:29.837 --> 00:01:36.722
+Step two. Scan from the top, and stop at the first match. Any correct one earns the mark.
 
-00:01:51.850 --> 00:02:00.713
-Common mistake. The most common mistake is giving a relational operator, such as greater than, when a logical operator is asked for.
+00:01:37.322 --> 00:01:46.246
+Step three. Answer in the form asked. A line number if they ask for a line number. The operator if they ask for the operator.
 
-00:02:01.300 --> 00:02:10.451
-Another mistake is giving a line number when the question asks for the operator, or skipping blank lines when you count. Give exactly what is asked.
+00:01:48.996 --> 00:01:57.782
+Let us practise on one line from our tiny program. It asks: is the mark at least ten, and at the same time no more than twenty?
 
-00:02:11.600 --> 00:02:22.743
-Your turn. Now you try. Using this code, give the line number where iteration starts, a logical operator, and a relational operator. Pause here and work it out.
+00:01:58.383 --> 00:02:09.882
+The first word, if, is where selection starts. The two comparing signs are relational operators. And the word and, in the middle, is the logic operator.
 
-00:02:23.850 --> 00:02:36.947
-Answer. Iteration starts at line three, the while line. The logical operator is or, on line five. A relational operator is less than on line three, or double equals on line five.
+00:02:12.632 --> 00:02:19.954
+Exam trap! Greater than is not a logic operator. It compares, so it is relational.
 
-00:02:37.500 --> 00:02:46.161
-Remember the method: name the marker, scan from the top, and answer in the form asked. Now try the practice questions for this type.
+00:02:20.554 --> 00:02:28.901
+Second trap. When you are told to add a comment, put it at the end of the right line, and save the file with the name they give.
+
+00:02:31.651 --> 00:02:43.010
+A real exam question, June twenty twenty-four, Paper two. Use the code to answer. Give the logical operator used in the code. One mark.
+
+00:02:43.960 --> 00:02:55.577
+Line eleven says: if count is greater than ten, and count is less than twenty. Greater than and less than are relational. The joining word is and.
+
+00:02:56.527 --> 00:03:00.515
+Here is the mark scheme. One mark for the word and.
+
+00:03:01.115 --> 00:03:03.900
+Take a moment... and read the mark scheme.
+
+00:03:14.650 --> 00:03:32.283
+Your turn! June twenty twenty-one, Paper two. Identify which one of these is a logic operator. A, modulus. B, OR. C, greater than or equal to. D, equals. One mark.
+
+00:03:32.883 --> 00:03:37.130
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:42.880 --> 00:03:51.966
+Answer. B, OR. Modulus is arithmetic. Greater than or equal to, and equals, are both relational.
+
+00:03:52.566 --> 00:04:02.826
+Remember. Hash is a comment, if is selection, for is iteration. And, or, not are the logic operators.

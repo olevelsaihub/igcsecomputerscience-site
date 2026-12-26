@@ -1,11 +1,19 @@
-Idea. Think of a car's mileage counter showing zero zero zero zero. Wind it back by one, and it rolls round to nine nine nine nine. Eight bits behave the same way: one less than all zeros is all ones. So all ones can stand for minus one. In eight-bit two's complement, the leftmost column is worth minus one hundred and twenty-eight. The rest are sixty-four down to one, as normal. So all ones is minus one hundred and twenty-eight plus one hundred and twenty-seven, which is minus one. The range is minus one hundred and twenty-eight, one zero zero zero, zero zero zero zero, up to plus one hundred and twenty-seven, zero one one one, one one one one. There is only one pattern for zero.
-
-Method. Pattern to denary: write the headers, starting with minus one hundred and twenty-eight, and add the values above every one. For one zero zero zero, zero one zero one, that is minus one hundred and twenty-eight plus four plus one, which is minus one hundred and twenty-three. Negative denary to pattern takes three steps. Write the positive size in eight bits. Flip every bit. Then add one. For minus six: six is zero zero zero zero, zero one one zero. Flip it to get one one one one, one zero zero one. Add one to get one one one one, one zero one zero. Check: minus one hundred and twenty-eight plus one hundred and twenty-two is minus six.
-
-Worked example. Here is a real question from Paper 1 in June 2024. Convert the two's complement binary integer one one zero zero, zero zero zero one to denary. It is worth two marks. Write the headers, starting at minus one hundred and twenty-eight. Place the bits underneath. There are ones under minus one hundred and twenty-eight, sixty-four and one. Add them: minus one hundred and twenty-eight plus sixty-four plus one is minus sixty-three. Check with flip and add one. Flip to get zero zero one one, one one one zero. Add one to get zero zero one one, one one one one, which is sixty-three. So the original was minus sixty-three. One mark is for the minus sign, and one for sixty-three. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is using the wrong system. Read as sign and magnitude, one one zero zero, zero zero zero one gives minus sixty-five. Read as unsigned, it gives one hundred and ninety-three. In two's complement it is minus sixty-three. Another mistake is flipping but forgetting to add one. For minus six, one one one one, one zero zero one is really minus seven.
-
-Your turn. Now you try. First, convert minus forty-five to eight-bit two's complement. Second, convert the two's complement pattern one one one zero, one one zero zero to denary. Pause here and work it out.
-
-Answer. Part a. Positive forty-five is thirty-two plus eight plus four plus one, so zero zero one zero, one one zero one. Flip every bit: one one zero one, zero zero one zero. Add one: one one zero one, zero zero one one. Check: minus one hundred and twenty-eight plus sixty-four plus sixteen plus two plus one is minus forty-five. Part b. One one one zero, one one zero zero has ones under minus one hundred and twenty-eight, sixty-four, thirty-two, eight and four. That adds up to minus twenty. Remember the method: the first column is minus one hundred and twenty-eight. To make a negative, write the positive, flip every bit, then add one. Now try the practice questions for this type.
+Think of the meter on a motorbike that counts kilometres, showing zero zero zero zero. Wind it back by one, and it rolls round to nine nine nine nine. Eight bits can do the same. One less than all zeros is all ones.
+So two's complement is a way to store plus and minus numbers. The column on the far left is worth minus one hundred and twenty-eight. The others are sixty-four, down to one. If the first bit is one, the number is negative.
+All eight ones: minus one hundred and twenty-eight, plus one hundred and twenty-seven, is minus one.
+Copy these. When you change to denary, our normal numbers, one mark is for the negative sign. One mark is for the number.
+When you change to binary, you get one mark for each correct nibble. A nibble is four bits. They must be in the correct order. So write the left four first, then the right four.
+To make a negative number like minus one hundred and twenty-six, take three steps. Step one. Write plus one hundred and twenty-six in eight bits.
+Step two. Flip every bit. Zero becomes one, and one becomes zero.
+Step three. Add one. This gives one zero zero zero, zero zero one zero. That is minus one hundred and twenty-six.
+Exam trap! Flipping is only half the job. If you forget to add one, the answer is wrong. It will be one away from the right number.
+Second trap. Do not treat the first bit as only a sign. It is worth minus one hundred and twenty-eight.
+A real exam question, June twenty twenty-four, Paper one. Convert the two's complement binary integer one one zero zero, zero zero zero one to denary. Two marks. An integer is a whole number.
+Write the headings, starting at minus one hundred and twenty-eight. Put the bits underneath. There are ones under minus one hundred and twenty-eight, sixty-four, and one.
+Add them up. Minus one hundred and twenty-eight, plus sixty-four, plus one, is minus sixty-three.
+Here is the mark scheme. One mark for the sign, and one for sixty-three.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper one. To negate a number means to change its sign, but keep its size. Here is a two's complement pattern. One one one zero, zero one zero one. Convert it to its negation. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Flip every bit of the pattern. That gives zero zero zero one, one zero one zero. Now add one. The answer is zero zero zero one, one zero one one.
+Remember. The first column is minus one hundred and twenty-eight. To negate, flip every bit, then add one.

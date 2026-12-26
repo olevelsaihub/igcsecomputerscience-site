@@ -1,11 +1,22 @@
-Idea۔ چائے کا ایک کپ بنانے کا سوچیں۔ آپ پانی ابالتے ہیں، کپ میں tea bag ڈالتے ہیں، پانی انڈیلتے ہیں، پھر انتظار کرتے ہیں۔ ہر step واضح ہے، اور ترتیب اہم ہے۔ کسی مسئلے کو حل کرنے والے steps کی درست، ترتیب وار list کو algorithm کہتے ہیں۔ ایک ہی algorithm چار طریقوں سے لکھا جا سکتا ہے: flowchart کے طور پر، pseudocode کے طور پر، سادہ English میں written description کے طور پر، یا program code کے طور پر۔ Flowchart steps کو shapes کی شکل میں بناتا ہے جو arrows سے جڑی ہوتی ہیں۔ Rounded box، start یا stop ہے۔ Parallelogram، input یا output ہے۔ Rectangle، process ہے، اور diamond، decision۔ اسے سمجھنے کے لیے programming کا علم نہیں چاہیے۔ Pseudocode code جیسا لگتا ہے، مگر اس میں SET، WHILE اور SEND جیسے سادہ English الفاظ ہوتے ہیں۔ یہ کسی ایک language کے exact rules، یعنی syntax، کا پابند نہیں۔ یہاں loop تین کپ چائے بناتا ہے۔ Algorithm کو test کرنے کے لیے ہم trace table استعمال کرتے ہیں۔ اس میں ہر variable اور output کا ایک column ہوتا ہے۔ ہر row algorithm چلنے کے دوران values دکھاتی ہے۔ ہم اسے ہاتھ سے بھرتے ہیں تاکہ logic follow کریں اور logic errors ڈھونڈیں۔
-
-Method۔ پہلے بالکل طے کریں کہ پوچھا کیا جا رہا ہے۔ کیا یہ definition ہے، feature، benefit، یا کسی audience کے لیے method کا انتخاب؟ ہر ایک کو مختلف مختصر answer چاہیے۔ انتخاب کے لیے، پہلے method کا نام لیں۔ پھر ایسی وجہ دیں جو audience کے مطابق ہو۔ وجہ پر mark تب ہی ملتا ہے جب کوئی مناسب method بتایا گیا ہو۔ Multiple choice میں وہ options خارج کریں جو algorithm لکھنے کے طریقے نہیں ہیں۔ Truth table logic کو test کرتی ہے۔ Cipher encryption کے لیے ہے۔ Simulation حقیقی دنیا کی model بناتی ہے۔
-
-Worked Example۔ یہ جون دو ہزار تئیس کے Paper ایک کا اصل question ہے۔ ایک programmer کچھ non-technical managers کو نیا algorithm دکھا رہا ہے۔ اسے لکھنے کا ایک مناسب method State کریں، اور اپنے answer کو justify کریں۔ یہ دو marks کا ہے۔ Audience سے شروع کریں۔ Managers non-technical ہیں، اس لیے انہیں کوئی programming language نہیں آتی۔ ہمیں ایسا method چاہیے جسے وہ code کے بغیر follow کر سکیں۔ Flowchart بہترین انتخاب ہے۔ ہر step ایک shape ہے، جو arrows سے جڑی ہے، اس لیے کوئی بھی ترتیب اور decisions کو follow کر سکتا ہے۔ تو answer ہے: method، flowchart۔ Justification: یہ steps کو shapes اور arrows کے ساتھ بصری طور پر دکھاتا ہے، so managers اسے code syntax جانے بغیر follow کر سکتے ہیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ کہنا ہے کہ algorithm ایک program ہے۔ Program، algorithm لکھنے کا صرف ایک طریقہ ہے۔ ایک اور غلطی ایسی وجہ دینا ہے جو audience کے مطابق نہ ہو۔ یہ کہنا کہ pseudocode اصل code کے قریب ہے، ان managers کے کام نہیں آتا جو code نہیں پڑھ سکتے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Programmers کی ایک team algorithm کو Python اور Java دونوں میں بدلے گی۔ Algorithm لکھنے کا ایک مناسب method State کریں، اور اپنے answer کو justify کریں۔ رک کر حل کریں۔
-
-Answer۔ Audience programmers ہیں، اس لیے وہ code پڑھ سکتے ہیں۔ Pseudocode ان کے لیے موزوں ہے۔ اس میں code جیسی structure ہوتی ہے، مگر یہ کسی ایک language کے syntax کا پابند نہیں، so اسے Python یا Java میں بدلا جا سکتا ہے۔ Method یاد رکھیں۔ طے کریں کہ audience کون ہے، method کا نام لیں، پھر ان کے مطابق وجہ دیں۔ اب اس type کے practice questions کریں۔
+گھر میں roti بنانا سوچیں۔ پہلے آپ dough بناتے ہیں۔ پھر اسے roll کرتے ہیں۔ پھر tawa پر پکاتے ہیں۔ صاف steps، order میں، جو کام پورا کریں۔ یہ algorithm ہے۔
+Exam میں آپ لکھتے ہیں: a step-by-step description of a process that completes a task.
+وہی steps آپ الگ الگ طریقوں سے لکھ سکتے ہیں۔ Arrows سے جڑی Shapes سے flowchart بنتا ہے۔ Short lines جو code جیسی لگیں، مگر English words use کریں، وہ pseudocode ہیں۔ اور real code، جیسے Python، program code ہے۔
+آپ کو کیسے پتا چلے کہ steps صحیح چلتے ہیں؟ Cricket کے scorer کو سوچیں، جو ball by ball score لکھتا ہے۔ Trace table بھی ایسا ہی ہے۔ Algorithm چلتا ہے تو یہ ہر value record کرتا ہے۔ Variable یعنی ایک نام والی value جو بدل سکتی ہے۔
+Exam میں آپ لکھتے ہیں: helps detect logic errors. Logic error وہ غلطی ہے جس سے result غلط آتا ہے۔
+یہ لکھ لیں۔ Algorithm کہنے کا ایک اور طریقہ: a set of instructions that describes how to get something done.
+Trace table میں، each column represents a variable or output. Rows show how the values of variables change. اور values ہاتھ سے filled کی جاتی ہیں۔
+Trace table آپ کو یہ visualise کرنے میں بھی مدد دیتا ہے، یعنی دیکھنے میں، کہ algorithm کیسے کام کرتا ہے۔
+Step one۔ Question کیا مانگ رہا ہے؟ Meaning، feature، benefit، یا method کی choice؟ ہر mark کے لیے ایک point دیں۔
+Step two۔ Choice والے question میں، پہلے method کا نام لکھیں۔ Scheme کہتی ہے: a valid method must be specified first.
+Step three۔ ایسا reason دیں جو audience پر fit ہو۔ Audience یعنی وہ people جو اسے پڑھیں گے۔
+Exam trap! Multiple choice میں، cipher is a form of encryption، یعنی message چھپانا۔ Truth table is a method of testing. ان دونوں سے آپ algorithm write نہیں کرتے۔
+دوسرا trap۔ اگر question پہلے ہی کوئی benefit دے چکا ہے، جیسے outputs record کرنا، تو وہ دوبارہ نہ لکھیں۔ کوئی اور دیں، جیسے: helps detect logic errors.
+ایک real exam question، June twenty twenty-three، Paper one۔ A programmer is showing a new algorithm to a group of non-technical managers. State an appropriate method for writing the algorithm. Justify your answer. Two marks.
+Non-technical یعنی انہیں code نہیں آتا۔ تو flowchart چنیں۔ کیوں؟ یہ ایک picture ہے، تو انہیں کوئی syntax سمجھنے کی ضرورت نہیں۔ Syntax یعنی coding language کے exact rules۔
+یہ رہی mark scheme۔ One mark method کا، one mark reason کا۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+Scheme pseudocode، structured English، یا written description بھی accept کرتی ہے۔ پھر reason یہ ہو سکتا ہے: it uses English language words.
+اب آپ کی باری! June twenty twenty-three، Paper two۔ Trace tables can be used with flowcharts or pseudocode. Give two characteristics of a trace table. Two marks. Characteristics یعنی وہ کیسا ہوتا ہے۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ ان میں سے کوئی دو۔ Each column represents a variable or output. Rows show how the values change. Values ہاتھ سے filled کی جاتی ہیں۔
+یاد رکھیں۔ Algorithm وہ steps ہیں جو task پورا کریں۔ Choice میں پہلے method لکھیں، پھر ایسا reason جو audience پر fit ہو۔

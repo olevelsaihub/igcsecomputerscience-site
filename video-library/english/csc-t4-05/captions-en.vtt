@@ -1,46 +1,58 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.891
-Idea. Picture a classroom whiteboard. You write on it while you work, but it is wiped clean at the end of the day. Now picture a printed safety card on the wall. It is always there, and nobody changes it.
+00:00:01.200 --> 00:00:18.861
+Think of the whiteboard in your classroom. The teacher writes on it, works with it, then wipes it clean. A computer has a memory like that. It is called RAM. It holds what you are using right now. RAM is short for random access memory.
 
-00:00:13.450 --> 00:00:25.304
-RAM, random-access memory, is the whiteboard. It holds the programs and data being used right now. RAM is volatile. When the power goes off, everything in it is lost.
+00:00:19.461 --> 00:00:27.098
+In the exam, you write: RAM is volatile. Volatile means everything is lost when the power is switched off.
 
-00:00:25.900 --> 00:00:39.842
-ROM, read-only memory, is the printed card. It is non-volatile, so it keeps its contents with no power, and they cannot normally be changed. ROM holds the start-up instructions, called the BIOS.
+00:00:28.048 --> 00:00:47.747
+Now think of the rules painted on the school wall. They stay there, and you do not change them. That is ROM. ROM keeps the start-up instructions, called the BIOS. They wake the computer up. ROM is short for read only memory, which means you can read it, but not write over it.
 
-00:00:40.400 --> 00:00:55.461
-Two more. Flash memory is non-volatile but can be rewritten, so it is used in SSDs and memory cards. Virtual memory is part of the hard disc or SSD, used as extra RAM when RAM is full.
+00:00:48.347 --> 00:00:54.472
+In the exam, you write: ROM is non-volatile. Its contents cannot be changed.
 
-00:00:56.600 --> 00:01:07.077
-Method. Name the memory type. State its key property. Then link the property to its use. If the question names two memory types, say something about each one.
+00:00:55.422 --> 00:01:18.663
+Two more. A memory card in a phone keeps your photos with no power. That is flash memory. And when your school bag is full, where do the extra books go? Into a cupboard. Virtual memory is that cupboard, on the hard disc or SSD. A hard disc and an SSD are the places where your files stay saved.
 
-00:01:07.650 --> 00:01:19.104
-For virtual memory, describe the movement. When RAM is full, data not being used is moved out to the disc. When it is needed again, it is moved back into RAM.
+00:01:21.413 --> 00:01:32.159
+Copy these. RAM is required for actively executing programs and data. ROM is required to store the BIOS, or firmware, to boot up the computer.
 
-00:01:20.250 --> 00:01:32.877
-Worked example. Here is a real question from Paper 1 in June 2024. Explain one reason why computers need both RAM and ROM. It is worth two marks.
+00:01:32.759 --> 00:01:40.064
+Virtual memory is used when RAM becomes full. It is an extension to main memory, used as temporary storage.
 
-00:01:33.450 --> 00:01:42.493
-Start with RAM. RAM is volatile. So when the computer is switched on, RAM is empty. There is nothing in it to run yet.
+00:01:42.814 --> 00:01:53.844
+Step one. Name the memory in the question. Step two. Give its key fact: volatile, cannot be changed, or used when RAM is full.
 
-00:01:43.050 --> 00:01:52.884
-So the start-up instructions must be kept somewhere permanent. That is ROM. It keeps the BIOS even with no power, and the BIOS boots the computer.
+00:01:54.444 --> 00:02:03.504
+Step three. Link the fact to its job with so, or because. If the question names two memories, write about both.
 
-00:01:53.450 --> 00:02:09.215
-Join them with so. RAM is volatile, so its contents are lost without power. Therefore ROM is needed to keep the start-up instructions permanently. This explanation is by olevels.com, not an official mark scheme.
+00:02:06.254 --> 00:02:17.634
+Exam trap! What is stored in ROM? Not the operating system. It is loaded after the computer boots. The answer is the basic input output system.
 
-00:02:10.350 --> 00:02:25.729
-Common mistake. A common mistake is saying ROM is volatile, or that ROM stores the operating system. ROM is non-volatile, and it stores the BIOS. The operating system is loaded later from storage.
+00:02:18.234 --> 00:02:25.776
+Second trap. Virtual memory is not an extra memory chip. It is space on secondary storage.
 
-00:02:26.300 --> 00:02:35.665
-Another mistake is calling virtual memory extra RAM chips. It is space on the hard disc or SSD that acts like RAM.
+00:02:28.526 --> 00:02:39.178
+A real exam question, June twenty twenty-four, Paper one. Explain one reason why computers need both RAM and ROM. Two marks.
 
-00:02:36.800 --> 00:02:51.698
-Your turn. Now you try. Amir opens a game, a video editor and many browser tabs at once, and his laptop's RAM becomes full. Describe how virtual memory lets him keep working. Pause here and work it out.
+00:02:39.778 --> 00:02:54.233
+Both, so two halves. RAM is volatile, so it is empty when you switch on. So the computer needs ROM, to keep the BIOS and boot up. A short answer that joins two ideas is called a linked answer.
 
-00:02:52.800 --> 00:03:10.149
-Answer. Part of the SSD is used as virtual memory. Data that is not being used is moved out of RAM to the SSD. When it is needed again, it is moved back into RAM. The disc is slower than RAM, so the laptop may slow down.
+00:02:55.183 --> 00:03:07.042
+Here is the mark scheme. One linked explanation, with both memories in it. Read the question twice before you write. Both is a small word, but it is worth a whole mark.
 
-00:03:10.700 --> 00:03:18.809
-Remember the method: name the memory, state its property, and link it to its use. Now try the practice questions for this type.
+00:03:07.642 --> 00:03:10.427
+Take a moment... and read the mark scheme.
+
+00:03:21.177 --> 00:03:32.684
+Your turn! June twenty nineteen, Paper one. Some computers use virtual memory. Explain how virtual memory works. Two marks.
+
+00:03:33.284 --> 00:03:37.531
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:43.281 --> 00:03:59.622
+Answer. Any two of these. It is used when RAM becomes full. Data not being used is transferred from RAM to the hard disc. When it is needed again, it is transferred back. Say it in your own order, but say two separate things.
+
+00:04:00.222 --> 00:04:09.173
+Remember. RAM is volatile. ROM is permanent. Virtual memory is disc space used when RAM is full.

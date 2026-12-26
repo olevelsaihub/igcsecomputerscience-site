@@ -1,46 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.893
-Idea. If a book is written in French and you only read English, you need a translator. A CPU only understands machine code. So a program written in any other language must be translated first.
+00:00:01.200 --> 00:00:15.141
+Your grandmother speaks only Punjabi, and a guest speaks only English. You stand in the middle and change one into the other. A computer needs a helper like that. It is called a translator.
 
-00:00:13.450 --> 00:00:21.577
-An assembler translates assembly language, which is low-level, into machine code. Assembled code can then run on its own.
+00:00:16.091 --> 00:00:28.894
+A CPU, the brain chip, only understands machine code, which is ones and noughts. The code you write is called source code. A translator turns source code into machine code.
 
-00:00:22.150 --> 00:00:37.925
-A compiler translates a whole high-level program in one go, and makes an executable file. That file runs quickly without the compiler, and the source code does not need to be shared. Errors are listed after the whole program is translated.
+00:00:29.844 --> 00:00:41.332
+There are three. An assembler is for assembly language, the short codes close to the hardware. In the exam, you write: to translate assembly language into machine code.
 
-00:00:38.500 --> 00:00:50.423
-An interpreter translates and runs a high-level program one line at a time, every time it runs. Here it prints Start, then stops at the error on line three. Line four never runs.
+00:00:42.282 --> 00:00:54.352
+The other two are for high-level code, like Python. A compiler is like translating a whole book before anyone reads it. An interpreter is like your middle person, one sentence at a time.
 
-00:00:51.550 --> 00:01:06.605
-Method. First ask: is the source code low-level? Then it is the assembler. If it is high-level, ask: whole program at once, or line by line each run? In tick tables, test every translator against every statement.
+00:00:57.102 --> 00:01:06.927
+Copy these. A compiler reads in a whole file and translates it at once. It produces an executable file, a finished program you can run.
 
-00:01:07.200 --> 00:01:18.324
-For a task, match its need. Selling finished software suits a compiler. Testing new code suits an interpreter. A hardware driver written in assembly needs an assembler.
+00:01:07.527 --> 00:01:17.359
+An interpreter reads, translates and executes one line at a time. Executes means runs it. It does this every time the program runs.
 
-00:01:19.450 --> 00:01:33.047
-Worked example. Here is a real question from Paper 1 in June 2024. Tick the characteristics of each translator. More than one translator can be ticked for a characteristic. Three marks.
+00:01:20.109 --> 00:01:29.572
+Step one. Is it close to the hardware, like a device driver? A driver is the code that runs one device. Then think assembler.
 
-00:01:33.600 --> 00:01:49.493
-Statement one: it does not have to be in memory to run the translated code. Assembled and compiled code run on their own, so tick assembler and compiler. Statement two: translates high-level code. Tick interpreter and compiler.
+00:01:30.172 --> 00:01:36.077
+Step two. Will it run on many different computers? Then think interpreter.
 
-00:01:50.050 --> 00:02:04.853
-Statement three: runs high-level code until it finishes or hits a syntax error. Only an interpreter runs code as it translates. Statement four: translates low-level code into machine code. That is the assembler.
+00:01:36.677 --> 00:01:42.080
+Step three. Will it be sold as a finished program? Then think compiler.
 
-00:02:05.450 --> 00:02:20.316
-Check each column. Assembler: one and four. Interpreter: two and three. Compiler: one and two. One mark for each fully correct column. This explanation is by olevels.com, not an official mark scheme.
+00:01:44.830 --> 00:01:51.622
+Exam trap! An interpreter does not produce an executable file. Only the compiler does.
 
-00:02:21.450 --> 00:02:32.244
-Common mistake. A common mistake is saying an interpreter makes an executable file. Only a compiler does that. An interpreter runs the code line by line.
+00:01:52.222 --> 00:01:59.371
+Second trap. An assembler does not translate high-level code. It only takes assembly language.
 
-00:02:32.800 --> 00:02:40.522
-Another mistake is saying a compiled program needs the compiler to run. Once compiled, it runs on its own.
+00:02:02.121 --> 00:02:24.257
+A real exam question, June twenty twenty-three, Paper one. Complete the table to show the correct translator for each task. A guessing game for different computing platforms. A screen driver for a new smartphone. A new spreadsheet for sale next year. Control software inside a new washing machine. Four marks.
 
-00:02:41.650 --> 00:02:54.100
-Your turn. Now you try. A developer will sell a finished photo app. She does not want customers to see her source code. Which translator should she use? Give one reason. Pause and decide.
+00:02:24.857 --> 00:02:34.901
+A platform is a type of computer system. An embedded system is a computer hidden inside another machine. Match each task to one need.
 
-00:02:55.200 --> 00:03:06.615
-Answer. A compiler. It produces an executable file, so customers receive only the executable, not the source code. It also runs quickly without the compiler.
+00:02:35.851 --> 00:02:39.777
+Here is the mark scheme. One mark for each correct box.
 
-00:03:07.200 --> 00:03:17.768
-Remember the method: low-level means assembler, whole program means compiler, line by line means interpreter. Now try the practice questions for this type.
+00:02:40.377 --> 00:02:43.161
+Take a moment... and read the mark scheme.
+
+00:02:52.111 --> 00:03:04.487
+Why? The game must run everywhere, so interpreter. The driver and washing machine work closely with hardware, so assembler. The spreadsheet is sold, so compiler.
+
+00:03:07.237 --> 00:03:22.284
+Your turn! June twenty twenty-one, Paper one. Isaac is going to sell one of his programs on a DVD. Give two advantages of choosing a language that uses a compiler rather than an interpreter. Two marks.
+
+00:03:22.884 --> 00:03:27.131
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:32.881 --> 00:03:42.629
+Answer. Any two. The source code is not given out, so it is hard to copy. The program runs faster. The buyer does not need an interpreter.
+
+00:03:43.229 --> 00:03:53.963
+Remember. Assembler for assembly language. Compiler, the whole program at once. Interpreter, one line at a time.

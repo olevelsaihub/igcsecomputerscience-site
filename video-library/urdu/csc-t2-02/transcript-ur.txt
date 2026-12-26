@@ -1,11 +1,20 @@
-Idea۔ Shelf پر label لگے boxes کا سوچیں۔ Score نام کا box ایک چیز رکھتا ہے، اور اندر کی چیز آپ جب چاہیں بدل سکتے ہیں۔ Program میں وہ box variable ہے: memory میں ایک named جگہ جس کی value program چلنے کے دوران بدل سکتی ہے۔ Score صفر سے شروع ہوتا ہے۔ Score equals score plus پانچ، تو پانچ print ہوتا ہے۔ Constant ایک named value ہے جو program چلنے کے دوران fixed رہتی ہے۔ Python میں ہم اس کا نام capitals میں لکھتے ہیں، جیسے VAT rate۔ اگر rate کبھی بدلے، تو programmer ایک line update کرتا ہے، ہر وہ جگہ نہیں جہاں یہ استعمال ہوا۔ Array ایک ہی data type کی کئی values ایک نام کے تحت رکھتا ہے۔ ہر value کا ایک index ہوتا ہے، صفر سے شروع۔ Scores index صفر بارہ ہے، اور scores index دو پندرہ ہے۔ One-dimensional array ایک اکیلی row کی طرح ہے۔ Two-dimensional array ایک table کی طرح ہے، rows اور columns کے ساتھ۔ اس کی ہر value پھر بھی وہی data type ہوتی ہے۔ Record ایک item کے متعلق fields کو اکٹھا کرتا ہے، اور fields مختلف data types کی ہو سکتی ہیں۔ ایک product کا یہ record ایک string، ایک real اور ایک integer رکھتا ہے۔
-
-Method۔ پہلے key word پہچانیں: variable، constant، array یا record۔ Definition کے لیے بتائیں کہ کیا store ہوتا ہے اور کیا یہ بدل سکتا ہے۔ Difference کے لیے پہلی item describe کریں، whereas لکھیں، پھر دوسری describe کریں۔ Array versus record کے لیے، data types چیک کریں۔ ایک ہی type کی values array میں جا سکتی ہیں۔ ایک item کے متعلق ملی جلی types کو record چاہیے۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کے Paper دو کا اصل question ہے۔ Variable اور array کے درمیان ایک difference Describe کریں۔ یہ دو marks کا ہے۔ لکھیں کہ ہر ایک کیا store کرتا ہے۔ Variable ایک وقت میں ایک value رکھتا ہے، جیسے score equals بارہ۔ Array ایک نام کے تحت کئی values رکھتا ہے، جیسے scores جس میں بارہ، سات اور پندرہ ہیں۔ دونوں حصوں کو whereas سے جوڑیں۔ A variable holds just one value at a time, whereas an array holds many values under one name۔ ہر حصے پر ایک mark۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی صرف ایک طرف describe کرنا ہے۔ Variable ایک value رکھتا ہے، یہ صرف آدھا answer ہے، اس لیے صرف ایک mark ملتا ہے۔ ایک اور غلطی یہ کہنا ہے کہ constant user کو value بدلنے سے روکتا ہے۔ فائدہ programmer کے لیے ہے: value ایک جگہ set ہوتی ہے اور program چلنے کے دوران غلطی سے بدلی نہیں جا سکتی۔
-
-Your Turn۔ اب آپ کوشش کریں۔ ایک shop ایک product کا name، price اور stock میں تعداد store کرتی ہے۔ اسے array استعمال کرنا چاہیے یا record؟ وجہ دیں۔ رک کر فیصلہ کریں۔
-
-Answer۔ Data types دیکھیں۔ Name string ہے، price real ہے، اور stock میں تعداد integer ہے۔ Types ملی جلی ہیں۔ تو record استعمال کریں، کیونکہ اس کی fields مختلف data types کی ہو سکتی ہیں، اور وہ سب ایک product کو describe کرتی ہیں۔ Method یاد رکھیں۔ key word پہچانیں، بتائیں کہ کیا store ہوتا ہے اور کیا بدل سکتا ہے، اور whereas سے دونوں طرف describe کریں۔ اب اس type کے practice questions کریں۔
+Cricket کے scoreboard کو سوچیں۔ Score ہر ball پر change ہوتا رہتا ہے۔ مگر ایک over میں balls کی تعداد six ہی رہتی ہے۔ Computer بھی ایسی چیزیں رکھتا ہے جو change ہوتی ہیں، اور ایسی جو same رہتی ہیں۔
+Variable memory میں ایک نام والا box ہے۔ Memory وہ جگہ ہے جہاں computer کام کے دوران چیزیں رکھتا ہے۔ Program چلتے ہوئے اندر کی چیز change ہو سکتی ہے۔ Constant وہ نام والا box ہے جس کی value same رہتی ہے۔
+اب بہت سی values۔ Array ایک نام کے نیچے boxes کی row ہے، جس میں one ہی kind کی value ہوتی ہے، جیسے three test scores۔ Record میں ایک چیز کے بارے میں different kind کی values ہوتی ہیں، جیسے name، year اور decimal number۔
+یہ لکھ لیں۔ A variable is a data store whose contents can change whilst a program is executing. Executing یعنی چل رہا ہو۔
+Constant کا purpose ہے to store a value that will not change۔ ایک benefit: it only needs to be changed in one place۔ دوسرا: it is less likely to be changed by accident۔
+اور two-dimensional array ایک table جیسا ہے، rows اور columns والا۔ One-dimensional array ایک list ہے۔
+اب exam question کی ایک real list۔ King Lear, nineteen eighty-three, seventy-eight point three two, and ninety-nine۔ اس میں text ہے، whole numbers ہیں، اور decimal number بھی۔ Mixed data record میں store ہوتا ہے، array میں نہیں۔
+Step one۔ Key word پہچانیں: variable، constant، array یا record۔
+Step two۔ Difference کے لیے، پہلے ایک کے بارے میں لکھیں، پھر word whereas، پھر دوسرے کے بارے میں۔ Whereas یعنی، لیکن دوسرا۔
+Step three۔ Array یا record چننے کے لیے، data کی kinds دیکھیں۔ سب one kind کے ہوں تو array۔ Mixed kinds ہوں تو record۔
+Exam trap! Constant کا benefit programmer کے لیے ہے۔ یہ user کو کسی چیز سے نہیں روکتا۔ Scheme کہتی ہے: accidental change cannot refer to user۔
+دوسرا trap۔ صرف یہ نہ لکھیں کہ it is easier۔ Reason دیں: value صرف ایک place پر change کرنی پڑتی ہے۔
+ایک real exam question، June twenty twenty-five، Paper two۔ Describe one difference between a variable and an array. Two marks.
+ہر ایک کیا رکھتا ہے؟ Variable ایک single value رکھتا ہے۔ Array many values رکھتا ہے۔ تو دونوں کو whereas سے جوڑیں۔
+یہ رہی mark scheme۔ ہر half کا one mark۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-one، Paper two۔ Describe one difference between a one-dimensional array and a two-dimensional array. Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ One-dimensional array items کو list کی طرح دکھاتا ہے۔ Two-dimensional array انہیں table کی طرح دکھاتا ہے، rows اور columns کے ساتھ۔
+یاد رکھیں۔ Variables change ہوتے ہیں، constants same رہتے ہیں۔ اور difference کے لیے، دونوں sides لکھیں، whereas سے جوڑ کر۔

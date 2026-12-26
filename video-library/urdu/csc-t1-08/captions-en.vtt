@@ -1,55 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.189
-Imagine lining up your class by height. You only ever look at two people standing next to each other. If the taller one is on the left, they swap places. Then you move one step along and look again.
+00:00:01.200 --> 00:00:12.139
+Think of lining up your class by height. You look at two children standing side by side. If the taller one is on the left, they swap places.
 
-00:00:16.750 --> 00:00:30.130
-That is a bubble sort. It compares each pair of neighbouring items and swaps them if they are in the wrong order. For ascending order, smallest first, seven and three are the wrong way round, so they swap.
+00:00:12.739 --> 00:00:23.169
+Then you move one place along and look again. This is a bubble sort. It compares neighbours, and swaps them if they are in the wrong order.
 
-00:00:30.700 --> 00:00:46.839
-Going through the whole list once, from the first pair to the last pair, is called a pass. After pass one, the largest item, seven, has bubbled to the end. The passes go on until one pass makes no swaps. Here, that is pass four.
+00:00:24.119 --> 00:00:40.343
+Going through the whole list once is called a pass. Look at seven, three, five, two. After one pass, the biggest number, seven, has floated to the end, like a bubble.
 
-00:00:47.950 --> 00:01:02.008
-Always work from left to right. Compare the first two items and swap them if they are in the wrong order. Move one place along and repeat, right up to the last pair. Count the swaps as you go.
+00:00:40.943 --> 00:00:47.546
+We keep doing passes until one pass makes no swaps. Then the list is sorted.
 
-00:01:02.600 --> 00:01:09.052
-Write the whole list only once, at the end of each complete pass. Never write a new row after a single swap.
+00:00:50.296 --> 00:00:57.919
+Copy these. The examiner gives a mark when pass one is correct, and a mark when pass two is correct.
 
-00:01:09.650 --> 00:01:21.309
-Keep making passes until one pass has no swaps at all. That last checking pass still counts, because the algorithm cannot know the list is sorted until it has checked it.
+00:00:58.519 --> 00:01:03.969
+In some questions, all passes must be correct, with no extra passes.
 
-00:01:22.450 --> 00:01:37.739
-Here is a real question from Paper 2 in June 2025. A bubble sort puts eight ages into ascending order. You complete the table, one row for each pass. It is worth two marks.
+00:01:04.569 --> 00:01:10.753
+Ascending means smallest first. Descending means biggest first.
 
-00:01:38.300 --> 00:01:55.041
-Pass one. Nine and eleven are in order. So are eleven and twelve, and twelve and nineteen. Then nineteen is bigger than fourteen, so they swap. Nineteen keeps swapping, with eighteen, fifteen and seventeen. That is four swaps.
+00:01:13.503 --> 00:01:19.318
+Step one. Compare the first two numbers, and swap them if they are in the wrong order.
 
-00:01:55.600 --> 00:02:03.506
-So the first row is nine, eleven, twelve, fourteen, eighteen, fifteen, seventeen, nineteen. Only nineteen has moved, all the way to the end.
+00:01:19.918 --> 00:01:25.717
+Step two. Move one place along, up to the last pair, and count your swaps.
 
-00:02:04.100 --> 00:02:18.734
-Pass two starts again at the left. The pairs are in order up to fourteen and eighteen. Then eighteen swaps with fifteen, and with seventeen. Eighteen and nineteen are in order. That is two swaps.
+00:01:26.317 --> 00:01:32.900
+Step three. Write the whole list once, at the end of the pass. Then start again.
 
-00:02:19.300 --> 00:02:27.384
-Row two is nine, eleven, twelve, fourteen, fifteen, seventeen, eighteen, nineteen. It looks sorted, but the algorithm does not know that yet.
+00:01:35.650 --> 00:01:42.827
+Exam trap! Do not write a new row after every single swap. One row for one whole pass.
 
-00:02:27.950 --> 00:02:45.225
-Pass three checks every pair and makes no swaps, so the sort stops. The two rows that changed earn the marks. The first pass made four swaps, and the least number of passes is three. This explanation is by olevels.com, not an official mark scheme.
+00:01:43.427 --> 00:01:53.156
+Second trap. The last pass, with no swaps, still counts when the question asks how many passes are needed.
 
-00:02:46.350 --> 00:02:58.257
-A common mistake is writing a new row after every single swap. Those rows are ignored. Write the list once, at the end of each complete pass.
+00:01:55.906 --> 00:02:15.068
+A real exam question, June twenty twenty-five, Paper two. A bubble sort algorithm is used to sort the list into ascending order. Complete the table to show how the algorithm sorts the list. Two marks. The ages are on the board.
 
-00:02:58.850 --> 00:03:06.738
-Another mistake is forgetting the last pass when counting. The pass with no swaps still counts, so the answer is three, not two.
+00:02:16.018 --> 00:02:30.368
+Pass one. Nine, eleven and twelve are fine. Nineteen is bigger than fourteen, so swap. Nineteen keeps swapping, past eighteen, fifteen and seventeen.
 
-00:03:07.850 --> 00:03:20.957
-Now you try. Use a bubble sort to put eight, three, six, one, nine into ascending order. Write the list after each pass, and count the passes. Pause here and work it out.
+00:02:30.968 --> 00:02:37.342
+That is four swaps, and only nineteen has reached the end. Write that whole row.
 
-00:03:22.100 --> 00:03:38.016
-Pass one: eight swaps with three, six and one, then stops behind nine. The list is three, six, one, eight, nine, after three swaps. Pass two: six swaps with one, giving three, one, six, eight, nine.
+00:02:37.942 --> 00:02:52.340
+Pass two. Eighteen swaps with fifteen, then with seventeen. Two swaps. The list looks sorted now, but the computer does not know yet, so one more pass checks it.
 
-00:03:38.600 --> 00:03:49.821
-Pass three: three swaps with one, giving one, three, six, eight, nine. Pass four makes no swaps, so the sort stops. That is four passes in all.
+00:02:53.290 --> 00:02:57.863
+Here is the mark scheme. One mark for each correct pass row.
 
-00:03:50.400 --> 00:04:02.969
-Remember the method: compare neighbours from left to right, write the list once per pass, and stop after a pass with no swaps, counting it too. Now try the practice questions for this type.
+00:02:58.463 --> 00:03:02.276
+Take a moment... and read the mark scheme.
+
+00:03:10.876 --> 00:03:22.299
+The next parts ask for numbers. Swaps in the first pass: four. Least passes needed: three, because the third pass finds nothing to swap.
+
+00:03:25.049 --> 00:03:39.886
+Your turn! June twenty twenty-two, Paper two. Julia uses a bubble sort to sort the scores, smallest first. Show the list after each pass. Three marks.
+
+00:03:40.486 --> 00:03:45.535
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:51.285 --> 00:04:03.233
+Answer. Pass one: two, three, eight, one, nine, ten. Pass two: two, three, one, eight, nine, ten.
+
+00:04:03.833 --> 00:04:18.148
+Pass three: two, one, three, eight, nine, ten. Pass four: one, two, three, eight, nine, ten. Now it is sorted.
+
+00:04:18.748 --> 00:04:25.344
+Remember. Compare neighbours. Then write the list once after every pass.

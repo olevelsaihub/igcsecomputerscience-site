@@ -1,46 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.175
-Idea. Think of a library. You hand the librarian a shelf number. She finds that shelf and brings the book back to you. The shelf number only goes one way, to the librarian. Books travel both ways, out and back.
+00:00:01.200 --> 00:00:18.746
+Think of your school library. You give the librarian a shelf number. She goes to that shelf and brings the book back. Inside a computer, sets of wires called buses do this job. A bus here is not a vehicle. It is just a path for signals.
 
-00:00:14.750 --> 00:00:34.119
-Inside a computer, sets of wires called buses carry signals between the CPU and memory. The address bus carries addresses, one way, from the CPU to memory. The data bus carries data and instructions both ways. The control bus carries signals like read, write and the clock.
+00:00:19.346 --> 00:00:29.325
+The address bus takes the shelf number to memory. It goes one way only. In the exam, you write: the address bus is unidirectional.
 
-00:00:34.700 --> 00:00:44.480
-The CPU repeats one cycle again and again. Fetch an instruction from memory. Decode it, to work out what it means. Execute it, to carry it out.
+00:00:29.925 --> 00:00:45.954
+The data bus carries the book, both ways. The control bus carries orders, like read or write, also both ways. Uni means one, and bi means two. That is how you remember these two long words.
 
-00:00:45.600 --> 00:01:03.567
-Method. Here is the fetch in detail. The address in the program counter is copied to the memory address register. That address goes on the address bus. A read signal goes on the control bus. The instruction comes back on the data bus. The program counter goes up by one.
+00:00:46.904 --> 00:01:03.510
+The CPU does one cycle again and again. It fetches an instruction, decodes it, then executes it. Like your teacher says a sum, you understand it, and you solve it. This is called the fetch decode execute cycle.
 
-00:01:04.150 --> 00:01:15.163
-Next, decode. The control unit works out what the instruction means. Then execute. The instruction is carried out, for example the ALU adds two numbers.
+00:01:06.260 --> 00:01:15.977
+Copy these. The address of the instruction is carried on the address bus to main memory. The contents at that address are carried back on the data bus.
 
-00:01:15.750 --> 00:01:26.863
-Bus width matters. A wider data bus moves more bits in one go. A wider address bus can point to more memory locations. Saying only faster is too vague.
+00:01:16.577 --> 00:01:33.360
+The program counter stores a memory address, for the next instruction. That address is incremented during the fetch. Incremented means moved up to the next one. The program counter is a register, a tiny, very fast store inside the CPU.
 
-00:01:28.000 --> 00:01:40.819
-Worked example. Here is a real question from Paper 1 in June 2025. Describe how the address bus is used during the fetch-decode-execute cycle. It is worth two marks.
+00:01:33.960 --> 00:01:37.736
+And the signal used in the fetch stage is the memory read signal.
 
-00:01:41.400 --> 00:01:53.431
-Point one. During the fetch, the CPU places the address of the next instruction, held in the memory address register, onto the address bus. It travels one way, to main memory.
+00:01:40.486 --> 00:02:00.099
+Step one. Picture the cycle in order. The address goes on the address bus. The instruction comes on the data bus. The control unit decodes it. Then the ALU can do a calculation. ALU is short for arithmetic logic unit, the part that does sums and comparisons.
 
-00:01:54.000 --> 00:02:06.586
-Point two, linked. Memory uses that address to find the right location, so it can be read from or written to. If the address is one hundred and one, location one hundred and one is read.
+00:02:00.699 --> 00:02:08.927
+Step two. Answer only the bus or step they ask about. For two marks, say what it carries, then why.
 
-00:02:07.150 --> 00:02:21.837
-So the answer is: the CPU puts the memory address on the address bus, and this identifies the location in main memory to read or write. This explanation is by olevels.com, not an official mark scheme.
+00:02:09.527 --> 00:02:20.621
+Step three. For a wider bus, say what goes up. A wider data bus moves more bits at one time. A wider address bus gives more memory addresses.
 
-00:02:22.950 --> 00:02:33.242
-Common mistake. A common mistake is saying the address bus carries data, or that it is two-way. It carries addresses only, from the CPU to memory.
+00:02:23.371 --> 00:02:33.186
+Exam trap! For a wider bus, do not just write that it increases bandwidth. The scheme rejects that without more explanation.
 
-00:02:33.800 --> 00:02:41.169
-Another mistake is saying the program counter holds the next instruction. It holds the address of the next instruction.
+00:02:33.786 --> 00:02:40.993
+Second trap. The program counter does not hold the instruction. It stores the address of the instruction.
 
-00:02:42.300 --> 00:02:55.864
-Your turn. Now you try. The program counter holds forty. Which register does forty go to next? Which bus carries the instruction back? What is in the program counter after the fetch? Pause and decide.
+00:02:43.743 --> 00:02:55.416
+A real exam question, June twenty twenty-five, Paper one. Describe how the address bus is used during the fetch decode execute cycle. Two marks.
 
-00:02:57.000 --> 00:03:09.542
-Answer. Forty is copied to the memory address register, then put on the address bus with a read signal. The instruction comes back on the data bus. The program counter increments to forty-one.
+00:02:56.016 --> 00:03:08.375
+What goes on it? An address, placed there by the CPU. Why? To specify the location in main memory. Specify means point out exactly.
 
-00:03:10.100 --> 00:03:21.577
-Remember: the address goes out on the address bus, the instruction comes back on the data bus, then it is decoded and executed. Now try the practice questions for this type.
+00:03:09.325 --> 00:03:17.681
+Here is the mark scheme. Say who puts the address there, and what the address is used for. That gives you two linked points.
+
+00:03:18.281 --> 00:03:21.066
+Take a moment... and read the mark scheme.
+
+00:03:31.816 --> 00:03:43.447
+Your turn! November twenty twenty-one, Paper one. The program counter keeps track of the next instruction to be fetched. Describe how it does this. Two marks.
+
+00:03:44.047 --> 00:03:48.294
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:54.044 --> 00:04:07.994
+Answer. It stores a memory address for the next instruction. And that memory address is incremented during the fetch process. Two ideas, two marks. One is what it holds, and one is how that changes.
+
+00:04:08.594 --> 00:04:15.345
+Remember. The address goes out on the address bus. The instruction comes back on the data bus.

@@ -1,46 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.182
-Idea. A fairground ride has a sign: ages four to twelve only. To check the ticket machine works, you would try a child of eight, a child of exactly four or twelve, and someone aged thirteen. That is testing.
+00:00:01.200 --> 00:00:13.165
+A tailor stitches a shirt, then you try it on to check it. Programmers check programs too. They type in some values and watch what happens. Those values are called test data.
 
-00:00:14.750 --> 00:00:23.880
-Normal data is a typical valid value, well inside the range. The program should accept it. For ages four to twelve, eight is normal.
+00:00:14.115 --> 00:00:25.633
+Imagine a program that takes a month number, from one to twelve. A value in the middle, like three, is normal data. It is ordinary, and the program should accept it.
 
-00:00:24.450 --> 00:00:37.943
-Boundary data sits at the very edge of the valid range: the smallest or largest value allowed. Here, four or twelve. Edges are where programmers often mix up less than and less than or equal to.
+00:00:26.233 --> 00:00:32.419
+A value right on the edge, like one or twelve, is boundary data. It is still allowed.
 
-00:00:38.500 --> 00:00:47.182
-Erroneous data is invalid and should be rejected. It is outside the range, like thirteen, or the wrong type, like the word ten.
+00:00:33.019 --> 00:00:40.468
+A value that should be refused, like fifteen, is erroneous data. Erroneous means wrong.
 
-00:00:48.300 --> 00:01:01.621
-Method. First, write down the valid range and whether the ends are included. Then choose normal data from the middle, boundary data at an end, and erroneous data just outside or of the wrong type.
+00:00:41.418 --> 00:00:54.988
+Why test the edges? Because programmers often mix up less than, and less than or equal to. One small slip, and the last allowed value gets refused. Testing the edge catches it.
 
-00:01:02.200 --> 00:01:09.921
-Finally, check that each answer is a real value of the right type, written as digits, and that no two values repeat.
+00:00:55.938 --> 00:01:10.241
+Test data is not only numbers. In one paper, a memorable word had to be two to eight letters. A word of exactly two or eight letters is boundary. One letter, or nine, is erroneous.
 
-00:01:11.050 --> 00:01:28.409
-Worked example. Here is a real question from Paper 2 in June 2025. A program converts denary values from zero to two hundred and fifty-five into hexadecimal. Give normal, boundary and erroneous test data. It is worth two marks.
+00:01:12.991 --> 00:01:20.439
+Copy these. Boundary testing uses the most extreme valid data, the minimum and maximum valid values.
 
-00:01:29.000 --> 00:01:39.847
-The valid range is zero to two hundred and fifty-five. For normal data, pick a value from the middle, such as one hundred and twenty-five. It converts to seven D.
+00:01:21.039 --> 00:01:26.442
+Erroneous testing uses invalid data. Invalid means it breaks the rule.
 
-00:01:40.400 --> 00:01:50.287
-For boundary data, pick an end of the range. Two hundred and fifty-five is the largest. It converts to F F, the biggest two-digit hex number.
+00:01:29.192 --> 00:01:34.017
+Step one. Find the rule, the lowest and the highest allowed value.
 
-00:01:50.850 --> 00:02:07.825
-For erroneous data, step just outside: two hundred and fifty-six. It would need three hex digits, one zero zero, so the program should reject it. Two marks for all three. This explanation is by olevels.com, not an official mark scheme.
+00:01:34.617 --> 00:01:41.183
+Step two. Pick normal from the middle, boundary at an end, and erroneous outside.
 
-00:02:08.950 --> 00:02:20.341
-Common mistake. A common mistake is giving a boundary value outside the range, such as two hundred and fifty-six, when the question means the most extreme valid value.
+00:01:41.783 --> 00:01:47.018
+Step three. Write real values in digits. Not words like a big number.
 
-00:02:20.900 --> 00:02:28.291
-Another mistake is choosing normal data that is on the edge, like zero. Then two of your answers test the same thing.
+00:01:49.768 --> 00:01:58.200
+Exam trap! When the question asks for numbers, do not write two as a word. The examiner will not accept it.
 
-00:02:29.400 --> 00:02:42.561
-Your turn. Now you try. A quiz program accepts a score that must be a whole number from zero to fifty. Give one normal, one boundary and one erroneous test value. Pause here and work it out.
+00:01:58.800 --> 00:02:05.614
+Second trap. Do not give the same test twice. Every box needs a different test.
 
-00:02:43.700 --> 00:02:54.590
-Answer. Normal could be twenty-five, from the middle. Boundary is zero or fifty, an end of the range. Erroneous could be fifty-one, minus one, or the word ten.
+00:02:08.364 --> 00:02:29.341
+A real exam question, June twenty twenty-five, Paper two. A program converts denary values in the range zero to two hundred and fifty-five into hexadecimal. It is tested using appropriate integer values. Show normal, boundary and erroneous test data. Two marks.
 
-00:02:55.150 --> 00:03:03.623
-Remember the method: write the range, then choose the middle, the edge, and just outside. Now try the practice questions for this type.
+00:02:30.291 --> 00:02:47.476
+Integer means a whole number. Normal: pick one from the middle, like one hundred and twenty-five. Boundary: an end, zero or two hundred and fifty-five. Erroneous: a negative number, or two hundred and fifty-six and above.
+
+00:02:48.426 --> 00:02:54.731
+Here is the mark scheme. All three correct earns two marks. One correct earns one mark.
+
+00:02:55.331 --> 00:02:58.116
+Take a moment... and read the mark scheme.
+
+00:03:08.866 --> 00:03:25.342
+Your turn! June twenty twenty-three, Paper two. Tickets are only sold to families. A family is one to four adults and one to six children. Show normal, boundary and erroneous numeric test data. Three marks.
+
+00:03:25.942 --> 00:03:30.189
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:35.939 --> 00:03:49.738
+Answer. One mark for each row. Normal: two adults and three children. Boundary: four adults and six children, or one and one. Erroneous: five adults and seven children.
+
+00:03:50.338 --> 00:04:00.134
+Remember. Normal is in the middle, boundary is on the edge. Erroneous is refused. Always write real values.

@@ -12,7 +12,7 @@
   if (window.olvVideoQuiz) return;
   const here = document.currentScript?.src || '/igcsecomputerscience/video-library/video-questions.js';
   const base = new URL('./', here).href;
-  const mastery = new URL('../assets/mastery/mastery.js?v=20261225v1', base).href;
+  const mastery = new URL('../assets/mastery/mastery.js?v=20261226a1', base).href;
     const STORE = 'olv-igcsecomputerscience-teachme-v1';
   let engine;
   const script = src => new Promise((resolve, reject) => {

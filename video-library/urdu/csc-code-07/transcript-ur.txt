@@ -1,11 +1,23 @@
-Idea۔ toaster کا سوچیں۔ آپ bread ڈالتے ہیں، وہ ایک کام کرتا ہے، اور toast نکلتا ہے۔ Subprogram بھی ایسا ہی ہے: code کا ایک named block جو ایک کام کرتا ہے۔ Function، return کے ذریعے ایک value واپس بھی دیتا ہے۔ یہاں p num، parameter ہے، یعنی def line میں placeholder۔ پانچ، argument ہے جو call میں بھیجا گیا۔ function دس return کرتا ہے، اور answer اسے store کرتا ہے۔ String characters کی ایک قطار ہے، اور ہر character کا index صفر سے شروع ہوتا ہے۔ zero colon two جیسا slice، index صفر اور ایک کے characters لیتا ہے، مگر index دو سے پہلے رک جاتا ہے۔ تو a b c d کے لیے یہ a b دیتا ہے۔
-
-Method۔ def line پڑھیں اور parameters نوٹ کریں۔ body صرف انہی parameters سے لکھیں۔ function کو return اور result پر ختم کریں۔ پھر call کو arguments کی صحیح ترتیب سے مکمل کریں، اور جو واپس آئے اسے store کریں۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کے Paper دو کا اصل question ہے۔ program چار characters کی string اور ایک whole number لیتا ہے۔ نئی key میں پہلے پہلے دو characters، پھر number، پھر آخری دو characters ہوتے ہیں۔ تو a b c d اور ایک دو تین سے a b ایک دو تین c d بنتا ہے۔ یہ چھ marks کا ہے۔ gen new key کے اندر، p string میں text ہے اور p num میں number۔ پہلے دو characters کو جوڑیں، اور p num کو string بنا کر ساتھ جوڑیں۔ پھر آخری دو characters add کریں۔ function کو اپنا answer واپس دینا ہوتا ہے، اس لیے آخری line ہے return new key۔ main program دیا گیا ہے۔ call مکمل کریں: my new key equals gen new key، my string اور my number اسی ترتیب میں۔ a b c d اور ایک دو تین کے ساتھ run کریں۔ نیا word a b ایک دو تین c d ہے، بالکل example کی طرح۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی str کے بغیر number کو جوڑنا ہے۔ Python whole number کو string کے ساتھ add نہیں کر سکتا، اس لیے program crash ہو جاتا ہے۔ ایک اور غلطی function کے اندر print کرنا ہے، یا بغیر value کے return لکھنا۔ پھر calling line کو کچھ واپس نہیں ملتا۔
-
-Your Turn۔ اب آپ کوشش کریں۔ make tag کو اس طرح مکمل کریں کہ وہ چار حرفوں کے word کے آخری دو characters واپس کرے، اور اس کے بعد number۔ پھر اسے lion اور سات کے ساتھ call کریں، اور result print کریں۔ رک کر حل کریں۔
-
-Answer۔ Tag equals p word، slice دو سے چار، plus str of p num۔ Return tag۔ Call ہے make tag of lion and سات۔ Run کریں تو o n سات print ہوتا ہے۔ Method یاد رکھیں۔ parameters استعمال کریں، result return کریں، اور call میں arguments صحیح ترتیب سے دیں۔ اب اس type کے practice questions کریں۔
+Bazaar کے stall پر juice والی machine سوچیں۔ آپ fruit ڈالتے ہیں، وہ ایک کام کرتی ہے، اور juice نکلتا ہے۔ Subprogram code کا ایک نام والا block ہے جو ایک کام کرتا ہے۔
+Python میں آپ اسے def سے شروع کرتے ہیں، یعنی define۔ Function لفظ return سے answer واپس دیتا ہے۔
+Brackets کے اندر والا نام parameter ہے۔ یہ ایک خالی seat ہے۔ Function use کرتے وقت آپ اسے call کرتے ہیں اور ایک real value دیتے ہیں۔ وہ value، argument ہے۔
+String، letters کی ایک row ہے۔ ہر letter کا seat number ہوتا ہے، جسے index کہتے ہیں، اور counting zero سے شروع ہوتی ہے۔
+Exam میں یہ ہے one D indexing used to access characters in a string. Zero colon two، a اور b لیتا ہے، اور two سے پہلے رک جاتا ہے۔
+یہ لکھ لیں۔ Key concatenated correctly. Concatenated یعنی سرے سے سرا جوڑنا۔
+The subprogram must return the key to the calling line. Calling line وہ line ہے جس نے function use کیا۔
+And complete the line to call the new subprogram.
+Step one۔ def line پڑھیں، اور parameters دیکھیں۔ اندر صرف وہی use کریں۔
+Step two۔ جو letters چاہئیں وہ کاٹیں، پھر plus سے جوڑیں۔ Number کو پہلے str سے text بنائیں۔
+Step three۔ Result return کریں۔ Step four۔ Function کو values صحیح order میں دے کر call کریں، اور جو واپس آئے اسے store کریں۔
+Exam trap! اکیلا return لکھنا۔ Scheme کہتی ہے: do not award return without a value.
+دوسرا trap۔ Number کو str کے بغیر text سے جوڑنا۔ Python یہ نہیں کر سکتا، تو program crash ہو جاتا ہے۔
+ایک real exam question، June twenty twenty-four، Paper two۔ A program is required to create a new key. It takes a four-character string and a whole number. Complete the subprogram, and complete the call. Six marks.
+پہلے first two letters، پھر number بطور text، پھر last two۔ پھر اسے return کریں۔
+Main program میں call مکمل کریں۔ My string پہلے، my number دوسرے۔
+یہ رہی mark scheme۔ Six points۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-one، Paper two۔ Zak snacks بیچتا ہے۔ Five-character product code بنائیں: name کے first three letters، پھر ten اور thirty کے درمیان random number۔ Seven marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ random کو Import کریں۔ Name پوچھیں۔ Ten سے thirty تک number چنیں۔ First three letters اور number جوڑیں۔ دونوں اکٹھے print کریں۔
+Marks یہ ہیں۔ A suitable input message. A random number in the correct range. The first three letters. Then output both in the same print statement.
+یاد رکھیں۔ Slice کریں، numbers کو text بنائیں، اور جوڑیں۔ Function کو اپنا answer لازمی return کرنا ہے۔

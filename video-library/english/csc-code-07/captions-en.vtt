@@ -1,43 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.942
-Idea. Think of a toaster. You put bread in, it does one job, and toast comes out. A subprogram is the same: a named block of code that does one job. A function also hands a value back with return.
+00:00:01.200 --> 00:00:12.895
+Think of a juice machine at a bazaar stall. You put fruit in, it does one job, and juice comes out. A subprogram is a named block of code that does one job.
 
-00:00:14.500 --> 00:00:24.727
-Here, p num is the parameter, the placeholder in the def line. Five is the argument passed in the call. The function returns ten, and answer stores it.
+00:00:13.495 --> 00:00:20.624
+In Python you start it with def, which means define. A function hands an answer back with the word return.
 
-00:00:25.300 --> 00:00:40.041
-A string is a row of characters, and each has an index starting at zero. A slice like zero colon two takes the characters at index zero and one, but stops before index two. So for a b c d it gives a b.
+00:00:21.574 --> 00:00:32.341
+The name inside the brackets is the parameter. It is an empty seat. When you use the function, you call it, and give it a real value. That value is the argument.
 
-00:00:41.150 --> 00:00:55.975
-Method. Read the def line and note the parameters. Write the body using only those parameters. End a function with return and the result. Then complete the call with the arguments in the right order, and store what comes back.
+00:00:33.291 --> 00:00:40.192
+A string is a row of letters. Each letter has a seat number, called an index, and counting starts at zero.
 
-00:00:57.100 --> 00:01:17.333
-Worked example. Here is a real question from Paper 2 in June 2024. The program takes a four-character string and a whole number. The new key is the first two characters, then the number, then the last two. So a b c d and one two three gives a b one two three c d. It is worth six marks.
+00:00:40.792 --> 00:00:50.934
+In the exam, this is one D indexing used to access characters in a string. Zero colon two takes a and b, and stops before two.
 
-00:01:17.900 --> 00:01:29.151
-Inside gen new key, p string holds the text and p num the number. Join the first two characters and p num, turned into a string. Then add the last two characters.
+00:00:53.684 --> 00:01:00.163
+Copy these. Key concatenated correctly. Concatenated means joined end to end.
 
-00:01:29.750 --> 00:01:34.400
-A function must hand its answer back, so the last line is return new key.
+00:01:00.763 --> 00:01:07.501
+The subprogram must return the key to the calling line. The calling line is the line that used the function.
 
-00:01:34.950 --> 00:01:43.066
-The main program is given. Complete the call: my new key equals gen new key, with my string and my number in that order.
+00:01:08.101 --> 00:01:11.095
+And complete the line to call the new subprogram.
 
-00:01:43.650 --> 00:01:56.479
-Run it with a b c d and one two three. The new word is a b one two three c d, just like the example. This explanation is by olevels.com, not an official mark scheme.
+00:01:13.845 --> 00:01:19.792
+Step one. Read the def line, and note the parameters. Use only those inside.
 
-00:01:57.600 --> 00:02:07.165
-Common mistake. A common mistake is joining the number without str. Python cannot add a whole number to a string, so the program crashes.
+00:01:20.392 --> 00:01:28.519
+Step two. Cut the letters you need, then join them with plus. Turn a number into text with str first.
 
-00:02:07.750 --> 00:02:15.738
-Another mistake is printing inside the function, or writing return with no value. The calling line then gets nothing back.
+00:01:29.119 --> 00:01:38.206
+Step three. Return the result. Step four. Call the function with the values in the right order, and store what comes back.
 
-00:02:16.850 --> 00:02:30.705
-Your turn. Now you try. Complete make tag so it returns the last two characters of a four-letter word, followed by the number. Then call it with lion and seven, and print the result. Pause here and work it out.
+00:01:40.956 --> 00:01:49.511
+Exam trap! Writing return on its own. The scheme says: do not award return without a value.
 
-00:02:31.850 --> 00:02:43.306
-Answer. Tag equals p word, slice two to four, plus str of p num. Return tag. The call is make tag of lion and seven. Running it prints o n seven.
+00:01:50.111 --> 00:01:57.863
+Second trap. Joining a number to text without str. Python cannot do it, so the program crashes.
 
-00:02:43.900 --> 00:02:53.519
-Remember the method: use the parameters, return the result, and call with the arguments in the right order. Now try the practice questions for this type.
+00:02:00.613 --> 00:02:16.168
+A real exam question, June twenty twenty-four, Paper two. A program is required to create a new key. It takes a four-character string and a whole number. Complete the subprogram, and complete the call. Six marks.
+
+00:02:17.118 --> 00:02:23.057
+The first two letters, then the number as text, then the last two. Then return it.
+
+00:02:23.657 --> 00:02:29.202
+In the main program, complete the call. My string goes first, my number second.
+
+00:02:30.152 --> 00:02:32.809
+Here is the mark scheme. Six points.
+
+00:02:33.409 --> 00:02:36.194
+Take a moment... and read the mark scheme.
+
+00:02:46.944 --> 00:03:01.694
+Your turn! June twenty twenty-one, Paper two. Zak sells snacks. Make a five-character product code: the first three letters of the name, then a random number between ten and thirty. Seven marks.
+
+00:03:02.294 --> 00:03:06.541
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:12.291 --> 00:03:22.729
+Answer. Import random. Ask for the name. Pick a number from ten to thirty. Join the first three letters and the number. Print both together.
+
+00:03:23.679 --> 00:03:34.134
+The marks. A suitable input message. A random number in the correct range. The first three letters. Then output both in the same print statement.
+
+00:03:34.734 --> 00:03:42.524
+Remember. Slice, turn numbers into text, and join. A function must return its answer.

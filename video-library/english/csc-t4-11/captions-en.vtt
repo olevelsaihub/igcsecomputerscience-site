@@ -1,52 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.450
-Idea. Imagine a rule at home: you can go out to play if your homework is done and it is not raining. Call homework done H, and raining R. The rule becomes H and not R.
+00:00:01.200 --> 00:00:13.432
+Here is a rule at home. You can go out to play if your homework is done and it is not raining. Call homework done H, and raining R. A letter is a short name for a condition.
 
-00:00:12.000 --> 00:00:22.825
-Use AND when every condition is needed. Use OR when any one of the choices is enough. Use NOT when a condition must be false, like a code that has not been entered.
+00:00:14.032 --> 00:00:24.998
+A logic statement writes that rule with letters and three words: AND, OR, NOT. Our rule becomes H AND NOT R.
 
-00:00:23.400 --> 00:00:32.294
-Order matters. NOT is done first, then AND, then OR. So brackets are needed around an OR group that is joined to something else with AND.
+00:00:25.948 --> 00:00:40.243
+Use AND when every condition is needed. A condition is something that must happen. Use OR when any one choice is enough. Use NOT when something must be false, like a door that has not been opened.
 
-00:00:33.400 --> 00:00:42.061
-Method. Step one. Write each condition next to its letter, and note whether it must be true or false. False conditions need NOT.
+00:00:40.843 --> 00:00:47.681
+The computer does NOT first, then AND, then OR. This is called the order of precedence.
 
-00:00:42.650 --> 00:00:50.435
-Step two. Group the either-or choices with OR, inside brackets. Then join every part that must all hold with AND.
+00:00:50.431 --> 00:01:04.425
+Copy this rule of the lawn mower, from a real paper. The brake, B, and the seat, S, must be on. The lock, L, must be removed. So L gets NOT in front of it.
 
-00:00:51.000 --> 00:01:00.365
-Step three. Use only the letters and operators you are given. Then test your statement with one case that should give one, and one that should give zero.
+00:01:05.025 --> 00:01:12.189
+And when two choices share one job, put brackets around them. For example, W OR D.
 
-00:01:01.500 --> 00:01:20.481
-Worked example. Here is a real question from Paper 1 in June 2023. A warehouse alarm sounds if a movement sensor, M, or a pressure pad, P, is activated, and the key code, C, has not been entered. Write a logic statement. It is worth three marks.
+00:01:14.939 --> 00:01:26.071
+Step one. Write each condition next to its letter. Must it be true, or false? False ones need NOT. Underline words like not, or removed.
 
-00:01:21.050 --> 00:01:29.165
-Either sensor is enough to start the alarm, so that is M or P. Put it in brackets, because it will be joined to something else.
+00:01:26.671 --> 00:01:31.844
+Step two. Join the either-or choices with OR, inside brackets.
 
-00:01:29.750 --> 00:01:35.232
-The key code must not have been entered. That condition must be false, so it is not C.
+00:01:32.444 --> 00:01:39.264
+Step three. Join all the parts that must all happen with AND. Use only the letters you are given.
 
-00:01:35.800 --> 00:01:43.285
-Both parts are needed together, so join them with AND. The statement is: M or P, in brackets, and not C.
+00:01:42.014 --> 00:01:48.418
+Exam trap! Leave out the brackets, and AND is done first. The meaning changes.
 
-00:01:43.850 --> 00:02:01.694
-Test it with a truth table. The alarm sounds only when a sensor is on and no code is entered, and stays silent whenever C is one. One mark each for M or P, not C, and the AND. This explanation is by olevels.com, not an official mark scheme.
+00:01:49.018 --> 00:01:59.004
+Second trap. Do not draw logic gates when the question asks for a statement. Circuit diagrams get no marks. Write the words.
 
-00:02:02.800 --> 00:02:14.511
-Common mistake. The most common mistake is leaving out the brackets. Without them, AND is done first, so the movement sensor alone would sound the alarm, even after the code is entered.
+00:02:01.754 --> 00:02:24.701
+A real exam question, June twenty twenty-three, Paper one. A warehouse alarm sounds if a movement sensor, M, is activated, a pressure pad, P, is activated, and the key code, C, has not been entered. Construct a logic statement. Three marks. A warehouse is a big store room.
 
-00:02:15.100 --> 00:02:23.772
-Another mistake is forgetting NOT for a condition that must be false. Without NOT, the alarm would only sound once the code is entered.
+00:02:25.651 --> 00:02:37.613
+Either sensor can set it off. So that is M OR P, in brackets. The code must not be entered, because entering it switches the alarm off. So that is NOT C.
 
-00:02:24.900 --> 00:02:42.611
-Your turn. Now you try. A car beeps a warning, W, when the engine is running, E, and either the seat belt, S, is not fastened or a door, D, is open. Write a logic statement for W using E, S and D. Pause here and work it out.
+00:02:38.213 --> 00:02:41.636
+Both parts are needed together, so join them with AND.
 
-00:02:43.750 --> 00:02:57.809
-Answer. The engine must be running: E. The belt must not be fastened: not S. Either that or an open door is enough, so not S or D, in brackets. Join with AND: E and, in brackets, not S or D.
+00:02:42.586 --> 00:02:45.751
+Here is the mark scheme. One mark for each part.
 
-00:02:58.400 --> 00:03:12.448
-Test two cases. Engine on, belt fastened, doors shut: one, one, zero gives zero, no beep. Engine on, belt off, doors shut: one, zero, zero gives one, a beep. Both match the story.
+00:02:46.351 --> 00:02:49.136
+Take a moment... and read the mark scheme.
 
-00:03:13.000 --> 00:03:25.670
-Remember the method: list each condition, put either-or choices in brackets with OR, use NOT for anything that must be false, and join with AND. Now try the practice questions for this type.
+00:02:59.886 --> 00:03:22.803
+Your turn! November twenty twenty-one, Paper one. A burglar alarm is triggered only if the alarm, A, is set, it is dark outside, O, and a window, W, or a door, D, has been opened. Construct a Boolean expression. That means a logic statement. Four marks.
+
+00:03:23.403 --> 00:03:27.650
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:33.400 --> 00:03:44.034
+Answer. A AND O. Then W OR D, with brackets around it. Join the two with AND. Each part that is right earns its own mark.
+
+00:03:44.634 --> 00:03:53.380
+Remember. NOT for what must be false. Brackets for choices, and AND for everything that must happen.

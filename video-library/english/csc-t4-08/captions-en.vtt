@@ -1,43 +1,55 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.389
-Idea. You save a photo to an online drive on your phone, then open it on a laptop. Where was it really? Not on your phone, but on a big computer somewhere else, called a server.
+00:00:01.200 --> 00:00:19.180
+You take a photo on your mother's phone and save it online. Later, you open it on a laptop. So where was the photo? On a big computer far away, called a server. A server is a computer that stores things and sends them to other computers.
 
-00:00:11.950 --> 00:00:21.390
-That is cloud storage. Files are saved on remote servers, owned and managed by another company, a third party, and reached over the internet.
+00:00:20.130 --> 00:00:29.623
+This is cloud storage. In the exam, you write: stored remotely, on the internet. Remotely means far from you.
 
-00:00:21.950 --> 00:00:38.038
-Benefits: access from anywhere on any device, easy sharing, storage that can grow or shrink, and backups kept by the provider. Drawbacks: you need a reliable connection, you rely on the provider, and you keep paying a subscription.
+00:00:30.223 --> 00:00:41.621
+Another company looks after that server. In the exam, you call it a third party. And you need the internet to reach your files. Third party just means someone who is not you.
 
-00:00:38.600 --> 00:00:49.394
-There are security risks too. Hackers may target the provider. Dishonest staff could misuse files. Files could be intercepted while they upload or download.
+00:00:42.571 --> 00:00:57.179
+Think of keeping money in a bank. You can reach it from many places, but you must trust the bank. The cloud has good sides, called benefits, and bad sides, called drawbacks. You must know both sides for the exam.
 
-00:00:49.950 --> 00:01:02.481
-So security is shared. The user chooses a strong password and keeps it private. The provider secures its servers, encrypts the data, updates its security software and keeps backups.
+00:00:59.929 --> 00:01:17.863
+Copy the benefits. Files can be uploaded or downloaded anytime, anywhere. You can share and work together. Storage can be scaled up and down. And there are built in backups. Scaled up and down means you can take more space, or less, when you need to.
 
-00:01:03.600 --> 00:01:17.626
-Method. Start from the definition. Decide what the question wants: a meaning, a benefit, a drawback or security. Give a point plus a linked reason. For a discuss question, cover both sides, then judge.
+00:01:18.463 --> 00:01:30.785
+Now the drawbacks. It relies on a fast network. You rely on the provider. And hackers could target the storage host. A hacker is a person who breaks into a computer without permission.
 
-00:01:18.750 --> 00:01:29.019
-Worked example. Here is a real question from Paper 1 in June 2025. Describe what is meant by cloud storage. It is worth two marks.
+00:01:33.535 --> 00:01:45.559
+Step one. Find what they want. A meaning, a benefit, a drawback, or security. Step two. Give a point, then say why it matters to that person.
 
-00:01:29.600 --> 00:01:39.392
-Ask three questions. Where are the files? On remote servers. Who looks after them? A third-party provider. How do you reach them? Over the internet.
+00:01:46.159 --> 00:01:59.642
+Step three. For six marks, discuss both sides. Discuss means talk about the good and the bad, with reasons. A judgement at the end, saying what you think and why, finishes it well.
 
-00:01:39.950 --> 00:01:54.935
-So the answer is: storage space on remote servers, owned and managed by a third party. An internet connection is needed to reach the files. This explanation is by olevels.com, not an official mark scheme.
+00:02:02.392 --> 00:02:11.839
+Exam trap! Writing only cheaper. The scheme gives no mark for that, unless you expand it. Say you only pay for what you use.
 
-00:01:56.050 --> 00:02:07.248
-Common mistake. A common mistake is saying files are stored on the internet, or in the sky. They are stored on remote servers. The internet is only how you reach them.
+00:02:12.439 --> 00:02:19.973
+Second trap. Mixing up who does what. The user picks a password. The provider looks after the servers.
 
-00:02:07.800 --> 00:02:17.089
-Another mistake is giving the provider a user's duty. The user chooses the password. The provider secures the servers and encrypts the data.
+00:02:22.723 --> 00:02:34.248
+A real exam question, June twenty twenty-five, Paper one. Computer systems can use cloud storage. Describe what is meant by cloud storage. Two marks.
 
-00:02:18.200 --> 00:02:31.574
-Your turn. Now you try. A music producer records songs at a studio and edits them at home. Explain one benefit and one drawback of saving the songs in cloud storage. Pause here and work it out.
+00:02:34.848 --> 00:02:48.347
+Two marks, so two facts. Where are the files? Stored remotely. Who looks after them? A third party. Think who, and how, and you have your two facts.
 
-00:02:32.700 --> 00:02:46.204
-Answer. Benefit: the songs can be opened at the studio and at home, so there is no drive to carry. Drawback: with no internet connection, the songs cannot be opened, and large files may upload slowly.
+00:02:49.297 --> 00:02:50.684
+Here is the mark scheme.
 
-00:02:46.800 --> 00:02:56.731
-Remember the method: remote servers, a third party, over the internet. Then a point and a linked reason. Now try the practice questions for this type.
+00:02:51.284 --> 00:02:54.069
+Take a moment... and read the mark scheme.
+
+00:03:04.819 --> 00:03:26.255
+Your turn! June twenty nineteen, Paper one. Zafer writes user manuals and stores them in the cloud. He and the provider share responsibility for data security. State one area of responsibility for each of them. Two marks. Each of them means both. Give one job for Zafer, and one for the provider.
+
+00:03:26.855 --> 00:03:31.102
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:36.852 --> 00:03:46.686
+Answer. Zafer should not share his credentials, which means his username and password. The provider must keep its security software up to date.
+
+00:03:47.286 --> 00:03:57.064
+Remember. Cloud storage is remote, run by a third party, and needs the internet. And each side has its own security job.

@@ -1,11 +1,19 @@
-Idea. Picture a classroom whiteboard. You write on it while you work, but it is wiped clean at the end of the day. Now picture a printed safety card on the wall. It is always there, and nobody changes it. RAM, random-access memory, is the whiteboard. It holds the programs and data being used right now. RAM is volatile. When the power goes off, everything in it is lost. ROM, read-only memory, is the printed card. It is non-volatile, so it keeps its contents with no power, and they cannot normally be changed. ROM holds the start-up instructions, called the BIOS. Two more. Flash memory is non-volatile but can be rewritten, so it is used in SSDs and memory cards. Virtual memory is part of the hard disc or SSD, used as extra RAM when RAM is full.
-
-Method. Name the memory type. State its key property. Then link the property to its use. If the question names two memory types, say something about each one. For virtual memory, describe the movement. When RAM is full, data not being used is moved out to the disc. When it is needed again, it is moved back into RAM.
-
-Worked example. Here is a real question from Paper 1 in June 2024. Explain one reason why computers need both RAM and ROM. It is worth two marks. Start with RAM. RAM is volatile. So when the computer is switched on, RAM is empty. There is nothing in it to run yet. So the start-up instructions must be kept somewhere permanent. That is ROM. It keeps the BIOS even with no power, and the BIOS boots the computer. Join them with so. RAM is volatile, so its contents are lost without power. Therefore ROM is needed to keep the start-up instructions permanently. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is saying ROM is volatile, or that ROM stores the operating system. ROM is non-volatile, and it stores the BIOS. The operating system is loaded later from storage. Another mistake is calling virtual memory extra RAM chips. It is space on the hard disc or SSD that acts like RAM.
-
-Your turn. Now you try. Amir opens a game, a video editor and many browser tabs at once, and his laptop's RAM becomes full. Describe how virtual memory lets him keep working. Pause here and work it out.
-
-Answer. Part of the SSD is used as virtual memory. Data that is not being used is moved out of RAM to the SSD. When it is needed again, it is moved back into RAM. The disc is slower than RAM, so the laptop may slow down. Remember the method: name the memory, state its property, and link it to its use. Now try the practice questions for this type.
+Think of the whiteboard in your classroom. The teacher writes on it, works with it, then wipes it clean. A computer has a memory like that. It is called RAM. It holds what you are using right now. RAM is short for random access memory.
+In the exam, you write: RAM is volatile. Volatile means everything is lost when the power is switched off.
+Now think of the rules painted on the school wall. They stay there, and you do not change them. That is ROM. ROM keeps the start-up instructions, called the BIOS. They wake the computer up. ROM is short for read only memory, which means you can read it, but not write over it.
+In the exam, you write: ROM is non-volatile. Its contents cannot be changed.
+Two more. A memory card in a phone keeps your photos with no power. That is flash memory. And when your school bag is full, where do the extra books go? Into a cupboard. Virtual memory is that cupboard, on the hard disc or SSD. A hard disc and an SSD are the places where your files stay saved.
+Copy these. RAM is required for actively executing programs and data. ROM is required to store the BIOS, or firmware, to boot up the computer.
+Virtual memory is used when RAM becomes full. It is an extension to main memory, used as temporary storage.
+Step one. Name the memory in the question. Step two. Give its key fact: volatile, cannot be changed, or used when RAM is full.
+Step three. Link the fact to its job with so, or because. If the question names two memories, write about both.
+Exam trap! What is stored in ROM? Not the operating system. It is loaded after the computer boots. The answer is the basic input output system.
+Second trap. Virtual memory is not an extra memory chip. It is space on secondary storage.
+A real exam question, June twenty twenty-four, Paper one. Explain one reason why computers need both RAM and ROM. Two marks.
+Both, so two halves. RAM is volatile, so it is empty when you switch on. So the computer needs ROM, to keep the BIOS and boot up. A short answer that joins two ideas is called a linked answer.
+Here is the mark scheme. One linked explanation, with both memories in it. Read the question twice before you write. Both is a small word, but it is worth a whole mark.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper one. Some computers use virtual memory. Explain how virtual memory works. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any two of these. It is used when RAM becomes full. Data not being used is transferred from RAM to the hard disc. When it is needed again, it is transferred back. Say it in your own order, but say two separate things.
+Remember. RAM is volatile. ROM is permanent. Virtual memory is disc space used when RAM is full.

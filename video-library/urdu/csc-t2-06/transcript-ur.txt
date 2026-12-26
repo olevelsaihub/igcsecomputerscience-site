@@ -1,11 +1,21 @@
-Idea۔ اپنی صبح کا سوچیں۔ آپ اٹھتے ہیں، منہ دھوتے ہیں، پھر کپڑے پہنتے ہیں، ترتیب سے۔ یہ sequence ہے۔ اگر بارش ہو رہی ہو، تو آپ چھتری لیتے ہیں۔ یہ selection ہے۔ آپ دانت اس وقت تک صاف کرتے رہتے ہیں جب تک وہ صاف نہ ہو جائیں۔ یہ iteration ہے۔ Selection کا مطلب ہے کہ program condition کے ذریعے راستہ چنتا ہے۔ Pseudocode میں یہ IF سے شروع ہوتا ہے۔ اگر rain TRUE ہو تو ایک message دکھایا جاتا ہے۔ ورنہ ELSE والا message دکھایا جاتا ہے۔ Flowchart میں arrows دیکھیں۔ Decision diamond جس کے دونوں راستے آگے نیچے جاری رہیں، selection ہے۔ اگر کوئی arrow اوپر کسی پچھلے step پر واپس جائے، تو steps repeat ہوتے ہیں۔ یہ iteration ہے، جسے loop بھی کہتے ہیں۔ Loop کی تین قسمیں ہیں۔ Count-controlled loop، FOR، fixed تعداد میں repeat ہوتا ہے۔ Pre-conditioned loop، WHILE، پہلے test کرتا ہے، اس لیے ہو سکتا ہے یہ صفر بار چلے۔ Post-conditioned loop، REPEAT UNTIL، آخر میں test کرتا ہے، اس لیے یہ کم از کم ایک بار ضرور چلتا ہے۔
-
-Method۔ پہلے keyword یا shape دیکھیں۔ IF، یا ایسا diamond جس میں loop back نہ ہو، selection ہے۔ FOR، WHILE، REPEAT، یا اوپر واپس جانے والا arrow، iteration ہے۔ Loop کی قسم کے لیے، دیکھیں کہ condition کہاں ہے۔ FOR count-controlled ہے۔ اوپر WHILE pre-conditioned ہے۔ نیچے UNTIL post-conditioned ہے۔ Why this loop والے question کے لیے، ڈھونڈیں کہ loop کو کیا روکتا ہے۔ پھر فائدہ دیں، اور اسے because کے ساتھ اس stopping condition سے جوڑیں۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کے Paper ایک کا اصل question ہے۔ Lines دس سے پندرہ post-conditioned loop استعمال کرتی ہیں۔ ایک وجہ Explain کریں کہ یہ count-controlled loop سے بہتر کیوں ہے۔ یہ دو marks کا ہے۔ ہر pass testNum میں ایک add کرتا ہے، پھر چیک کرتا ہے کہ testNum، number کو پوری طرح divide کرتا ہے یا نہیں۔ اگر remainder صفر ہو تو flag TRUE بن جاتا ہے۔ Loop تب رکتا ہے جب testNum، number تک پہنچ جائے، یا جب flag TRUE ہو۔ Number equals نو آزمائیں۔ Pass ایک: testNum دو ہے، اور نو mod دو ایک ہے، اس لیے flag FALSE رہتا ہے۔ Pass دو: testNum تین ہے، اور نو mod تین صفر ہے، اس لیے flag TRUE بن جاتا ہے۔ Loop صرف دو passes کے بعد رک جاتا ہے۔ دو سے نو تک count-controlled loop ہمیشہ آٹھ passes کرتا، حتیٰ کہ answer معلوم ہونے کے بعد بھی۔ یہ چھ فضول passes ہیں۔ تو answer ہے: یہ زیادہ efficient ہے، کیونکہ جیسے ہی number کا factor مل جائے loop ختم ہو جاتا ہے، جبکہ count-controlled loop چلتا رہتا۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی WHILE loop کو count-controlled کہنا ہے کیونکہ یہ counter استعمال کرتا ہے۔ یہ condition test کرتا ہے، اس لیے یہ condition-controlled ہے۔ ایک اور غلطی ایسا فائدہ دینا ہے جس کا algorithm سے تعلق نہ ہو۔ بتائیں کہ اس loop کو جلد کیا روکتا ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ استعمال ہونے والے loop کی قسم کا نام بتائیں۔ پھر ایک وجہ Explain کریں کہ یہاں یہ count-controlled loop سے بہتر کیوں ہے۔ رک کر حل کریں۔
-
-Answer۔ Keyword WHILE ہے، اور condition اوپر test ہوتی ہے، ہر pass سے پہلے۔ تو یہ pre-conditioned loop ہے۔ Ava دوسرا نام ہے، اس لیے pass دو پر found TRUE بن جاتا ہے اور loop رک جاتا ہے۔ Count-controlled loop چھ کے چھ نام چیک کرتا۔ So یہ زیادہ efficient ہے، کیونکہ نام ملتے ہی رک جاتا ہے۔ Method یاد رکھیں۔ keyword یا shape پہچانیں، دیکھیں test کہاں ہے، پھر because کے ساتھ فائدہ دیں۔ اب اس type کے practice questions کریں۔
+اپنی morning سوچیں۔ اگر raining ہو، تو آپ umbrella لیتے ہیں۔ ورنہ نہیں۔ آپ choose کر رہے ہیں۔ Code میں choose کرنے کو selection کہتے ہیں۔
+اور آپ دانت brushing کرتے رہتے ہیں جب تک صاف نہ ہو جائیں۔ ایک ہی کام again and again کرنے کو iteration کہتے ہیں، یا loop۔
+Flowchart میں diamond ایک yes یا no والا سوال پوچھتا ہے۔ If there is no arrow looping back to the condition، تو یہ selection ہے۔ Condition وہ سوال ہے جو test ہو رہا ہے۔
+اگر کوئی arrow واپس diamond تک اوپر جاتا ہے، تو steps repeat ہوتے ہیں۔ یہ iteration ہے۔
+تین loops جاننے ہیں۔ FOR fixed number of times repeat کرتا ہے۔ WHILE پہلے checks کرتا ہے، پھر چلتا ہے۔ REPEAT UNTIL پہلے runs، پھر check کرتا ہے، تو یہ کم از کم ایک بار ضرور چلتا ہے۔
+یہ keywords لکھ لیں۔ if سے selection شروع ہوتا ہے۔ for is used in iteration. while is used in repetition. Repetition کا مطلب بھی repeat کرنا ہے۔
+A count controlled loop executes a fixed number of times. Executes means چلتا ہے۔ A post-conditioned loop stops when the condition is met.
+Step one۔ Keyword یا shape دیکھیں۔ IF means selection۔ FOR، WHILE، REPEAT، یا واپس جاتا arrow، means iteration۔
+Step two۔ Loop کی قسم کے لیے دیکھیں کہ condition کہاں ہے۔ WHILE top پر ہوتا ہے۔ UNTIL bottom پر۔
+Step three۔ اگر why پوچھا ہے، تو دیکھیں loop کس بات پر رکتا ہے۔ Good point دیں، پھر because لکھیں، اور وہ stop والی بات بتائیں۔
+Exam trap! Counter والا WHILE loop پھر بھی FOR loop نہیں ہے۔ یہ condition test کرتا ہے، تو keyword دیکھ کر فیصلہ کریں۔
+اور صرف یہ نہ لکھیں کہ it is quicker۔ بتائیں کہ یہ loop کس بات پر stop ہوتا ہے۔
+ایک real exam question، June twenty twenty-five، Paper one۔ Lines ten to fifteen use a post-conditioned loop. Explain one reason why it is better than a count controlled loop. Two marks.
+یہ رہیں وہ lines۔ یہ ایک کے بعد ایک number test کرتی ہیں، کہ وہ typed number کو پورا divide کرتا ہے یا نہیں۔ MOD means remainder، یعنی جو باقی بچے۔ جب یہ zero ہو، تو flag TRUE ہو جاتا ہے۔
+nine try کریں۔ Two اسے divide نہیں کرتا۔ Three کرتا ہے۔ تو loop two passes کے بعد stops۔ Pass یعنی loop کا ایک چکر۔ FOR چلتا رہتا۔
+یہ رہی mark scheme۔ پہلے good point، پھر because۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper two۔ Identify the keyword used to create a selection statement. A, for. B, if. C, new. D, while. One mark.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ B, if. The word for is used in iteration. New is used to declare an object. While is used in repetition.
+یاد رکھیں۔ IF selection ہے۔ Loop iteration ہے۔ اور why کے لیے good point دیں، اور بتائیں loop کس وجہ سے رکتا ہے۔

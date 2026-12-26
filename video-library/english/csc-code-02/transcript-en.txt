@@ -1,11 +1,20 @@
-Idea. A cinema gives a child ticket if you are under twelve. The question, are you under twelve, is either true or false. In code, a test like this is called a condition. Age less than twelve is True for nine, but False for twelve. Every boundary word has an exact operator. At least means greater than or equal to. More than means greater than. At most means less than or equal to. Exactly means double equals. And is True only when both tests are True, so use it for a range like thirty-one to thirty-nine. Or is True when either test is True. Python checks if, then each elif in order, and runs only the first True branch. Else catches the rest.
-
-Method. Turn each table row into a condition, choosing the exact operator for each boundary word. Join two tests with and or or, as the wording says. Keep the branch order the program gives you. Fill any other gaps, such as the input line or int. Then test one value from every row, plus the values each side of every boundary.
-
-Worked example. Here is a real question from Paper 2 in June 2024. The table shows the message each input should give. We must complete the program. It is worth six marks. Here is Figure 3, the table of messages. An empty input gives, You must provide a number. Any negative number, and zero, give, The number must be greater than zero. One to twenty gives Acceptable, and so does sixty or more. Thirty-one to thirty-nine gives Centre. Thirty gives Perfect. Any other number gives No message. Start with the input. A string equals input, enter a number. We keep it as a string, so an empty entry can be spotted. Next, if a string is not equal to the empty string, something was typed. Inside, convert it: a num equals int of a string. Acceptable is one to twenty, or sixty or more. We are already inside a num greater than zero, so the test is a num less than or equal to twenty, or a num greater than or equal to sixty. Centre is thirty-one to thirty-nine. The number must be inside both limits, so a num greater than or equal to thirty-one, and a num less than or equal to thirty-nine. Perfect is exactly thirty, so a num double equals thirty. Anything else falls through to else, which prints no message. Run it three times. Twenty gives Acceptable, thirty gives Perfect, and thirty-five gives Centre. Test the boundaries too. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is writing a range as thirty-one less than or equal to a num and less than or equal to thirty-nine. The second half has nothing on its left. Each side needs its own full comparison. Another mistake is using greater than where the table says at least. Then thirty-one would be missed from the Centre range.
-
-Your turn. Now you try. Below zero should print Freezing. Zero to twenty should print Mild. Above twenty should print Hot. Write the two missing conditions. Pause here and work it out.
-
-Answer. Freezing is temp less than zero. Mild is temp greater than or equal to zero, and temp less than or equal to twenty. Run it: zero gives Mild, and twenty-one gives Hot. Remember the method: turn each row into a condition with the exact operator, join tests with and or or, then test every boundary. Now try the practice questions for this type.
+A cinema gives a child ticket if you are under twelve. Are you under twelve? The answer is only true or false. In code, a test like this is a condition.
+Every word in a table has its own sign. At least means greater than or equal to. More than means greater than. Under means less than. Exactly means two equals signs.
+Join two tests. With and, both must be true. With or, one true test is enough.
+Python checks if first, then each elif, in order. It runs only the first true branch. Else catches everything left over.
+Copy these. The input function gives you a string, which is text. So convert string to integer, a whole number, before you compare it.
+Step one. Turn each table row into a condition, with the exact sign.
+Step two. Join the tests with and, or or, just as the words say.
+Step three. Keep the order the program gives you. Then test each row, and each edge.
+Exam trap! You cannot write thirty-one less than or equal to aNum and less than or equal to thirty-nine. Each side of and needs its own full test.
+Second trap. A single and-sign or a single straight bar is not correct in Python. Write the words and, or.
+A real exam question, June twenty twenty-four, Paper two. A program validates a number input by the user. Amend the code to ensure the messages are generated correctly. Six marks.
+Here is the table. Empty gives, you must provide a number. Zero or below gives, greater than zero. One to twenty, or sixty and more, gives Acceptable. Thirty-one to thirty-nine gives Centre. Thirty gives Perfect. Others give No message.
+First take a string input. Then add if, so an empty string is caught. Then convert with int.
+Next, Acceptable uses or. Centre is inside both limits, so it uses and. Perfect is exactly thirty, with two equals signs.
+Here is the mark scheme. One mark for each of these six points.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper two. A shoe shop bonus. Ten percent if shop income is more than five thousand pounds, or the assistant sold at least ten pairs. Five percent if income is two thousand pounds or more, and at least five pairs. The variables are shopIncome and assistantSales. Write the two conditions. Four marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First test: shopIncome greater than five thousand, or assistantSales at least ten. Second: shopIncome at least two thousand, and assistantSales at least five.
+Remember. Turn each row into a test with the exact sign. Then join with and or or, and test the edges.

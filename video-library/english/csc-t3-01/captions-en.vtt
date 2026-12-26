@@ -1,55 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.329
-Idea. A light switch has only two states: on or off. A computer stores everything with tiny switches like this. On is written as one, off as zero. Each one or zero is called a bit, and eight bits make a byte.
+00:00:01.200 --> 00:00:14.970
+Look at a light switch at home. It is either on or off. Nothing in between. A computer stores everything using tiny switches like this. Numbers, pictures and songs are all made this way.
 
-00:00:14.900 --> 00:00:27.294
-You already use place value. In our everyday denary system, three hundred and forty-five means three hundreds, four tens and five ones. Each column is worth ten times the one on its right.
+00:00:15.570 --> 00:00:25.549
+On is one. Off is zero. Each one or zero is called a bit. Four bits make a nibble. Eight bits make a byte.
 
-00:00:27.850 --> 00:00:40.714
-Binary works the same way, but each column is worth double the one on its right. For eight bits, the columns are one hundred and twenty-eight, sixty-four, thirty-two, sixteen, eight, four, two and one.
+00:00:26.499 --> 00:00:41.072
+Think of pocket money in notes. In our normal numbers, called denary, each column is worth ten times the one on its right. So three, four, five means three hundreds, four tens and five ones.
 
-00:00:41.300 --> 00:00:51.400
-Unsigned means there is no minus sign. So eight bits can hold any whole number from zero, all zeros, up to two hundred and fifty-five, all ones.
+00:00:42.022 --> 00:00:58.167
+Binary is the same idea, but each column is worth double the one on its right. So from the left: one hundred and twenty-eight, sixty-four, thirty-two, sixteen, eight, four, two, one.
 
-00:00:52.500 --> 00:01:08.242
-Method. Binary to denary is adding. Write the headers, then add the place values above every one and ignore the zeros. Zero one zero zero, one zero one zero is sixty-four plus eight plus two, which is seventy-four.
+00:00:58.767 --> 00:01:06.125
+Unsigned means there is no minus sign. So eight bits can go from zero up to two hundred and fifty-five.
 
-00:01:08.800 --> 00:01:21.925
-Denary to binary is taking away. Start at one hundred and twenty-eight and ask: does it fit into what is left? If yes, write one and subtract. If no, write zero. Then move one column right.
+00:01:08.875 --> 00:01:13.828
+Copy these. In the exam, you get one mark for each correct nibble.
 
-00:01:22.500 --> 00:01:31.282
-Stop at the one column. What is left must be zero. Write all eight bits, with a space between the two nibbles. Then convert back to check.
+00:01:14.428 --> 00:01:24.988
+Two words to know. M S B is the bit on the far left, worth one hundred and twenty-eight. L S B is the bit on the far right, worth one.
 
-00:01:32.400 --> 00:01:44.547
-Worked example. Here is a real question from Paper 1 in June 2023. Convert the denary unsigned integer sixty to eight-bit binary. It is worth two marks.
+00:01:27.738 --> 00:01:31.475
+Step one. Write the eight column values across the top.
 
-00:01:45.100 --> 00:01:52.566
-Does one hundred and twenty-eight fit into sixty? No, so write zero. Does sixty-four fit? No, write zero.
+00:01:32.075 --> 00:01:42.886
+Step two. Start at the left. Does this value fit into what is left? If yes, write one and take it away. If no, write zero.
 
-00:01:53.150 --> 00:02:02.489
-Thirty-two fits. Write one. Sixty take away thirty-two leaves twenty-eight. Sixteen fits into twenty-eight. Write one, and twelve is left.
+00:01:43.486 --> 00:01:50.433
+Step three. Write all eight bits, in two groups of four. Then add the values back up to check.
 
-00:02:03.050 --> 00:02:12.223
-Eight fits into twelve. Write one, and four is left. Four fits. Write one, and nothing is left. So the two and one columns are zero.
+00:01:53.183 --> 00:01:59.676
+Exam trap! Dropping the zeros at the front. Six bits is not eight bits.
 
-00:02:12.800 --> 00:02:29.364
-The answer is zero zero one one, one one zero zero. Check: thirty-two plus sixteen plus eight plus four is sixty. Each nibble in the right place earns a mark. This explanation is by olevels.com, not an official mark scheme.
+00:02:00.276 --> 00:02:10.229
+Quick check. If the far left bit is one, the number is at least one hundred and twenty-eight. If the far right bit is zero, the number is even.
 
-00:02:30.500 --> 00:02:40.761
-Common mistake. The most common mistake is dropping the leading zeros. One one one one zero zero is only six bits. The question asked for eight.
+00:02:12.979 --> 00:02:26.609
+A real exam question, June twenty twenty-three, Paper one. Convert the denary unsigned integer sixty to eight bit binary. Integer means whole number. Two marks.
 
-00:02:41.350 --> 00:02:50.416
-Another mistake is starting the headers at two hundred and fifty-six, or writing the bits backwards. Both shift every bit into the wrong column.
+00:02:27.559 --> 00:02:35.049
+One hundred and twenty-eight does not fit into sixty. Zero. Sixty-four does not fit. Zero.
 
-00:02:51.550 --> 00:03:02.063
-Your turn. Now you try. Convert the denary number two hundred and one to eight-bit binary. Then convert your answer back to check it. Pause here and work it out.
+00:02:35.649 --> 00:02:48.444
+Thirty-two fits. Twenty-eight is left. Sixteen fits. Twelve is left. Eight fits. Four is left. Four fits. Nothing is left.
 
-00:03:03.200 --> 00:03:15.154
-Answer. One hundred and twenty-eight fits into two hundred and one, leaving seventy-three. Sixty-four fits, leaving nine. Thirty-two and sixteen do not fit, so they are zero.
+00:02:49.044 --> 00:02:56.968
+So the two and one columns are zero. Check: thirty-two add sixteen add eight add four makes sixty.
 
-00:03:15.750 --> 00:03:32.491
-Eight fits into nine, leaving one. Four and two do not fit. One fits, leaving zero. The answer is one one zero zero, one zero zero one. Check: one hundred and twenty-eight plus sixty-four plus eight plus one is two hundred and one.
+00:02:57.918 --> 00:02:59.306
+Here is the mark scheme.
 
-00:03:33.050 --> 00:03:42.563
-Remember the method: write the headers, place the biggest values first, then write eight bits and check back. Now try the practice questions for this type.
+00:02:59.906 --> 00:03:02.690
+Take a moment... and read the mark scheme.
+
+00:03:13.440 --> 00:03:22.624
+Your turn! June twenty nineteen, Paper one. Convert the denary number seventy-five to eight bit binary. Two marks.
+
+00:03:23.224 --> 00:03:27.471
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:33.221 --> 00:03:44.420
+Answer. Sixty-four fits, leaving eleven. Eight fits, leaving three. Two fits, leaving one. One fits, leaving nothing.
+
+00:03:45.020 --> 00:03:52.851
+The answer is zero one zero zero, one zero one one. One mark for each nibble in the correct order.
+
+00:03:53.451 --> 00:04:04.343
+Remember. Write the headers, biggest first. Put a one where the value fits, and a zero where it does not. Always give eight bits.

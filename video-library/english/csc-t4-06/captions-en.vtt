@@ -1,49 +1,55 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.040
-Idea. Picture a supermarket queue. It moves faster if the cashier works faster, if more tills are open, or if popular items are kept right by the till. A CPU speeds up in the same three ways.
+00:00:01.200 --> 00:00:19.279
+Think of making roti for guests. You can be done sooner in three ways. Your hands move faster. More people cook together. Or the flour and ghee sit right beside you. A CPU is just like that. Performance means how much work gets done, and how fast.
 
-00:00:14.600 --> 00:00:28.017
-Clock speed is how many cycles the CPU clock makes each second, measured in hertz. Three gigahertz is three billion cycles each second. More cycles means more instructions processed in the same time.
+00:00:19.879 --> 00:00:35.099
+First, clock speed. The clock is a tiny ticking beat inside the CPU. In the exam, you write: clock speed, the number of cycles per second. More beats in each second means more work in each second.
 
-00:00:28.600 --> 00:00:38.060
-A core is a separate processing unit inside the CPU. A quad-core CPU has four, so it can work on more instructions at the same time.
+00:00:36.049 --> 00:00:53.337
+Second, cores. A core is like one extra cook. Each core can work on instructions at the same time as the others. In the exam, you write: number of processor cores. So a CPU with more cores can share the jobs between them.
 
-00:00:38.650 --> 00:00:53.146
-Cache is a small amount of very fast memory inside or close to the CPU. It holds instructions and data used often, so the CPU waits less for slower RAM. A larger cache holds more of them.
+00:00:53.937 --> 00:01:11.976
+Third, cache. Cache is a small, very fast memory near the CPU, like the masala box right by the stove. It stores frequently used data and instructions. The CPU looks in the cache first, before it goes to the slower main memory, the RAM.
 
-00:00:54.250 --> 00:01:05.915
-Method. To explain a factor, name it. Say what it changes inside the CPU. Link that to speed. In a scenario, say what the user would notice, such as lag in a game.
+00:01:14.726 --> 00:01:32.808
+Copy the factors. A factor is a thing that changes the result. Clock speed. Number of processor cores. Size of cache. Type of cache. Width of data bus. Width of address bus. Width means how much can travel on a bus at one time.
 
-00:01:06.500 --> 00:01:16.203
-A higher clock speed has a cost. It processes more instructions each second, but it uses more power and makes more heat, so it needs more cooling.
+00:01:33.408 --> 00:01:43.887
+A higher clock speed: more instructions can be carried out per second. But the CPU could overheat, so more cooling is required, and it needs more power.
 
-00:01:17.350 --> 00:01:32.495
-Worked example. Here is a real question from Paper 1 in June 2023. One type of cache sits between main memory and the CPU. Explain one reason cache is used in a computer. It is worth two marks.
+00:01:46.637 --> 00:01:54.892
+Step one. Name the factor fully. Step two. Say what it changes. Step three. Link it to speed.
 
-00:01:33.050 --> 00:01:41.355
-Two facts. What does cache hold? Instructions and data that are used often. How fast is it? Much faster than RAM.
+00:01:55.492 --> 00:02:07.163
+For cache, say it is very high-speed memory, so the CPU does not have to wait while things are fetched from RAM. A bigger cache can hold more of the things the CPU often needs.
 
-00:01:41.950 --> 00:01:50.141
-Link them. The CPU finds these items in cache, so it does not wait for slow RAM, so processing is faster.
+00:02:09.913 --> 00:02:20.320
+Exam trap! Writing just the word cache as a factor. The scheme says do not accept it. Say the size of cache, or the type of cache.
 
-00:01:50.700 --> 00:02:07.039
-So the answer is: cache speeds up processing because it holds frequently used instructions and data near the CPU, so the CPU does not wait for slower RAM. This explanation is by olevels.com, not an official mark scheme.
+00:02:20.920 --> 00:02:30.321
+Second trap. A benefit of a higher clock speed is not the same as a drawback. A drawback is a bad side, like heat.
 
-00:02:08.150 --> 00:02:19.093
-Common mistake. A common mistake is saying cache stores all data, or stores it permanently. Cache is small and temporary. It holds only items used often.
+00:02:33.071 --> 00:02:50.090
+A real exam question, June twenty twenty-three, Paper one. Cache is used as temporary storage. One type sits between main memory and the CPU. Explain one reason cache is used in a computer. Two marks.
 
-00:02:19.650 --> 00:02:27.136
-Another mistake is a vague answer, like cache, it is faster. Name the factor fully and say why it speeds things up.
+00:02:50.690 --> 00:03:07.405
+Explain, so a point and a because. The point: it speeds up processing. Because commonly used instructions and data are stored nearer to the CPU. The CPU is much faster than RAM. Cache helps to make up for that difference.
 
-00:02:28.250 --> 00:02:45.802
-Your turn. Now you try. Zara's laptop has a two gigahertz CPU. A new model has a three point five gigahertz CPU, with the same cores and cache. Explain how the new CPU affects her game, and give one drawback. Pause here and work it out.
+00:03:08.355 --> 00:03:09.743
+Here is the mark scheme.
 
-00:02:46.950 --> 00:02:59.515
-Answer. Three point five gigahertz is three and a half billion cycles each second, compared with two billion. More instructions are processed each second, so the game runs more smoothly with less lag.
+00:03:10.343 --> 00:03:13.127
+Take a moment... and read the mark scheme.
 
-00:03:00.100 --> 00:03:08.067
-The drawback: the faster CPU uses more power and gets hotter. The battery drains faster, and it needs more cooling.
+00:03:23.877 --> 00:03:37.196
+Your turn! June twenty twenty-five, Paper one. Give three factors that affect the performance of the CPU. Three marks. Performance means how well and how fast it works.
 
-00:03:08.650 --> 00:03:17.554
-Remember the method: name the factor, say what it changes, then give the effect on speed. Now try the practice questions for this type.
+00:03:37.796 --> 00:03:42.043
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:47.793 --> 00:04:02.511
+Answer. Any three, for example: clock speed, number of processor cores, and size of cache. Width of the data bus also counts. Each factor needs its own line, and each must be different.
+
+00:04:03.111 --> 00:04:10.158
+Remember. Clock speed, cores and cache. Name it fully, then link it to speed.

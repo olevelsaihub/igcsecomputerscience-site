@@ -1,11 +1,23 @@
-Idea۔ Guessing game کا سوچیں: میں ایک سے سو کے درمیان ایک number سوچ رہا ہوں۔ سمجھدار guesser پچاس سے شروع کرتا ہے۔ اگر میں کہوں lower، تو آدھے numbers ایک ہی بار میں ختم ہو جاتے ہیں۔ ہر guess بچے ہوئے کو آدھا کر دیتا ہے۔ Binary search بھی ایسے ہی کام کرتا ہے۔ یہ پہلے list کی درمیانی item دیکھتا ہے۔ ہر comparison وہ آدھا حصہ پھینک دیتی ہے جس میں target نہیں ہو سکتا۔ یہ تب ہی کام کرتا ہے جب list پہلے سے sorted ہو۔ اس lesson میں positions، جنہیں indexes کہتے ہیں، صفر سے شروع ہوتی ہیں۔ Low پہلا index ہے اور high آخری۔ درمیانی index ہے low plus high، پھر DIV دو۔ DIV صرف whole number رکھتا ہے۔ تو صفر plus نو، DIV دو، چار ہے، ساڑھے چار نہیں۔
-
-Method۔ Mid پر موجود item دیکھیں۔ اگر target چھوٹا ہو تو اوپر کا آدھا پھینک دیں: high بن جاتا ہے mid minus ایک۔ اگر بڑا ہو تو نیچے کا آدھا پھینک دیں: low بن جاتا ہے mid plus ایک۔ اگر match ہو جائے تو آپ نے اسے ڈھونڈ لیا۔ ہر pass کے لیے نئی row میں high، low اور mid لکھیں، پھر دہرائیں۔ تب رکیں جب item مل جائے، یا جب low، high سے بڑا ہو جائے۔ اس کا مطلب ہے کہ item list میں نہیں ہے۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کے Paper دو کا اصل question ہے۔ sorted list میں دس numbers ہیں، دس سے بیس تک۔ Binary search چیک کرتا ہے کہ گیارہ list میں ہے یا نہیں۔ آپ ہر pass کے لیے high، low اور midpoint مکمل کرتے ہیں۔ یہ چار marks کا ہے۔ Pass ایک۔ Low صفر ہے اور high نو۔ Mid ہے صفر plus نو، DIV دو، یعنی چار۔ Index چار پر item پندرہ ہے۔ گیارہ، پندرہ سے چھوٹا ہے، اس لیے اوپر کا آدھا جاتا ہے۔ High تین بن جاتا ہے۔ Pass دو۔ High تین ہے اور low صفر۔ Mid ہے صفر plus تین، DIV دو۔ ڈیڑھ کٹ کر ایک ہو جاتا ہے۔ Index ایک پر item بارہ ہے۔ گیارہ چھوٹا ہے، اس لیے high صفر بن جاتا ہے۔ Pass تین۔ High اور low دونوں صفر ہیں، اس لیے mid صفر ہے۔ Item دس ہے۔ گیارہ بڑا ہے، اس لیے low ایک بن جاتا ہے۔ اب low، جو ایک ہے، high سے بڑا ہے، جو صفر ہے۔ Search رک جاتی ہے، اور گیارہ list میں نہیں ہے۔ Rows ہیں نو، صفر، چار؛ پھر تین، صفر، ایک؛ پھر صفر، صفر، صفر۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی midpoint کو اوپر round کرنا ہے۔ DIV ہمیشہ fraction کاٹ دیتا ہے، اس لیے ڈیڑھ ایک بنتا ہے، دو نہیں۔ ایک اور غلطی high کو mid کے برابر set کرنا ہے۔ Mid کی item پہلے ہی check ہو چکی ہے، اس لیے high کو mid minus ایک ہونا چاہیے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Sorted list تین، آٹھ، پندرہ، اکیس، ستائیس، تینتیس، چالیس کے indexes صفر سے چھ ہیں۔ Binary search سے ستائیس ڈھونڈیں۔ ہر pass کے لیے low، high اور mid بتائیں۔ رک کر حل کریں۔
-
-Answer۔ Pass ایک: low صفر، high چھ، اس لیے mid تین ہے۔ Item اکیس ہے۔ ستائیس بڑا ہے، اس لیے low چار بن جاتا ہے۔ Pass دو: low چار، high چھ، اس لیے mid پانچ ہے۔ Item تینتیس ہے۔ ستائیس چھوٹا ہے، اس لیے high چار بن جاتا ہے۔ Pass تین: low اور high دونوں چار ہیں، اس لیے mid چار ہے۔ Item ستائیس ہے۔ مل گیا، تین items دیکھنے کے بعد۔ Method یاد رکھیں۔ DIV سے mid نکالیں، compare کریں، low یا high کو mid سے آگے لے جائیں، اور تب رکیں جب item مل جائے یا low، high سے آگے نکل جائے۔ اب اس type کے practice questions کریں۔
+ایک guessing game سوچیں۔ میں one سے hundred تک ایک number pick کرتا ہوں۔ Smart friend fifty guess کرتا ہے۔ میں کہتا ہوں lower۔ آدھے numbers ایک ساتھ gone۔
+Binary search بھی ایسے چلتی ہے۔ یہ middle item check کرتی ہے، پھر وہ آدھا حصہ throws away کرتی ہے جس میں آپ کی چیز نہیں ہو سکتی۔
+جیسے alphabet order والا school register۔ ایسے jump تبھی کر سکتے ہیں جب list order میں ہو۔ Exam میں آپ لکھتے ہیں: binary search works on a sorted list.
+اسے divide and conquer کہتے ہیں، کیونکہ یہ کام کو چھوٹے halves میں توڑتا رہتا ہے۔
+یہ لکھ لیں۔ ہر position کے number کو index کہتے ہیں۔ High آخری والا ہے اور low پہلا، جو ابھی search میں ہیں۔
+Midpoint ایسے نکلتا ہے: adding the high index to the low index, and integer dividing by two. Integer dividing صرف whole number رکھتی ہے۔
+اور key sentence: half the list discarded each pass through.
+Step one۔ Low اور high index لکھیں، پھر midpoint نکالیں۔
+Step two۔ Compare کریں۔ آپ کا number smaller ہو، تو high بنتا ہے midpoint minus one۔ Bigger ہو، تو low بنتا ہے midpoint plus one۔
+Step three۔ نئی row، اور repeat۔ رک جائیں جب مل جائے، یا جب low، high سے آگے نکل جائے۔
+Exam trap! Midpoint کو اوپر round نہ کریں۔ One and a half، becomes one، two نہیں۔
+دوسرا trap۔ Middle item check ہو چکا، تو اسے keep نہ کریں۔ High، midpoint سے ایک below جاتا ہے۔
+ایک real exam question، June twenty twenty-four، Paper two۔ A binary search is used to check whether the number eleven is in the list. Show the high index, the low index and the midpoint on each pass. Four marks.
+Index zero سے شروع ہوتا ہے، تو high nine ہے۔ Nine plus zero، integer divided by two، four ہے۔ وہاں item fifteen ہے۔ Eleven چھوٹا ہے، تو high ہو جاتا ہے three۔
+Three plus zero، divide کریں تو one۔ Item ہے twelve۔ Eleven چھوٹا ہے، تو high ہو جاتا ہے zero۔
+اب high اور low دونوں zero ہیں۔ Item ten ہے، تو low one ہو جاتا ہے۔ Low، high سے آگے نکل گیا، تو eleven list میں not found ہے۔
+یہ رہی mark scheme۔ ان میں سے ہر ایک کا one mark۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-one، Paper two۔ یہ names کی list ہے، numbers zero سے۔ Explain why a binary search algorithm would not find Juan in the array. Four marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ The list is not sorted. Elija is compared with Juan, so the bottom half of the list would be discarded.
+اور یہ after the first pass through the loop ہوتا ہے۔
+یاد رکھیں۔ Sorted list، middle item، آدھا باہر۔ اور midpoint کو نیچے round کریں۔

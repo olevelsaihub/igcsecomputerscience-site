@@ -1,43 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.198
-Idea. In a school, every pupil has a name, so you can call the right person. In a program, every variable, constant, array and subprogram has a name too. That name is called an identifier.
+00:00:01.200 --> 00:00:12.195
+In a class, every child has a name, so the teacher can call the right one. In a program, the things have names too. Such a name is called an identifier.
 
-00:00:13.750 --> 00:00:27.583
-Think of a recipe that says, add the fruit. Fruit is a placeholder. When you cook, you pass in real apples. In code, the placeholder in the def line is the parameter. The value passed in the call is the argument.
+00:00:13.145 --> 00:00:26.513
+A variable is a named value that can change, like the money in your pocket. A constant stays the same. A data structure holds many values together, like a row of boxes.
 
-00:00:28.150 --> 00:00:42.261
-Where a variable is made decides its scope. One made inside a def block is local. One made in the main program is global. And its first value shows its data type: zero point zero or float gives a real.
+00:00:27.463 --> 00:00:41.101
+A subprogram is a small named block of code. Python gives you some ready made, like print and input. Those are built-in. The ones you write yourself, starting with def, are user-written.
 
-00:00:43.400 --> 00:00:58.792
-Method. First, underline exactly what kind of item is asked for. Then go to the right place. Def headers hold parameters. Call brackets hold arguments. The name left of equals a function call receives the returned value.
+00:00:41.701 --> 00:00:47.569
+The name inside the brackets on the def line is a parameter. It waits to receive a value.
 
-00:00:59.350 --> 00:01:07.935
-Finally, copy the identifier exactly as it is spelt, with the same capitals. Do not give a line number when a name is asked for.
+00:00:48.519 --> 00:01:03.867
+Where is a name made? Think of your house and your street. A name made inside a subprogram stays in that house. It is local. A name made in the main program can be seen all over the street. It is global.
 
-00:01:09.050 --> 00:01:18.765
-Worked example. Here is a real question from Paper 2 in June 2025. Identify the name of a parameter. It is worth one mark.
+00:01:04.467 --> 00:01:13.258
+The kind of value matters too. A numeric variable holds a number, like a total. A string variable holds text, like a message.
 
-00:01:19.350 --> 00:01:29.012
-Here is the program, rebuilt by olevels.com. Find the subprogram header. Def get wages, with in sales and in age in the brackets.
+00:01:16.008 --> 00:01:27.333
+Copy these, from one month program in an old paper. A local variable, made inside a subprogram, is monthNumber. A data structure is monthsAndDays.
 
-00:01:29.600 --> 00:01:40.425
-The names inside the header brackets are the parameters: in sales and in age. Sales and age on the last line are different. They are the arguments passed in the call.
+00:01:27.933 --> 00:01:35.822
+A built-in subprogram is print. A user-written function is showMonthNameAndDays. And a parameter is pMonth.
 
-00:01:41.000 --> 00:01:53.390
-So write one parameter, spelt exactly: in sales, with a capital S. Either parameter earns the mark. This explanation is by olevels.com, not an official mark scheme.
+00:01:38.572 --> 00:01:42.909
+Step one. Underline exactly which kind of item they want.
 
-00:01:54.500 --> 00:02:04.323
-Common mistake. The most common mistake is mixing up parameters and arguments. Sales is passed in the call, so it is an argument, not a parameter.
+00:01:43.509 --> 00:01:52.591
+Step two. Go to its place. Parameters sit in the def brackets. Local variables are made inside the subprogram.
 
-00:02:04.900 --> 00:02:17.475
-Another mistake is naming a global variable when a local one is asked for. Wages is made inside the def block, so it is local. Sales is made in the main program, so it is global.
+00:01:53.191 --> 00:02:00.826
+Step three. Copy the name exactly as it is spelt, with the same capital letters. Do not write a line number.
 
-00:02:18.600 --> 00:02:30.211
-Your turn. Now you try. From this code, identify a parameter, a local variable, the variable that receives the returned value, and a constant. Pause here and work it out.
+00:02:03.576 --> 00:02:16.113
+Exam trap! In one paper the answer was newMessage, the variable that receives the value back. Examiners did not accept outMessage, the one inside the subprogram.
 
-00:02:31.350 --> 00:02:45.875
-Answer. A parameter is p length or p width, in the def line. Result is made inside the def block, so it is local. Answer receives the returned value on line six. Rate, in capitals, is the constant.
+00:02:16.713 --> 00:02:24.379
+Second trap. A value you pass in when you call a subprogram is called an argument. It is not the parameter.
 
-00:02:46.450 --> 00:02:55.799
-Remember the method: know the kind of item, go to its place in the code, and copy the name exactly. Now try the practice questions for this type.
+00:02:27.129 --> 00:02:38.835
+A real exam question, June twenty twenty-five, Paper two. A program works out wages for sales staff. Identify the name of a parameter. One mark.
+
+00:02:39.785 --> 00:02:52.541
+Here is the program, rebuilt by olevels.com from the paper. Find the def line. Inside its brackets sit two names, inSales and inAge. Both are parameters.
+
+00:02:53.141 --> 00:02:58.007
+Write just one of them, spelt exactly, with the capital S or A.
+
+00:02:58.957 --> 00:03:02.457
+Here is the mark scheme. One mark for either parameter.
+
+00:03:03.057 --> 00:03:05.841
+Take a moment... and read the mark scheme.
+
+00:03:16.591 --> 00:03:28.244
+Your turn! June twenty twenty-two, Paper two. This pseudocode checks for a prime number. Identify the name of a local variable. One mark.
+
+00:03:28.844 --> 00:03:33.091
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:38.841 --> 00:03:45.685
+Answer. Any one of check, count or pNumber. All three live inside the function.
+
+00:03:46.285 --> 00:03:54.954
+Remember. A parameter is in the def brackets. A local variable is made inside. Copy the name exactly.

@@ -1,11 +1,19 @@
-Idea. When you sing, the air vibrates in a smooth wave that changes all the time. That smooth, continuous signal is called analogue. A computer cannot store a smooth wave. It can only store separate binary numbers, which is digital. To turn the wave into numbers, the computer samples it. It measures the height of the wave, called the amplitude, at regular time intervals. Here are eight samples. Each sample is stored as a binary number. The number of bits for each sample is the bit depth. With a bit depth of three, sample three, with amplitude six, is stored as one one zero. The sampling frequency, or sample rate, is the number of samples taken each second. It is measured in hertz. A music file often uses forty-four thousand one hundred hertz.
-
-Method. To describe the conversion, give the steps in order. Set the sample rate and bit depth. Measure the amplitude at each interval. Turn each measurement into binary. Store the binary values. For the effect of a change, give both sides. A higher sample rate or bit depth makes a closer copy of the sound, but the file gets bigger.
-
-Worked example. Here is a real question from Paper 1 in November 2021. Describe how an analogue sound is converted into a digital sound file. It is worth three marks. First, the sample rate and bit depth are set. Then the analogue wave is sampled. Its amplitude is measured at regular time intervals. Next, each measured amplitude is given a binary value using the chosen number of bits. Finally, the binary values are stored, with the sample rate, as the sound file. For example, at forty-four thousand one hundred hertz, two seconds of sound gives eighty-eight thousand two hundred samples. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is swapping the axes. Time always goes along the bottom. Amplitude goes up the side. Another mistake is describing playback through speakers. The question asks about recording and storing the sound, so describe sampling and binary values.
-
-Your turn. Now you try. A voice note is recorded at eight thousand hertz for three seconds. How many samples are stored? What happens to the file size if the sample rate is doubled? Pause here and work it out.
-
-Answer. Eight thousand samples each second, for three seconds, is twenty-four thousand samples. Double the rate and there are forty-eight thousand samples, so the file is twice as big, with better quality. Remember the method: set the rate and bit depth, measure the amplitude at regular intervals, turn each sample into binary, and store it. Now try the practice questions for this type.
+When you sing, the air shakes in a smooth wave. It goes up and down all the time, with no gaps, a bit like waves on water. That smooth signal is called analogue.
+In the exam, you write: analogue sound wave. But there is a problem. A computer cannot keep a smooth wave. It keeps separate numbers, and that is digital.
+Think of checking the height of a growing plant every morning. The computer does the same with sound. It checks the height of the wave again and again, at equal time gaps, and notes each height down. That is sampling, and the height is the amplitude.
+How many checks in one second? That is the sampling frequency. It is measured in hertz. Two hertz means two samples every second. A sample is just one of those height checks.
+Copy these. Each measurement gets a binary value, a number made of zeros and ones. Then the computer stores the sample rate and the values, so it can build the sound again later.
+On a sound graph, time in seconds goes along the bottom. Amplitude goes up the side.
+Step one. On a graph, the smooth curve is analogue. The line that goes up in steps is digital.
+Step two. For describe, give the steps in order. Set the rate, sample, measure, give a binary value, then store.
+Step three. For a frequency, count the samples in one second and write the unit, hertz.
+Exam trap! Do not talk about speakers or playing the song. This question is about recording and storing it, so talk about measuring the wave and saving numbers.
+Second trap. Do not forget the unit. Just writing two is weak. Write two hertz.
+A real exam question, November twenty twenty-one, Paper one. Raoul wants to record a song and store it as a digital sound file. Describe the steps taken to convert the analogue sound to a digital sound file. Three marks.
+Three marks, so write three linked steps, in the order they happen. Set the sample rate. Measure the amplitude at each gap. Turn each measurement into a binary number.
+Here is the mark scheme. Any three of these, linked in order.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty, Paper one. Ibrahim works in the music industry. Give one impact of increasing the sampling frequency. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any one of these. The wave is represented more accurately, so the quality of the recording is improved. Or the file size will increase, because more data is stored. Each extra sample takes up its own space.
+Remember. Sampling means measuring the wave at equal gaps. More samples give better quality, but a bigger file.

@@ -1,11 +1,21 @@
-Idea. A kilogram is one thousand grams, and a kilometre is one thousand metres. So you would expect a kilobyte to be one thousand bytes. It is. But computers count in twos, so there is a second unit too. Two to the power ten is one thousand and twenty-four, which is very close to one thousand. So a kibibyte is one thousand and twenty-four bytes. A kibibyte is slightly bigger than a kilobyte. Decimal units are the SI units: kilobyte, megabyte, gigabyte, each a thousand times the last. Binary units are the IEC units: kibibyte, mebibyte, gibibyte, each one thousand and twenty-four times the last.
-
-Method. First, decide which unit is decimal and which is binary. Then change the amount into bytes using its own factor. Finally, divide by the factor for the unit you want. For a compare question, give both sides of each point. A kilobyte is one thousand bytes, whereas a kibibyte is one thousand and twenty-four bytes. Kilobytes are base ten, whereas kibibytes are base two.
-
-Worked example. Here is a real question from Paper 1 in June 2023. Construct an expression to convert thirteen kilobytes into kibibytes. It is worth two marks. Kilobytes are decimal. One kilobyte is one thousand bytes. So thirteen kilobytes is thirteen times one thousand, which is thirteen thousand bytes. A kibibyte is one thousand and twenty-four bytes. So divide the bytes by one thousand and twenty-four. The expression is thirteen times one thousand, all divided by one thousand and twenty-four. Check: the answer, about twelve point seven, is a little less than thirteen. That makes sense, because each kibibyte is a little bigger. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is multiplying by one thousand and twenty-four instead of dividing. That gives over thirteen million, which cannot be right for a smaller count of bigger units. Another mistake is thinking a kilobyte is one thousand and twenty-four bytes. In this course, a kilobyte is one thousand bytes. The one thousand and twenty-four unit is the kibibyte.
-
-Your turn. Now you try. A saved game file is two kibibytes. Construct an expression to give its size in kilobytes. Pause here and work it out.
-
-Answer. Kibibytes are binary, so two kibibytes is two times one thousand and twenty-four bytes. Kilobytes are decimal, so divide by one thousand. The expression is two times one thousand and twenty-four, divided by one thousand, which is two point zero four eight kilobytes. Remember the method: spot the decimal and binary units, change to bytes with the first factor, then divide by the second. Now try the practice questions for this type.
+At the shop, one kilogram of sugar means one thousand grams. Kilo means one thousand. A byte is a small piece of data, about one typed letter. So a kilobyte is one thousand bytes.
+In the exam, you write: kilobyte is equivalent to one thousand bytes.
+But computers count in twos. Start at two, and keep doubling ten times. You land on one thousand and twenty-four. That gives a second unit, the kibibyte. It is a little bigger than a kilobyte.
+In the exam, you write: a kibibyte is equivalent to one thousand and twenty-four bytes.
+So there are two families. One goes up in thousands. It is called S I, the International System of Units. The other goes up in one thousand and twenty-fours. It is called I E C, the International Electrotechnical Commission.
+Copy these. A kilobyte is ten to the power three bytes, whereas a kibibyte is two to the power ten bytes.
+A kilobyte is a base ten measurement, whereas a kibibyte is a base two measurement.
+Step one. Look for the letter i. K i B has an i, so it is the binary one. K B has no i, so it is the thousand one.
+Step two. To convert, first change the amount into bytes, using its own number. Then divide by the number for the new unit.
+Step three. To compare, say both sides of each point, joined by the word whereas. And construct an expression means just write the sum.
+Exam trap! A kilobyte is not one thousand and twenty-four bytes. That number belongs to the kibibyte.
+Second trap, from a multiple choice question. Five hundred thousand bytes is not five hundred K i B, because that is five hundred and twelve thousand bytes. It is zero point five M B.
+A real exam question, June twenty twenty-three, Paper one. Construct an expression to convert thirteen kilobytes to kibibytes. You do not need to do the calculation. Two marks.
+Thirteen kilobytes is thirteen times one thousand bytes. Now we want kibibytes, so divide those bytes by one thousand and twenty-four.
+Here is the mark scheme. One mark for the top, one mark for the bottom.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper one. Both kibibyte and kilobyte can be used as measures of file size. Compare kibibyte and kilobyte. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any two of these. A kilobyte is one thousand bytes, whereas a kibibyte is one thousand and twenty-four. A kilobyte is base ten, whereas a kibibyte is base two.
+You may also say that a kilobyte is an S I measurement, whereas a kibibyte is an I E C measurement.
+Remember. Kilo steps in thousands, kibi steps in one thousand and twenty-fours. Change to bytes first, then divide.

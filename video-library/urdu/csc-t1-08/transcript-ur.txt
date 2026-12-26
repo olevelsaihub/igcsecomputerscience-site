@@ -1,11 +1,24 @@
-Idea۔ تصور کریں کہ آپ class کو قد کے مطابق لائن میں کھڑا کر رہے ہیں۔ آپ ہر بار صرف ساتھ کھڑے دو لوگوں کو دیکھتے ہیں۔ اگر لمبا بائیں طرف ہو، تو وہ جگہ بدل لیتے ہیں۔ پھر آپ ایک قدم آگے بڑھ کر دوبارہ دیکھتے ہیں۔ یہی bubble sort ہے۔ یہ ہر ساتھ والے pair کو compare کرتا ہے، اور اگر وہ غلط ترتیب میں ہوں تو انہیں swap کرتا ہے۔ Ascending order کے لیے، سب سے چھوٹا پہلے، سات اور تین الٹے ہیں، اس لیے swap ہوتے ہیں۔ پوری list سے ایک بار گزرنا، پہلے pair سے آخری pair تک، pass کہلاتا ہے۔ Pass ایک کے بعد، سب سے بڑی item، سات، bubble ہو کر آخر میں پہنچ جاتی ہے۔ Passes تب تک چلتے ہیں جب تک کوئی pass بغیر swaps کے نہ ہو۔ یہاں وہ pass چار ہے۔
-
-Method۔ ہمیشہ بائیں سے دائیں کام کریں۔ پہلی دو items compare کریں اور غلط ترتیب میں ہوں تو swap کریں۔ ایک جگہ آگے بڑھیں اور دہرائیں، آخری pair تک۔ ساتھ ساتھ swaps گنتے جائیں۔ پوری list صرف ایک بار لکھیں، ہر مکمل pass کے آخر پر۔ ایک swap کے بعد کبھی نئی row نہ لکھیں۔ Passes کرتے رہیں جب تک کوئی pass بالکل بغیر swaps کے نہ ہو۔ وہ آخری checking pass بھی گنا جاتا ہے، کیونکہ algorithm کو list کے sorted ہونے کا پتا تب تک نہیں چلتا جب تک وہ check نہ کر لے۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کے Paper دو کا اصل question ہے۔ ایک bubble sort آٹھ ages کو ascending order میں رکھتا ہے۔ آپ table مکمل کرتے ہیں، ہر pass کی ایک row۔ یہ دو marks کا ہے۔ Pass ایک۔ نو اور گیارہ ترتیب میں ہیں۔ گیارہ اور بارہ بھی، اور بارہ اور انیس بھی۔ پھر انیس، چودہ سے بڑا ہے، اس لیے swap ہوتے ہیں۔ انیس اٹھارہ، پندرہ اور سترہ کے ساتھ بھی swap ہوتا رہتا ہے۔ یہ چار swaps ہیں۔ تو پہلی row ہے نو، گیارہ، بارہ، چودہ، اٹھارہ، پندرہ، سترہ، انیس۔ صرف انیس حرکت میں آیا ہے، پورے راستے آخر تک۔ Pass دو دوبارہ بائیں سے شروع ہوتا ہے۔ چودہ اور اٹھارہ تک pairs ترتیب میں ہیں۔ پھر اٹھارہ، پندرہ کے ساتھ swap ہوتا ہے، اور سترہ کے ساتھ۔ اٹھارہ اور انیس ترتیب میں ہیں۔ یہ دو swaps ہیں۔ Row دو ہے نو، گیارہ، بارہ، چودہ، پندرہ، سترہ، اٹھارہ، انیس۔ یہ sorted لگتی ہے، مگر algorithm کو ابھی یہ معلوم نہیں۔ Pass تین ہر pair check کرتا ہے اور کوئی swap نہیں کرتا، اس لیے sort رک جاتی ہے۔ جو دو rows بدلیں وہ marks دلاتی ہیں۔ پہلے pass میں چار swaps ہوئے، اور passes کی کم سے کم تعداد تین ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی ہر ایک swap کے بعد نئی row لکھنا ہے۔ ایسی rows نظر انداز کی جاتی ہیں۔ List کو صرف ایک بار لکھیں، ہر مکمل pass کے آخر پر۔ ایک اور غلطی گنتے وقت آخری pass بھول جانا ہے۔ بغیر swaps والا pass بھی گنا جاتا ہے، اس لیے answer تین ہے، دو نہیں۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Bubble sort سے آٹھ، تین، چھ، ایک، نو کو ascending order میں رکھیں۔ ہر pass کے بعد list لکھیں، اور passes گنیں۔ رک کر حل کریں۔
-
-Answer۔ Pass ایک: آٹھ، تین، چھ اور ایک کے ساتھ swap ہوتا ہے، پھر نو کے پیچھے رک جاتا ہے۔ تین swaps کے بعد list ہے تین، چھ، ایک، آٹھ، نو۔ Pass دو: چھ، ایک کے ساتھ swap ہوتا ہے، تو تین، ایک، چھ، آٹھ، نو بنتا ہے۔ Pass تین: تین، ایک کے ساتھ swap ہوتا ہے، تو ایک، تین، چھ، آٹھ، نو بنتا ہے۔ Pass چار میں کوئی swap نہیں ہوتا، اس لیے sort رک جاتی ہے۔ کل چار passes ہوئے۔ Method یاد رکھیں۔ ساتھ والوں کو بائیں سے دائیں compare کریں، ہر pass میں list ایک بار لکھیں، اور بغیر swaps والے pass کے بعد رکیں، اسے بھی گنتے ہوئے۔ اب اس type کے practice questions کریں۔
+اپنی class کو height کے حساب سے line میں لگانا سوچیں۔ آپ ساتھ کھڑے دو بچے دیکھتے ہیں۔ اگر لمبا بچہ left پر ہو، تو وہ swap کرتے ہیں۔
+پھر ایک جگہ آگے جا کر دوبارہ دیکھتے ہیں۔ یہ bubble sort ہے۔ یہ neighbours کو compares کرتا ہے، اور غلط order ہو تو swap کرتا ہے۔
+پوری list ایک بار دیکھنا ایک pass کہلاتا ہے۔ Look: seven, three, five, two۔ After one pass، سب سے بڑا number، seven، floated ہو کر آخر میں پہنچ گیا، جیسے bubble۔
+ہم passes کرتے رہتے ہیں، until ایک pass میں کوئی swap نہ ہو۔ پھر list sorted ہے۔
+یہ لکھ لیں۔ Pass one صحیح ہو تو ایک mark ملتا ہے، اور pass two صحیح ہو تو ایک اور mark۔
+کچھ questions میں all passes must be correct, with no extra passes.
+Ascending یعنی سب سے چھوٹا پہلے۔ Descending یعنی سب سے بڑا پہلے۔
+Step one۔ پہلے دو numbers compare کریں، اور غلط order ہو تو swap کریں۔
+Step two۔ ایک جگہ آگے بڑھیں، آخری pair تک، اور swaps گنیں۔
+Step three۔ Pass ختم ہونے پر پوری list ایک بار لکھیں۔ پھر دوبارہ start کریں۔
+Exam trap! ہر swap کے بعد نئی row نہ لکھیں۔ ایک row ایک whole pass کے لیے۔
+دوسرا trap۔ آخری last pass، جس میں کوئی swap نہیں، وہ بھی counts ہوتا ہے جب question passes کی تعداد پوچھے۔
+ایک real exam question، June twenty twenty-five، Paper two۔ A bubble sort algorithm is used to sort the list into ascending order. Complete the table to show how the algorithm sorts the list. Two marks. ages board پر ہیں۔
+Pass one۔ Nine، eleven اور twelve ٹھیک ہیں۔ Nineteen، fourteen سے بڑا ہے، تو swap۔ Nineteen keeps swapping، eighteen، fifteen اور seventeen سے آگے۔
+یہ four swaps ہوئے، اور صرف nineteen end تک پہنچا ہے۔ وہ پوری row لکھیں۔
+Pass two۔ Eighteen، fifteen سے swap کرتا ہے، پھر seventeen سے۔ Two swaps۔ List اب sorted لگتی ہے، مگر computer کو ابھی پتا نہیں، تو ایک اور pass check کرتا ہے۔
+یہ رہی mark scheme۔ ہر correct pass row کا one mark۔
+ایک pause لیں... اور mark scheme آرام سے پڑھیں۔
+اگلے parts numbers پوچھتے ہیں۔ Swaps in the first pass: four. Least passes needed: three، کیونکہ third pass میں swap کرنے کو کچھ نہیں ملتا۔
+اب آپ کی باری! June twenty twenty-two، Paper two۔ Julia scores کو bubble sort سے sort کرتی ہے، سب سے چھوٹا پہلے۔ Show the list after each pass. Three marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Pass one: two, three, eight, one, nine, ten. Pass two: two, three, one, eight, nine, ten.
+Pass three: two, one, three, eight, nine, ten. Pass four: one, two, three, eight, nine, ten. اب یہ sorted ہے۔
+یاد رکھیں۔ Compare neighbours. پھر ہر pass کے بعد list ایک بار لکھیں۔

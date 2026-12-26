@@ -1,55 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.102
-Idea. A cinema gives a child ticket if you are under twelve. The question, are you under twelve, is either true or false. In code, a test like this is called a condition. Age less than twelve is True for nine, but False for twelve.
+00:00:01.200 --> 00:00:12.211
+A cinema gives a child ticket if you are under twelve. Are you under twelve? The answer is only true or false. In code, a test like this is a condition.
 
-00:00:16.700 --> 00:00:29.135
-Every boundary word has an exact operator. At least means greater than or equal to. More than means greater than. At most means less than or equal to. Exactly means double equals.
+00:00:13.161 --> 00:00:26.391
+Every word in a table has its own sign. At least means greater than or equal to. More than means greater than. Under means less than. Exactly means two equals signs.
 
-00:00:29.700 --> 00:00:45.240
-And is True only when both tests are True, so use it for a range like thirty-one to thirty-nine. Or is True when either test is True. Python checks if, then each elif in order, and runs only the first True branch. Else catches the rest.
+00:00:27.341 --> 00:00:34.770
+Join two tests. With and, both must be true. With or, one true test is enough.
 
-00:00:46.350 --> 00:01:00.024
-Method. Turn each table row into a condition, choosing the exact operator for each boundary word. Join two tests with and or or, as the wording says. Keep the branch order the program gives you.
+00:00:35.370 --> 00:00:44.411
+Python checks if first, then each elif, in order. It runs only the first true branch. Else catches everything left over.
 
-00:01:00.600 --> 00:01:09.720
-Fill any other gaps, such as the input line or int. Then test one value from every row, plus the values each side of every boundary.
+00:00:47.161 --> 00:00:56.320
+Copy these. The input function gives you a string, which is text. So convert string to integer, a whole number, before you compare it.
 
-00:01:10.850 --> 00:01:23.861
-Worked example. Here is a real question from Paper 2 in June 2024. The table shows the message each input should give. We must complete the program. It is worth six marks.
+00:00:59.070 --> 00:01:04.130
+Step one. Turn each table row into a condition, with the exact sign.
 
-00:01:24.450 --> 00:01:45.771
-Here is Figure 3, the table of messages. An empty input gives, You must provide a number. Any negative number, and zero, give, The number must be greater than zero. One to twenty gives Acceptable, and so does sixty or more. Thirty-one to thirty-nine gives Centre. Thirty gives Perfect. Any other number gives No message.
+00:01:04.730 --> 00:01:10.889
+Step two. Join the tests with and, or or, just as the words say.
 
-00:01:46.350 --> 00:01:54.103
-Start with the input. A string equals input, enter a number. We keep it as a string, so an empty entry can be spotted.
+00:01:11.489 --> 00:01:18.056
+Step three. Keep the order the program gives you. Then test each row, and each edge.
 
-00:01:54.700 --> 00:02:03.459
-Next, if a string is not equal to the empty string, something was typed. Inside, convert it: a num equals int of a string.
+00:01:20.806 --> 00:01:32.321
+Exam trap! You cannot write thirty-one less than or equal to aNum and less than or equal to thirty-nine. Each side of and needs its own full test.
 
-00:02:04.050 --> 00:02:16.795
-Acceptable is one to twenty, or sixty or more. We are already inside a num greater than zero, so the test is a num less than or equal to twenty, or a num greater than or equal to sixty.
+00:01:32.921 --> 00:01:42.391
+Second trap. A single and-sign or a single straight bar is not correct in Python. Write the words and, or.
 
-00:02:17.350 --> 00:02:28.133
-Centre is thirty-one to thirty-nine. The number must be inside both limits, so a num greater than or equal to thirty-one, and a num less than or equal to thirty-nine.
+00:01:45.140 --> 00:02:00.293
+A real exam question, June twenty twenty-four, Paper two. A program validates a number input by the user. Amend the code to ensure the messages are generated correctly. Six marks.
 
-00:02:28.700 --> 00:02:36.527
-Perfect is exactly thirty, so a num double equals thirty. Anything else falls through to else, which prints no message.
+00:02:01.243 --> 00:02:22.173
+Here is the table. Empty gives, you must provide a number. Zero or below gives, greater than zero. One to twenty, or sixty and more, gives Acceptable. Thirty-one to thirty-nine gives Centre. Thirty gives Perfect. Others give No message.
 
-00:02:37.100 --> 00:02:50.676
-Run it three times. Twenty gives Acceptable, thirty gives Perfect, and thirty-five gives Centre. Test the boundaries too. This explanation is by olevels.com, not an official mark scheme.
+00:02:23.123 --> 00:02:29.770
+First take a string input. Then add if, so an empty string is caught. Then convert with int.
 
-00:02:51.800 --> 00:03:06.775
-Common mistake. A common mistake is writing a range as thirty-one less than or equal to a num and less than or equal to thirty-nine. The second half has nothing on its left. Each side needs its own full comparison.
+00:02:30.370 --> 00:02:42.361
+Next, Acceptable uses or. Centre is inside both limits, so it uses and. Perfect is exactly thirty, with two equals signs.
 
-00:03:07.350 --> 00:03:14.452
-Another mistake is using greater than where the table says at least. Then thirty-one would be missed from the Centre range.
+00:02:43.311 --> 00:02:47.413
+Here is the mark scheme. One mark for each of these six points.
 
-00:03:15.600 --> 00:03:27.835
-Your turn. Now you try. Below zero should print Freezing. Zero to twenty should print Mild. Above twenty should print Hot. Write the two missing conditions. Pause here and work it out.
+00:02:48.013 --> 00:02:50.798
+Take a moment... and read the mark scheme.
 
-00:03:28.950 --> 00:03:41.914
-Answer. Freezing is temp less than zero. Mild is temp greater than or equal to zero, and temp less than or equal to twenty. Run it: zero gives Mild, and twenty-one gives Hot.
+00:03:01.548 --> 00:03:26.437
+Your turn! June twenty nineteen, Paper two. A shoe shop bonus. Ten percent if shop income is more than five thousand pounds, or the assistant sold at least ten pairs. Five percent if income is two thousand pounds or more, and at least five pairs. The variables are shopIncome and assistantSales. Write the two conditions. Four marks.
 
-00:03:42.500 --> 00:03:54.883
-Remember the method: turn each row into a condition with the exact operator, join tests with and or or, then test every boundary. Now try the practice questions for this type.
+00:03:27.037 --> 00:03:31.284
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:37.034 --> 00:03:51.354
+Answer. First test: shopIncome greater than five thousand, or assistantSales at least ten. Second: shopIncome at least two thousand, and assistantSales at least five.
+
+00:03:51.954 --> 00:04:01.385
+Remember. Turn each row into a test with the exact sign. Then join with and or or, and test the edges.

@@ -1,52 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.888
-A text file is like a notebook the program can keep. Variables vanish when the program ends, but a file stays on the disk. To use one, you open it, read or write it line by line, then close it.
+00:00:01.200 --> 00:00:14.440
+Think of a shopkeeper's account book. He shuts the shop, goes home, and the writing is still there. A file is like that. It stays saved after the program ends.
 
-00:00:16.450 --> 00:00:28.729
-The mode says what you will do. R opens a file to read. W creates a new file to write, wiping any old one. A adds to the end.
+00:00:15.040 --> 00:00:24.210
+To use a file, first you open it. R means read. W means write a new file, and wipe the old one.
 
-00:00:29.300 --> 00:00:43.914
-Each line read from a file is one string, ending with a hidden newline. Strip removes the newline. Split at commas breaks the line into a list of strings. Then int turns each one into a number.
+00:00:25.160 --> 00:00:33.567
+Then you read it one line at a time, like reading a register one name at a time. A loop means a part that repeats.
 
-00:00:44.500 --> 00:00:52.686
-Writing works the other way. Build one string per record, with commas between fields and a newline at the end, then write it.
+00:00:34.517 --> 00:00:46.656
+Every line comes out as one long text. Strip removes the hidden new line at the end. Split cuts it at each comma. Int turns text into a number.
 
-00:00:53.800 --> 00:01:10.170
-Open the file with the right mode and the exact name. Loop over the lines. For each line, strip, split and convert. Do the work, such as a running total. Then print the results and close the file.
+00:00:47.256 --> 00:00:56.278
+In the exam, you need: splits each line into individual strings, and values cast to int. Cast means changed into.
 
-00:01:11.300 --> 00:01:27.419
-Here is a real question from Paper 2 in June 2024. Sales dot t x t holds five lines of sales figures. The program must show a subtotal for each line and a grand total. It is worth eight marks.
+00:00:59.028 --> 00:01:04.652
+Copy these. Opens the file for reading. Reads each line from the file.
 
-00:01:28.000 --> 00:01:44.590
-Here are the two figures. Figure 7 is the Sales dot t x t file, with five lines of numbers, each separated by commas. Figure 8 is the output we want: one thousand, two thousand, three thousand, four thousand, five thousand, then Grand total, fifteen thousand.
+00:01:05.252 --> 00:01:12.662
+Then this one. The input file is closed, before exiting. Exiting means leaving the program.
 
-00:01:45.150 --> 00:01:52.595
-The constants and totals are given. Open the file to read: the file equals open input file, r.
+00:01:15.412 --> 00:01:21.078
+Step one. Open the file with the exact name and the right letter.
 
-00:01:53.150 --> 00:02:01.812
-For line in the file visits each line. Strip the newline and split at the comma, giving five strings such as two six four.
+00:01:21.678 --> 00:01:28.131
+Step two. Loop over the lines. Strip, split, and turn into numbers.
 
-00:02:02.400 --> 00:02:08.922
-Reset the subtotal to zero for each line. Then, for each sale, add int of sale to the subtotal.
+00:01:28.731 --> 00:01:35.845
+Step three. Do the work, such as a running total. That is a total that grows with each line.
 
-00:02:09.500 --> 00:02:15.769
-Print the subtotal, add it to the grand total, and after the loop print the grand total and close the file.
+00:01:36.445 --> 00:01:41.526
+Step four. After the loop, show the results and close the file.
 
-00:02:16.350 --> 00:02:34.224
-Run it. Line one gives two six four plus one four zero plus one two zero plus two eight four plus one nine two, which is one thousand. The lines give one to five thousand, and a grand total of fifteen thousand. This explanation is by olevels.com, not an official mark scheme.
+00:01:44.276 --> 00:01:55.923
+Exam trap! Adding the values without int. They are still text, so Python cannot add them as numbers.
 
-00:02:35.350 --> 00:02:46.489
-A common mistake is adding the values without int. They are still text, so Python either crashes or joins the text together instead of adding.
+00:01:56.523 --> 00:02:06.448
+Second trap. Typing the totals in yourself. The scheme says: not hard-coded in any way. The program must work them out.
 
-00:02:47.050 --> 00:02:53.112
-Another mistake is forgetting to reset the subtotal for each line, or closing the file inside the loop.
+00:02:09.198 --> 00:02:29.011
+A real exam question, June twenty twenty-four, Paper two. The Sales text file stores sales information. A program must display a subtotal for each line, and a grand total for all the sales. Eight marks.
 
-00:02:54.250 --> 00:03:10.207
-Now you try. Scores dot t x t holds three lines: Ali comma twelve, Bea comma fifteen, Cal comma nine. Write a program that reads the file and displays the total of all the marks. Pause here and work it out.
+00:02:29.961 --> 00:02:40.296
+The file has five lines of numbers with commas. The first line starts two hundred and sixty-four, and its subtotal is one thousand.
 
-00:03:11.350 --> 00:03:28.533
-Set total to zero. Open the file to read. For each line, strip and split at the comma. The mark is at index one, so add int of parts one. Close the file and print the total: thirty-six.
+00:02:41.246 --> 00:02:50.533
+Open to read. For each line, split it, set the subtotal to zero, and add each sale as a number.
 
-00:03:29.100 --> 00:03:40.336
-Remember the method: open with the right mode, loop over the lines, strip, split and convert, total, then close. Now try the practice questions for this type.
+00:02:51.483 --> 00:03:01.029
+Still inside the loop, print the subtotal and add it to the grand total. After the loop, print the grand total, and close.
+
+00:03:01.979 --> 00:03:04.750
+Here is the mark scheme. Eight points.
+
+00:03:05.350 --> 00:03:09.164
+Take a moment... and read the mark scheme.
+
+00:03:19.914 --> 00:03:33.348
+Your turn! June twenty nineteen, Paper two. A file holds email addresses. Write any address with no at symbol into an error file. Six marks.
+
+00:03:33.948 --> 00:03:38.997
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:44.747 --> 00:03:57.148
+Answer. Open one file to read and one to write. Loop over the lines. If there is no at symbol, write that line. Close both.
+
+00:03:58.098 --> 00:04:11.906
+The marks. File opened for input. File opened for output. Loop for processing data. Check for the symbol. Write the invalid address. Close files.
+
+00:04:12.506 --> 00:04:22.131
+Remember. Open, loop, work, then close. Closing the file is nearly always a mark.

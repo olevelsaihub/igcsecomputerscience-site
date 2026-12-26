@@ -1,49 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.738
-Idea. Imagine looking up a word in a dictionary. You could read every page from the start. Or you could open it near the middle and jump forwards or backwards. Both ways find the word, but one is far quicker. Choosing the right algorithm matters.
+00:00:01.200 --> 00:00:09.375
+Think of looking for a word in a dictionary. You could read every page from the start. Or you could open the middle and jump to the right half.
 
-00:00:16.300 --> 00:00:32.811
-There are two searches to know. A linear search checks items one by one from the start, until it finds the target or reaches the end. It works on any list. A binary search checks the middle item and halves the list each time, but the list must be sorted.
+00:00:09.975 --> 00:00:18.135
+Reading every page is like a linear search. It checks items one by one. It is simple, and it works on any list.
 
-00:00:33.400 --> 00:00:49.334
-There are two sorts to know. Bubble sort swaps neighbours and sorts in place, so it needs very little extra memory, but it is slow on large lists. Merge sort is much faster on large lists, but it needs extra memory for all the new lists it makes.
+00:00:19.085 --> 00:00:32.171
+Jumping to the middle is a binary search. It needs a list in order, and throws half away each time. In the exam, you write: binary search halves the list each time.
 
-00:00:49.900 --> 00:00:59.660
-Here is a number to remember. For a thousand sorted items, a linear search may need all one thousand checks. A binary search needs at most ten.
+00:00:33.121 --> 00:00:44.461
+There are two sorts. Bubble sort swaps neighbours, like children swapping seats in a row. Merge sort splits the list into many small lists, then joins them.
 
-00:01:00.800 --> 00:01:13.428
-Method. To answer, name the algorithm and recall its key property: does it need sorted data, does it halve the list, does it sort in place? Then link that property to an effect, using the word so.
+00:00:45.061 --> 00:00:49.408
+Merge sort needs more memory, which means more space to store things.
 
-00:01:14.000 --> 00:01:24.901
-Saying faster on its own earns nothing. Say why: it halves the list each time, so fewer comparisons are needed. And never repeat a fact the question already gives you.
+00:00:52.158 --> 00:00:58.232
+Copy these. Bubble sort: the sorting is done in the same place as the original data.
 
-00:01:26.050 --> 00:01:44.096
-Worked example. Here is a real question from Paper 2 in June 2025. A youth club stores a list of over a thousand items of sports equipment, sorted in ascending order. State and justify the most appropriate search algorithm. It is worth two marks.
+00:00:58.832 --> 00:01:08.712
+So only one additional variable is needed. A variable is a named box that holds one value. It is used while two values swap places.
 
-00:01:44.650 --> 00:01:54.899
-Read the data. The list is large, and it is already sorted. A sorted list makes a binary search possible, and a large list is where it gains the most.
+00:01:09.312 --> 00:01:17.508
+Merge sort is not sorted in place. And a linear search may need to compare with all items in the list before the search is complete.
 
-00:01:55.450 --> 00:02:13.586
-Justify it with how it works. Each comparison with the middle item throws away half the list. A thousand items shrink to five hundred, then two hundred and fifty, and so on, down to one. That is at most ten comparisons, against up to a thousand for a linear search.
+00:01:20.258 --> 00:01:27.489
+Step one. Name the algorithm the question is about, or the one you choose. Write its full name first.
 
-00:02:14.150 --> 00:02:29.989
-So the answer is binary search, because each comparison halves the remaining list, so far fewer comparisons are needed. One mark for the name, one for the reason. This explanation is by olevels.com, not an official mark scheme.
+00:01:28.089 --> 00:01:35.434
+Step two. Say how it works: halves the list, sorts in place, or makes extra lists.
 
-00:02:31.100 --> 00:02:41.584
-Common mistake. A common mistake is giving the list is sorted as the reason. The question already says that, so it earns nothing. Give the halving reason instead.
+00:01:36.034 --> 00:01:43.389
+Step three. Join it to what happens, using so or because. For example, fewer searches needed.
 
-00:02:42.150 --> 00:02:51.449
-Another mistake is mixing up memory. Merge sort is the one that needs extra memory, because it makes new lists. Bubble sort sorts in place.
+00:01:46.139 --> 00:01:53.674
+Exam trap! Just saying it is faster is weak. Say why: the list halves each time.
 
-00:02:52.550 --> 00:03:05.292
-Your turn. Now you try. A small sensor has very little memory. It must sort fifty readings. Should it use a bubble sort or a merge sort? Justify your choice. Pause and decide.
+00:01:54.274 --> 00:02:01.173
+Second trap. Do not give a fact that is already in the question, like the list is already sorted.
 
-00:03:06.400 --> 00:03:17.954
-Answer. The key fact is very little memory. Merge sort makes new lists, so it needs extra memory. Bubble sort sorts in place, using just one extra variable for swaps.
+00:02:03.923 --> 00:02:23.882
+A real exam question, June twenty twenty-five, Paper two. The list contains over one thousand items, sorted in ascending order. State and justify the most appropriate search algorithm to find an item in the list. Two marks. Justify means give a reason.
 
-00:03:18.550 --> 00:03:28.799
-So choose bubble sort, because it sorts in place, so it needs very little extra memory. Fifty readings is a small list, so its slower speed hardly matters.
+00:02:24.482 --> 00:02:38.840
+A big list, already in order. So binary search. Why? Each check throws half away, so about ten checks are enough, not a thousand. A linear search might need every single one.
 
-00:03:29.350 --> 00:03:39.885
-Remember the method: name the algorithm, give its key property, link it to an effect with so, and fit it to the data. Now try the practice questions for this type.
+00:02:39.790 --> 00:02:44.678
+Here is the mark scheme. One mark for the name, one mark for the reason.
+
+00:02:45.278 --> 00:02:48.063
+Take a moment... and read the mark scheme.
+
+00:02:58.813 --> 00:03:08.783
+Your turn! June twenty twenty-two, Paper two. Describe the steps a linear search algorithm takes to find a search item. Three marks.
+
+00:03:09.383 --> 00:03:13.630
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:19.380 --> 00:03:25.532
+Answer. Start at the beginning of the list. Compare each value in the list with the search item.
+
+00:03:26.132 --> 00:03:30.320
+Then repeat until a match is found, or the end of the list is reached.
+
+00:03:30.920 --> 00:03:39.096
+Remember. Name the algorithm, then say how it works. And join it to the effect with so or because.

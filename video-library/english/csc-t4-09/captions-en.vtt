@@ -1,43 +1,52 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.057
-Idea. Look around your home. A washing machine, a smartwatch, a TV remote. None of them looks like a computer, but each one has a tiny computer hidden inside.
+00:00:01.200 --> 00:00:19.294
+Look around your home. The washing machine. The TV remote. A smartwatch on someone's wrist. None of them looks like a computer. But each one has a tiny computer hidden inside. A normal computer can do many different jobs. These tiny ones cannot.
 
-00:00:11.650 --> 00:00:23.557
-This is an embedded system: a small computer built into a larger device to do one specific job. It has hardware and software, and the software is usually set by the maker.
+00:00:19.894 --> 00:00:34.728
+This is an embedded system. Embedded means built inside. In the exam, you write: a system designed for one or a few specific tasks. A washing machine washes. It does not play videos or write letters.
 
-00:00:24.150 --> 00:00:36.745
-Many embedded systems use sensors to measure the world, such as a water-level sensor. Actuators, such as a motor or a valve, act on it. Many respond straight away, in real time.
+00:00:35.678 --> 00:00:51.648
+It feels the world with sensors, like your skin feels heat. It moves things with actuators, like a motor that spins clothes. And many answer at once, in real time. The software inside is usually set by the company that made it.
 
-00:00:37.850 --> 00:00:49.909
-Method. Learn the features. One dedicated task. Low power. Small size. Built-in memory, often flash. A simple interface, or none. Low cost and robust.
+00:00:54.398 --> 00:01:06.321
+Copy these. It has both hardware and software. It has integrated memory, which means built in. It has no or minimal user interface, so few buttons and screens.
 
-00:00:50.500 --> 00:01:02.861
-Start from one task. Pick a feature the question has not already given. Make it fit the device. For an explain question, link the feature to the single task, to saving power, or to cost.
+00:01:06.921 --> 00:01:21.096
+It has a low power requirement. It is small. It is robust, which means hard to break. It can be mass produced at a low cost. Low cost matters, because a factory makes these in very large numbers.
 
-00:01:04.000 --> 00:01:19.667
-Worked example. Here is a real question from Paper 1 in June 2025. One characteristic of the embedded system in a smartwatch is that it uses sensors. Give two other characteristics that make it suitable. Two marks.
+00:01:23.846 --> 00:01:31.849
+Step one. Look at the device in the question. Step two. Cross out any feature the question has already given.
 
-00:01:20.250 --> 00:01:28.009
-Sensors are already given, so cross them out. Now picture a smartwatch. It is tiny, and it runs on a small battery.
+00:01:32.449 --> 00:01:46.444
+Step three. To explain a benefit, say a feature, like power or size, can be chosen to fit just one specific task. Because it has one job, nothing bigger than that job needs is wasted.
 
-00:01:28.600 --> 00:01:44.288
-That gives two characteristics. One: low power use, so the small battery lasts a long time. Two: small physical size, so it fits inside the watch. This explanation is by olevels.com, not an official mark scheme.
+00:01:49.194 --> 00:02:01.642
+Exam trap! Writing that a heart rate sensor monitors the heart rate. That only repeats its name. The purpose must say more, such as measure pulse rate or blood flow.
 
-00:01:45.400 --> 00:01:54.313
-Common mistake. A common mistake is repeating what the question gave, such as sensors. That scores nothing. Give a new characteristic.
+00:02:02.242 --> 00:02:08.859
+Second trap. The question says the watch uses sensors. So do not give sensors again.
 
-00:01:54.900 --> 00:02:01.053
-Another mistake is a purpose that just repeats the sensor's name. Say what the reading is used for.
+00:02:11.609 --> 00:02:34.328
+A real exam question, June twenty twenty-five, Paper one. One characteristic of an embedded system in a smartwatch is that it uses sensors. Give two other characteristics that make it suitable for use in a smartwatch. Two marks. Read the question slowly. The word other means something new.
 
-00:02:02.200 --> 00:02:17.248
-Your turn. Now you try. A smart thermostat keeps a room at twenty-one degrees. Name one sensor it needs and say what it is used for. Then give one characteristic that makes an embedded system suitable. Pause here and work it out.
+00:02:34.928 --> 00:02:51.110
+A characteristic is a feature. Picture a watch. It is tiny, and its battery is small. So: it is small, and it has a low power requirement. Two other ones means two different points, each on its own line.
 
-00:02:18.350 --> 00:02:28.089
-Answer. Part a. A temperature sensor measures the room. The processor compares the reading with twenty-one degrees and switches the heating on or off.
+00:02:52.060 --> 00:02:53.447
+Here is the mark scheme.
 
-00:02:28.650 --> 00:02:38.918
-Part b. For example, low power use, so it can run all day cheaply. Or it does one dedicated task, so its hardware can be just enough for that job.
+00:02:54.047 --> 00:02:56.832
+Take a moment... and read the mark scheme.
 
-00:02:39.500 --> 00:02:48.499
-Remember the method: start from one task, pick a new feature that fits the device, and link it. Now try the practice questions for this type.
+00:03:07.582 --> 00:03:22.452
+Your turn! June twenty twenty-three, Paper one. A washing machine uses several embedded systems. One uses a switch to identify the wash cycle. Describe one other example. Two marks.
+
+00:03:23.052 --> 00:03:27.299
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:33.049 --> 00:03:50.717
+Answer. One part to name it, one part to say its job. For example, it uses a sensor to check the water level. Or a motor to rotate the drum. The scheme also gives marks for a thermometer, to check the water temperature, and a timer.
+
+00:03:51.317 --> 00:03:59.048
+Remember. One special job, in a small device. Name the part, then say what it does there.

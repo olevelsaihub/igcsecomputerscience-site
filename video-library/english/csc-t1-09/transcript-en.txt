@@ -1,11 +1,23 @@
-Idea. Imagine sorting a big pile of name cards. It is hard to do all at once. So you split the pile in half, then in half again, until each person holds just one card. One card on its own is already in order. Then you join the small piles back together, two at a time, keeping them in order. This is a merge sort. It is a divide and conquer algorithm: split the problem into small parts, solve them, then combine the results.
-
-Method. Step one: split the list in half. Keep splitting each half until every list holds just one item. While you split, do not sort anything. You only cut. Step two: merge. Take two sorted lists and compare their front items. Move the smaller one into the new list, then compare the fronts again. When one list is empty, copy the rest across. Merge in levels: single items into pairs, pairs into fours, and fours into the full list. Only merge lists that sit next to each other, and check the order asked for at every merge.
-
-Worked example. Here is a real question from Paper 2 in November 2021. Use a merge sort to put nine, one, seven, six, three, five, two, eight into ascending order. It is worth five marks. First, split the eight numbers into two halves of four: nine, one, seven, six, and three, five, two, eight. Notice that nothing has been sorted yet. Split each half into pairs, then split the pairs into single items. Each split level earns a mark. Now merge neighbours into sorted pairs. Nine and one become one, nine. Seven and six become six, seven. Three, five and two, eight are already in order. Merge the pairs into sorted fours. One, nine with six, seven gives one, six, seven, nine. Three, five with two, eight gives two, three, five, eight. The final merge gives one, two, three, five, six, seven, eight, nine. One mark each for the three split rows and the two merge rows. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is sorting while you split. Splitting only cuts the list. The sorting happens when you merge. Another mistake is skipping a level, jumping from pairs straight to the full list. Merge pairs into fours first.
-
-Your turn. Now you try. Use a merge sort to put four, nine, one, six into descending order. Show every split and every merge. Pause here and work it out.
-
-Answer. Split into halves: four, nine and one, six. Then split into single items. Descending means largest first. Merge into pairs: nine, four and six, one. Then compare the fronts: nine before six, six before four, then four before one. The answer is nine, six, four, one. Remember the method: split until every list has one item, merge neighbours level by level, and check the direction at every merge. Now try the practice questions for this type.
+Think of a big pile of exam papers to put in order of marks. All at once it is hard. So you cut the pile in half, then in half again.
+You stop when each friend holds one paper. One paper alone is already in order. Then you join the piles back together, keeping them in order.
+This is a merge sort. It is a divide and conquer method: divide means split, and merge means join. In the exam, you write: divide and conquer, merging adjacent elements.
+Adjacent just means next to each other. Only neighbours are ever joined.
+Copy these, for eight numbers. Split into two sets of four. Split each set into two pairs. Split each pair into single elements.
+Then merge elements into sorted pairs. Then merge pairs into sorted sets.
+Step one. Split the list in half, again and again, until every number stands alone. Do not sort anything yet, only cut.
+Step two. Merge two neighbours. Compare the front numbers, and take the one that comes first.
+Step three. Check the direction. Ascending means smallest first. Descending means biggest first, or Z to A for words.
+Exam trap! Do not sort while you split. Splitting only cuts the list.
+Second trap. Do not jump from pairs straight to the full list. Merge pairs into fours first.
+A real exam question, November twenty twenty-one, Paper two. A merge sort algorithm can be used to sort a list into ascending order. Complete the merge sort using the space provided. Five marks.
+Split into two fours. Nine, one, seven, six. And three, five, two, eight. Then cut each four into pairs. Then cut each pair into single numbers. Nothing has been sorted yet.
+Now merge. Nine and one become one, nine. Seven and six become six, seven. Three, five is already in order, and so is two, eight. Only neighbours are compared.
+Merge into fours: one, six, seven, nine, and two, three, five, eight. Last, merge the two fours into one list, always taking the smallest front number first.
+Here is the mark scheme. One mark for each split row and each merge row.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper two. Five kinds of tuna fish are already split into single names. Merge them into descending alphabetical order. Two marks. Descending alphabetical means Z to A.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First, merge neighbours. Blackfin, Bigeye. Longtail, Albacore. Bluefin waits on its own.
+Next, merge those two pairs: Longtail, Blackfin, Bigeye, Albacore.
+Last, put Bluefin in: Longtail, Bluefin, Blackfin, Bigeye, Albacore.
+Remember. Split until single. Then merge neighbours, level by level, and check the direction.

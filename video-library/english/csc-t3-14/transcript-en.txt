@@ -1,11 +1,18 @@
-Idea. When you pack for a trip, you squash clothes into a smaller bag. Compression does the same to a file. It makes the file smaller, so it takes less storage space and is quicker to send over a network. Here is how big the saving can be. A three-minute song in CD quality is about thirty-two megabytes. As a compressed M P three file it is under three megabytes. There are two kinds. Lossy compression removes some data for ever, so the original can never be rebuilt exactly. Lossless compression loses nothing, so the original comes back exactly.
-
-Method. First, decide what the file is. Is it text or program code, where every character matters? Or is it a picture, music or video that people see or hear? Then choose. Lossless if every bit must be kept. Lossy is often fine for media, because people rarely notice the missing detail. Finally, justify with what would happen to this file. Compression has drawbacks too. It takes time to compress and decompress, and you need compatible software to open the file.
-
-Worked example. Here is a real question from Paper 1 in June 2024. An instruction manual is compressed before it is sent to a proofreader. Choose lossy or lossless, and justify your choice. It is worth three marks. What is the file? An instruction manual, which is text. The proofreader must see every word exactly as it was written. Lossy compression would delete some data for ever. Letters could be lost or changed, so the proofreader could not check the real text. So choose lossless. It rebuilds the manual exactly. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is saying lossless removes less data. It removes no data at all. That is why the file can be rebuilt exactly. Another mistake is giving the same reason twice. Saves space and takes less storage are one point. Give different points, such as less storage and faster to send.
-
-Your turn. Now you try. A band streams its songs to fans' phones. Should the songs use lossy or lossless compression? Justify your choice. Pause and decide.
-
-Answer. Choose lossy. The songs are much smaller, so they stream quickly over mobile data and use less of each fan's data. Listeners rarely notice the missing detail in music. Remember the method: decide what the file is, choose lossless if every bit matters and lossy if people will not notice, then justify for this file. Now try the practice questions for this type.
+Packing for a trip, you squash your clothes into a small bag. The clothes are all still yours, they just take less room. We can squash a file too, like a photo or a song on your phone. Making a file smaller is called compression.
+Why do it? In the exam, you write: to save storage space, and reduce transmission time. Transmission time means how long sending takes.
+There are two kinds. The first kind throws some data away for ever. That is lossy compression. A J peg photo works like this, and so does an M P three song. The file gets much smaller, and people often cannot notice what is missing. But you can never get the exact original back.
+The second kind loses nothing. You can open it and get every bit back. That is lossless compression. A P N G picture works like this. The file is usually bigger than a lossy one, but it is exactly the same as before.
+Copy these reasons. To save storage space. To reduce transmission time. And to meet email attachment size restrictions, which means the email is allowed only so much.
+And two drawbacks. Compressing takes execution time. Both sides need compatible software, meaning programs that work together. The one who sends and the one who opens must both be able to handle it.
+Step one. Ask what the file is. Is it text and code, where every letter matters, or pictures, music and video that people see and hear? Step two. Choose. Every letter must stay, so use lossless.
+Step three. Say why, using this file. What would go wrong if data was lost? Or why does a small size help here? General facts alone do not link to the story.
+Exam trap! Lossless does not remove less data. It removes none at all.
+Second trap. Saving space and taking less storage are the same point. Give a different one, like reducing transmission time.
+A real exam question, June twenty twenty-four, Paper one. Tarik is writing an instruction manual for the computer game. He decides to compress it before emailing it to a proofreader. State and justify the most appropriate compression method. Three marks.
+A manual is text. A proofreader checks every word. So choose lossless. If letters went missing, the meaning would change.
+Here is the mark scheme. One mark for the method, up to two for reasons.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper one. It is a short one. Give two reasons for reducing file sizes. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any two of these. To save storage space. To reduce transmission time. Or to meet email attachment size restrictions.
+Remember. Lossy loses data for ever, lossless loses none. Look at the file, choose, then say why.
